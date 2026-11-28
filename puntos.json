@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 19:51:00",
+  "actualizado_en": "28/11 19:52:33",
   "jugadores": {
     "Matías Dituro": -2,
     "Buba Sangaré": 2,
@@ -17,7 +17,7 @@
     "Marcos Llorente": -2,
     "Marc Pubill": -3,
     "Hancko": -2,
-    "Grimaldo": 5,
+    "Grimaldo": 6,
     "Kang-In Lee": 3,
     "Giuliano Simeone": -1,
     "Pablo Barrios": 0,
@@ -409,6 +409,11 @@
       {
         "concepto": "Goles",
         "puntos": "6",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       },
       {
