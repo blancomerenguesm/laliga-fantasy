@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 16:44:44",
+  "actualizado_en": "28/11 16:46:30",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -49,11 +49,11 @@
     "Laporte": 0,
     "Yuri Berchiche": 0,
     "Ruiz de Galarreta": 0,
-    "Álex Berenguer": 0,
-    "Sancet": 0,
+    "Álex Berenguer": 1,
+    "Sancet": 6,
     "Gerenabarrena": 0,
-    "Williams": 0,
-    "Nico Williams": -1,
+    "Williams": 1,
+    "Nico Williams": 3,
     "Álvaro Valles": 7,
     "Héctor Bellerín": 7,
     "Marc Bartra": 5,
@@ -851,7 +851,43 @@
         "dazn": false
       }
     ],
+    "alex berenguer": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "sancet": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "williams": [
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "nico williams": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
