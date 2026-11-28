@@ -17,6 +17,27 @@
         .tab-content.active { display: block; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 
+        @keyframes teletextFlashUp {
+            0%, 100% { background-color: #2a2a2a; box-shadow: none; }
+            50% { background-color: rgba(40, 167, 69, 0.45); box-shadow: inset 0 0 0 1px #55efc4; }
+        }
+        @keyframes teletextFlashDown {
+            0%, 100% { background-color: #2a2a2a; box-shadow: none; }
+            50% { background-color: rgba(220, 53, 69, 0.48); box-shadow: inset 0 0 0 1px #ff7675; }
+        }
+        @keyframes teletextInputUp {
+            0%, 100% { background-color: #121212; color: #ffffff; border-color: #555; }
+            50% { background-color: #28a745; color: #ffffff; border-color: #55efc4; }
+        }
+        @keyframes teletextInputDown {
+            0%, 100% { background-color: #121212; color: #ffffff; border-color: #555; }
+            50% { background-color: #dc3545; color: #ffffff; border-color: #ff7675; }
+        }
+        .flash-up { animation: teletextFlashUp 0.9s steps(2, end) infinite; }
+        .flash-down { animation: teletextFlashDown 0.9s steps(2, end) infinite; }
+        .flash-up .points-input, .flash-up .match-points-input { animation: teletextInputUp 0.9s steps(2, end) infinite; }
+        .flash-down .points-input, .flash-down .match-points-input { animation: teletextInputDown 0.9s steps(2, end) infinite; }
+
         .teams-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; }
         .card { background-color: var(--panel); border: 1px solid #333; border-radius: 8px; padding: 15px; transition: transform 0.2s ease; }
         .team-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #333; padding-bottom: 8px; margin-bottom: 10px; }
@@ -308,6 +329,48 @@
         let currentGeneralSortMode = 'points';
         let currentGeneralLiveMode = true;
 
+        const TELETEXT_FLASH_MS = 14000;
+        let jugadoresRecienCambiados = {};
+        let primeraSincroCompletada = false;
+
+        function registrarCambioTeletexto(clave, puntosAntes, puntosDespues) {
+            if (!clave) return;
+            const prevNum = (puntosAntes === "" || puntosAntes === null || puntosAntes === undefined) ? null : Number(puntosAntes);
+            const nextNum = Number(puntosDespues);
+            const dir = (prevNum === null || Number.isNaN(prevNum) || nextNum >= prevNum) ? 'up' : 'down';
+            jugadoresRecienCambiados[clave] = {
+                dir,
+                expiresAt: Date.now() + TELETEXT_FLASH_MS
+            };
+        }
+
+        function getClaseFlashTeletexto(clave) {
+            if (!clave) return '';
+            const info = jugadoresRecienCambiados[clave];
+            if (!info) return '';
+            if (Date.now() > info.expiresAt) {
+                delete jugadoresRecienCambiados[clave];
+                return '';
+            }
+            return info.dir === 'down' ? ' flash-down' : ' flash-up';
+        }
+
+        function limpiarFlashesExpirados() {
+            const ahora = Date.now();
+            let huboExpirados = false;
+            for (const [k, v] of Object.entries(jugadoresRecienCambiados)) {
+                if (ahora > v.expiresAt) {
+                    delete jugadoresRecienCambiados[k];
+                    huboExpirados = true;
+                }
+            }
+            if (huboExpirados) {
+                renderPlantillas();
+                renderJornada();
+                renderRanking();
+            }
+        }
+
         function normalizarTexto(texto) {
             return (texto || "")
                 .toLowerCase()
@@ -586,8 +649,9 @@
                     const safeTeam = (p.t || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
                     const ptsVal = p.p !== "" ? p.p : '';
                     const esDef = p.n ? tienePuntosDefinitivos(p.n) : false;
+                    const flashCls = p.n ? getClaseFlashTeletexto(normalizarTexto(p.n)) : '';
                     return `
-                    <div class="player-item">
+                    <div class="player-item${flashCls}">
                         <div class="player-info">
                             <span class="player-name ${p.n ? 'clickable-player' : ''}" onclick="${p.n ? `abrirDesgloseJugador('${safeName}', '${safeTeam}', '${ptsVal}')` : ''}">${p.n || 'Vacío'} ${p.c ? '<span class="captain-tag">C</span>' : ''} ${esDef ? '<span class="definitivo-tag">DAZN</span>' : ''}</span>
                             <span class="player-team">${p.t || '-'}</span>
@@ -598,8 +662,9 @@
                     </div>`;
                 }).join('');
                 
+                const coachFlashCls = (team.coach && team.coach.t) ? getClaseFlashTeletexto(`coach:${normalizarTexto(team.coach.t)}`) : '';
                 let coachHtml = `
-                    <div class="player-item coach-item">
+                    <div class="player-item coach-item${coachFlashCls}">
                         <div class="player-info">
                             <span class="player-name">👔 ${team.coach.n || 'Sin Entrenador'}</span>
                             <span class="player-team">${team.coach.t || '-'}</span>
@@ -730,6 +795,8 @@
                     ? `<span class="debt-tag">+${paysAmount.toFixed(2)}€</span>` 
                     : `<span style="color:var(--gray);">-</span>`;
                 
+                const coachFlashCls = (t.coach && t.coach.t) ? getClaseFlashTeletexto(`coach:${normalizarTexto(t.coach.t)}`) : '';
+
                 html += `
                 <tr class="${rowClass}" onclick="toggleDetails(${t.originalIndex})">
                     <td>${index + 1}</td>
@@ -747,13 +814,14 @@
                                 const safeTeam = (p.t || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
                                 const ptsVal = p.p !== "" ? p.p : '';
                                 const esDef = p.n ? tienePuntosDefinitivos(p.n) : false;
+                                const flashCls = p.n ? getClaseFlashTeletexto(normalizarTexto(p.n)) : '';
                                 return `
-                                <div class="detail-item ${p.p !== "" ? 'played' : ''}" onclick="event.stopPropagation(); abrirDesgloseJugador('${safeName}', '${safeTeam}', '${ptsVal}')">
+                                <div class="detail-item ${p.p !== "" ? 'played' : ''}${flashCls}" onclick="event.stopPropagation(); abrirDesgloseJugador('${safeName}', '${safeTeam}', '${ptsVal}')">
                                     <span class="clickable-player" style="display:flex; align-items:center; flex-wrap:wrap; gap:3px;">${p.n} ${p.c ? '<span class="captain-tag">C</span>' : ''} ${esDef ? '<span class="definitivo-tag">DAZN</span>' : ''}</span>
                                     <strong style="color: ${p.p !== "" ? '#fff' : 'var(--gray)'};">${p.p !== "" ? p.p : '-'}</strong>
                                 </div>`;
                             }).join('')}
-                            <div class="detail-item coach ${t.coach.p !== "" ? 'played' : ''}">
+                            <div class="detail-item coach ${t.coach.p !== "" ? 'played' : ''}${coachFlashCls}">
                                 <span>👔 ${t.coach.n || 'Míster'}</span>
                                 <strong style="color: ${t.coach.p !== "" ? '#fff' : 'var(--gray)'};">${t.coach.p !== "" ? t.coach.p : '-'}</strong>
                             </div>
@@ -885,8 +953,9 @@
                         const safeTeam = (p.t || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
                         const ptsVal = p.p !== "" ? p.p : '';
                         const esDef = p.n ? tienePuntosDefinitivos(p.n) : false;
+                        const flashCls = p.n ? getClaseFlashTeletexto(normalizarTexto(p.n)) : '';
                         let playerHtml = `
-                            <div class="match-player">
+                            <div class="match-player${flashCls}">
                                 <div class="match-player-info">
                                     <span class="${p.n ? 'clickable-player' : ''}" onclick="${p.n ? `abrirDesgloseJugador('${safeName}', '${safeTeam}', '${ptsVal}')` : ''}">${p.n}</span>
                                     ${p.c ? '<span class="captain-tag" style="margin:0 2px;">C</span>' : ''}
@@ -900,8 +969,9 @@
                     });
 
                     if (team.coach) {
+                        const coachFlashCls = team.coach.t ? getClaseFlashTeletexto(`coach:${normalizarTexto(team.coach.t)}`) : '';
                         let coachHtml = `
-                            <div class="match-player coach">
+                            <div class="match-player coach${coachFlashCls}">
                                 <div class="match-player-info">
                                     <span>👔 ${team.coach.n}</span>
                                     <span class="owner-tag" style="color: ${coloresManagers[mIndex]}; font-weight: bold; font-style: normal;">${team.manager}</span>
@@ -1092,6 +1162,7 @@
                     if (team.coach) team.coach.p = "";
                     team.total = 0;
                 });
+                jugadoresRecienCambiados = {};
                 localStorage.setItem('lf_bloqueo_sincro_cerrada', '1');
                 const jInputVal = (document.getElementById('jornadaNumeroInput')?.value || '').trim();
                 if (jInputVal) localStorage.setItem('lf_jornada_cerrada_num', jInputVal);
@@ -1176,6 +1247,7 @@
                 team.total = 0;                      
             });
 
+            jugadoresRecienCambiados = {};
             localStorage.setItem('lf_bloqueo_sincro_cerrada', '1');
             const jInputVal = (document.getElementById('jornadaNumeroInput')?.value || '').trim();
             if (jInputVal) localStorage.setItem('lf_jornada_cerrada_num', jInputVal);
@@ -1747,6 +1819,7 @@
                         const infoOrigenSkip = dataRaw.actualizado_en ? `Datos de las ${dataRaw.actualizado_en}` : `Leído ${horaLecturaSkip}`;
                         if (statusEl) statusEl.innerText = `🟢 ${jTagSkip}${infoOrigenSkip} · Leído ${horaLecturaSkip} (Jornada cerrada en local)`;
                         comprobarYNotificarPuntosDefinitivos(dataRaw.jornada || "");
+                        primeraSincroCompletada = true;
                         return;
                     } else {
                         localStorage.removeItem('lf_bloqueo_sincro_cerrada');
@@ -1771,6 +1844,9 @@
                     team.players.forEach(p => {
                         const pts = buscarPuntosJugador(p.n, mapaPuntos);
                         if (pts !== null && p.p !== pts) {
+                            if (primeraSincroCompletada && p.n) {
+                                registrarCambioTeletexto(normalizarTexto(p.n), p.p, pts);
+                            }
                             p.p = pts;
                             cambios++;
                         }
@@ -1781,6 +1857,9 @@
                         if (Object.prototype.hasOwnProperty.call(mapaEntrenadores, normEquipo)) {
                             const ptsCoach = mapaEntrenadores[normEquipo];
                             if (team.coach.p !== ptsCoach) {
+                                if (primeraSincroCompletada) {
+                                    registrarCambioTeletexto(`coach:${normEquipo}`, team.coach.p, ptsCoach);
+                                }
                                 team.coach.p = ptsCoach;
                                 cambios++;
                             }
@@ -1790,11 +1869,14 @@
                     team.total = calculateTeamTotal(team);
                 });
 
+                primeraSincroCompletada = true;
+
                 if (cambios > 0) {
                     saveDataToLocal();
                 } else {
                     renderPlantillas();
                     renderJornada();
+                    renderRanking();
                 }
 
                 comprobarYNotificarPuntosDefinitivos(dataRaw.jornada || "");
@@ -1828,6 +1910,7 @@
             await cargarJornadaActualEnInput();
             await sincronizarPuntosEnDirecto();
             setInterval(sincronizarPuntosEnDirecto, 30000);
+            setInterval(limpiarFlashesExpirados, 1000);
         })();
     </script>
 </body>
