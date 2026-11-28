@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:44:42",
+  "actualizado_en": "28/11 22:46:35",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -137,10 +137,10 @@
     "Tchouaméni": 0,
     "Brahim Díaz": 1,
     "Mbappé": 7,
-    "Vinícius Júnior": 1,
+    "Vinícius Júnior": 2,
     "Diomande": 2,
     "Bernardo Silva": 1,
-    "Carlos Espí": 0,
+    "Carlos Espí": 1,
     "Sivera": 1,
     "Nahuel Tenaglia": 3,
     "Ville Koski": 1,
@@ -3302,6 +3302,11 @@
         "dazn": false
       },
       {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -3327,6 +3332,13 @@
     "bernardo silva": [
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "carlos espi": [
+      {
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
