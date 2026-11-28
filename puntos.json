@@ -1,12 +1,12 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 19:08:36",
+  "actualizado_en": "28/11 19:10:51",
   "jugadores": {
     "Matías Dituro": -2,
-    "Buba Sangaré": -2,
+    "Buba Sangaré": -3,
     "Víctor Chust": -2,
     "Roy Revivo": -2,
-    "Martim Neto": 4,
+    "Martim Neto": 5,
     "Lucas Cepeda": -1,
     "Federico Redondo": -3,
     "Javi Morcillo": 0,
@@ -258,6 +258,11 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "victor chust": [
@@ -278,6 +283,11 @@
       {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       },
       {
