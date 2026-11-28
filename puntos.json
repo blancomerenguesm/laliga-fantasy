@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 17:04:35",
+  "actualizado_en": "28/11 17:06:41",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -32,27 +32,27 @@
     "Pablo García": 14,
     "Hugo Pérez Sañudo": 0,
     "Villalibre": 1,
-    "Alfonso Herrero": -1,
-    "Carlos Puga": -2,
-    "Diego Murillo": -2,
-    "Ángel Recio": -2,
-    "José Salinas": -2,
-    "David Larrubia": 2,
-    "Cajuste": 5,
-    "Izan Merino": -1,
-    "Dani Lorenzo": 0,
+    "Alfonso Herrero": -3,
+    "Carlos Puga": -4,
+    "Diego Murillo": -4,
+    "Ángel Recio": -4,
+    "José Salinas": -4,
+    "David Larrubia": 1,
+    "Cajuste": 4,
+    "Izan Merino": -2,
+    "Dani Lorenzo": -1,
     "Joaquín Muñoz": -1,
-    "Adrián Niño": -1,
+    "Adrián Niño": -2,
     "Unai Simón": 0,
-    "Hugo Rincón": 2,
+    "Hugo Rincón": 8,
     "Aitor Paredes": 0,
     "Laporte": 0,
     "Yuri Berchiche": 0,
     "Ruiz de Galarreta": 0,
-    "Álex Berenguer": 5,
+    "Álex Berenguer": 6,
     "Sancet": 6,
     "Gerenabarrena": 0,
-    "Williams": 5,
+    "Williams": 6,
     "Nico Williams": 8,
     "Álvaro Valles": 7,
     "Héctor Bellerín": 7,
@@ -826,14 +826,14 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       }
     ],
     "carlos puga": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -850,21 +850,21 @@
     "diego murillo": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       }
     ],
     "angel recio": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       }
     ],
     "jose salinas": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       }
     ],
@@ -876,7 +876,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -888,7 +888,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -900,25 +900,47 @@
     "izan merino": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "dani lorenzo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
     "joaquin munoz": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
     "adrian nino": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
     "hugo rincon": [
+      {
+        "concepto": "Goles",
+        "puntos": "6",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
@@ -952,6 +974,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "sancet": [
@@ -974,7 +1001,7 @@
       },
       {
         "concepto": "Asistencias sin gol",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
