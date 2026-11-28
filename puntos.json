@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 21:22:42",
+  "actualizado_en": "28/11 21:24:32",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -138,7 +138,7 @@
     "Brahim Díaz": 0,
     "Mbappé": 1,
     "Vinícius Júnior": 1,
-    "Sivera": 1,
+    "Sivera": 2,
     "Nahuel Tenaglia": 0,
     "Ville Koski": 0,
     "Jonny": 0,
@@ -308,8 +308,8 @@
     "Athletic": 5,
     "Betis": 0,
     "Rayo": 5,
-    "Real Madrid": 2,
-    "Alavés": 2
+    "Real Madrid": 0,
+    "Alavés": 5
   },
   "desgloses": {
     "matias dituro": [
@@ -3130,6 +3130,11 @@
     "sivera": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
