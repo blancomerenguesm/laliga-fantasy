@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:10:57",
+  "actualizado_en": "28/11 22:12:44",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -141,7 +141,7 @@
     "Diomande": 0,
     "Bernardo Silva": 0,
     "Sivera": 1,
-    "Nahuel Tenaglia": 0,
+    "Nahuel Tenaglia": 1,
     "Ville Koski": 1,
     "Jonny": 2,
     "Pablo Ibáñez": 0,
@@ -3227,6 +3227,11 @@
     "nahuel tenaglia": [
       {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
