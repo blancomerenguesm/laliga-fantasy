@@ -1,24 +1,24 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 18:40:50",
+  "actualizado_en": "28/11 18:42:36",
   "jugadores": {
-    "Matías Dituro": 0,
-    "Buba Sangaré": 0,
-    "Víctor Chust": 0,
+    "Matías Dituro": -2,
+    "Buba Sangaré": -2,
+    "Víctor Chust": -2,
     "Roy Revivo": -2,
-    "Martim Neto": 0,
-    "Lucas Cepeda": 0,
-    "Federico Redondo": -2,
-    "Javi Morcillo": 0,
+    "Martim Neto": -1,
+    "Lucas Cepeda": -1,
+    "Federico Redondo": -3,
+    "Javi Morcillo": -1,
     "Germán Valera": -1,
-    "Gonzalo Villar": 0,
+    "Gonzalo Villar": -1,
     "Fernando Niño": -1,
     "Oblak": 0,
     "Marcos Llorente": 0,
     "Marc Pubill": 0,
     "Hancko": 0,
     "Grimaldo": 8,
-    "Kang-In Lee": 0,
+    "Kang-In Lee": 5,
     "Giuliano Simeone": 0,
     "Pablo Barrios": 0,
     "Hjulmand": 0,
@@ -246,6 +246,27 @@
     "Rayo": 5
   },
   "desgloses": {
+    "matias dituro": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "buba sangare": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "victor chust": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "roy revivo": [
       {
         "concepto": "Goles en contra",
@@ -253,14 +274,47 @@
         "dazn": false
       }
     ],
+    "martim neto": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "lucas cepeda": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "federico redondo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
         "dazn": false
       }
     ],
+    "javi morcillo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "german valera": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "gonzalo villar": [
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
@@ -283,6 +337,13 @@
       {
         "concepto": "Penaltis provados",
         "puntos": "2",
+        "dazn": false
+      }
+    ],
+    "kang-in lee": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
         "dazn": false
       }
     ],
