@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 16:28:34",
+  "actualizado_en": "28/11 16:31:04",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -33,7 +33,7 @@
     "Hugo Pérez Sañudo": 0,
     "Villalibre": 1,
     "Alfonso Herrero": 1,
-    "Carlos Puga": 0,
+    "Carlos Puga": 1,
     "Diego Murillo": 0,
     "Ángel Recio": 0,
     "José Salinas": 0,
@@ -821,6 +821,13 @@
     "alfonso herrero": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "carlos puga": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
