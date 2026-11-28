@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 16:40:52",
+  "actualizado_en": "28/11 16:42:30",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -38,7 +38,7 @@
     "Ángel Recio": 0,
     "José Salinas": 0,
     "David Larrubia": 0,
-    "Cajuste": 0,
+    "Cajuste": 1,
     "Izan Merino": 0,
     "Dani Lorenzo": 0,
     "Joaquín Muñoz": 0,
@@ -826,6 +826,13 @@
       }
     ],
     "carlos puga": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "cajuste": [
       {
         "concepto": "Regates",
         "puntos": "1",
