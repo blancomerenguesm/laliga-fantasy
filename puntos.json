@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 21:14:36",
+  "actualizado_en": "28/11 21:16:36",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -136,7 +136,7 @@
     "Bellingham": 0,
     "Tchouaméni": 0,
     "Brahim Díaz": 0,
-    "Mbappé": 0,
+    "Mbappé": 1,
     "Vinícius Júnior": 0,
     "Sivera": 0,
     "Nahuel Tenaglia": 0,
@@ -3109,6 +3109,13 @@
     "oscar valentin": [
       {
         "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "mbappe": [
+      {
+        "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
       }
