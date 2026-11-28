@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:28:37",
+  "actualizado_en": "28/11 22:31:09",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -137,7 +137,7 @@
     "Tchouaméni": 0,
     "Brahim Díaz": 1,
     "Mbappé": 1,
-    "Vinícius Júnior": -1,
+    "Vinícius Júnior": 0,
     "Diomande": 1,
     "Bernardo Silva": 0,
     "Carlos Espí": 0,
@@ -3252,6 +3252,11 @@
       }
     ],
     "vinicius junior": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
