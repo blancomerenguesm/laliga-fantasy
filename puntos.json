@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:54:35",
+  "actualizado_en": "28/11 22:57:56",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -127,35 +127,35 @@
     "Randy Nteka": 1,
     "Pedro Díaz": 2,
     "Óscar Valentín": 1,
-    "Courtois": 0,
-    "Konaté": -1,
+    "Courtois": 2,
+    "Konaté": 1,
     "Huijsen": 2,
-    "Cucurella": -2,
-    "Fede Valverde": -1,
-    "Arda Güler": 3,
-    "Bellingham": 1,
-    "Tchouaméni": 0,
+    "Cucurella": 1,
+    "Fede Valverde": 1,
+    "Arda Güler": 5,
+    "Bellingham": 3,
+    "Tchouaméni": 1,
     "Brahim Díaz": 1,
     "Mbappé": 7,
-    "Vinícius Júnior": 2,
+    "Vinícius Júnior": 4,
     "Diomande": 3,
     "Bernardo Silva": 1,
-    "Carlos Espí": 1,
-    "Sivera": 2,
-    "Nahuel Tenaglia": 4,
+    "Carlos Espí": 2,
+    "Sivera": 4,
+    "Nahuel Tenaglia": 6,
     "Ville Koski": 2,
-    "Jonny": 2,
-    "Pablo Ibáñez": 1,
+    "Jonny": 4,
+    "Pablo Ibáñez": 5,
     "Ángel Pérez": 5,
     "Antonio Blanco": 0,
-    "Denis Suárez": 1,
+    "Denis Suárez": 2,
     "Abde Rebbach": 1,
-    "Toni Martínez": 4,
-    "Mariano Díaz": 4,
-    "Guevara": 0,
-    "Valentini": 1,
-    "Youssef Enríquez": 1,
-    "Aitor Mañas": 0
+    "Toni Martínez": 6,
+    "Mariano Díaz": 6,
+    "Guevara": 1,
+    "Valentini": 3,
+    "Youssef Enríquez": 2,
+    "Aitor Mañas": 1
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -3129,6 +3129,11 @@
     ],
     "courtois": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -3141,13 +3146,23 @@
     ],
     "konate": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -3170,6 +3185,16 @@
     ],
     "cucurella": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -3187,6 +3212,11 @@
     ],
     "fede valverde": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -3203,6 +3233,11 @@
       }
     ],
     "arda guler": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
@@ -3231,6 +3266,11 @@
     ],
     "bellingham": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
@@ -3258,6 +3298,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "tchouameni": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -3302,6 +3349,11 @@
     ],
     "vinicius junior": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
@@ -3343,12 +3395,22 @@
     ],
     "carlos espi": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
     ],
     "sivera": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Paradas",
         "puntos": "3",
@@ -3371,6 +3433,11 @@
       }
     ],
     "nahuel tenaglia": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "4",
@@ -3396,6 +3463,11 @@
     ],
     "jonny": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "2",
         "dazn": false
@@ -3412,6 +3484,16 @@
       }
     ],
     "pablo ibanez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -3437,6 +3519,11 @@
     ],
     "denis suarez": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
@@ -3450,6 +3537,11 @@
       }
     ],
     "toni martinez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "4",
@@ -3468,6 +3560,11 @@
     ],
     "mariano diaz": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
@@ -3478,16 +3575,40 @@
         "dazn": false
       }
     ],
+    "guevara": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "valentini": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "2",
+        "dazn": false
+      }
+    ],
+    "youssef enriquez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
     ],
-    "youssef enriquez": [
+    "aitor manas": [
       {
-        "concepto": "Despejes",
+        "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
       }
