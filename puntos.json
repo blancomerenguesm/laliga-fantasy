@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 14:50:52",
+  "actualizado_en": "28/11 14:52:37",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -34,8 +34,8 @@
     "Álvaro Valles": 1,
     "Héctor Bellerín": 0,
     "Marc Bartra": 1,
-    "Natan": 1,
-    "Junior Firpo": 0,
+    "Natan": 2,
+    "Junior Firpo": -1,
     "Fornals": 1,
     "Antony": 0,
     "Marc Roca": 0,
@@ -770,6 +770,18 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "junior firpo": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
