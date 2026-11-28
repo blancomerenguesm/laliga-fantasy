@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 17:06:41",
+  "actualizado_en": "28/11 17:08:45",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -36,7 +36,7 @@
     "Carlos Puga": -4,
     "Diego Murillo": -4,
     "Ángel Recio": -4,
-    "José Salinas": -4,
+    "José Salinas": -3,
     "David Larrubia": 1,
     "Cajuste": 4,
     "Izan Merino": -2,
@@ -862,6 +862,11 @@
       }
     ],
     "jose salinas": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-4",
