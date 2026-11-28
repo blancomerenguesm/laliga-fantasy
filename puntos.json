@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 14:48:32",
+  "actualizado_en": "28/11 14:50:52",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -36,10 +36,10 @@
     "Marc Bartra": 1,
     "Natan": 1,
     "Junior Firpo": 0,
-    "Fornals": 0,
+    "Fornals": 1,
     "Antony": 0,
     "Marc Roca": 0,
-    "Isco": 1,
+    "Isco": 2,
     "Abde Ezzalzouli": 1,
     "Cucho Hernández": 0,
     "Emil Audero": 2,
@@ -50,7 +50,7 @@
     "Isi Palazón": 0,
     "Bouaré": 0,
     "Álvaro García": 0,
-    "Unai López": 0,
+    "Unai López": 1,
     "Pathé Ciss": 1,
     "Sergio Camello": -2
   },
@@ -773,7 +773,19 @@
         "dazn": false
       }
     ],
+    "fornals": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "isco": [
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
@@ -793,6 +805,13 @@
         "puntos": "1",
         "dazn": false
       },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "unai lopez": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
