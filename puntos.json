@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 19:14:39",
+  "actualizado_en": "28/11 19:16:33",
   "jugadores": {
     "Matías Dituro": -2,
     "Buba Sangaré": -3,
@@ -22,8 +22,8 @@
     "Giuliano Simeone": 0,
     "Pablo Barrios": 1,
     "Hjulmand": 0,
-    "Álex Baena": 0,
-    "Julián Álvarez": 0,
+    "Álex Baena": 3,
+    "Julián Álvarez": 5,
     "Ryan": 7,
     "Nacho Pérez": 4,
     "Adrián de la Fuente": 2,
@@ -370,6 +370,25 @@
     "pablo barrios": [
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "alex baena": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      }
+    ],
+    "julian alvarez": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
