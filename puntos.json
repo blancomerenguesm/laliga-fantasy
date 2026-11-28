@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 23:01:25",
+  "actualizado_en": "28/11 23:02:35",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -129,29 +129,29 @@
     "Óscar Valentín": 1,
     "Courtois": 2,
     "Konaté": 1,
-    "Huijsen": 4,
-    "Cucurella": 1,
-    "Fede Valverde": 1,
-    "Arda Güler": 5,
-    "Bellingham": 3,
-    "Tchouaméni": 1,
-    "Brahim Díaz": 2,
-    "Mbappé": 9,
-    "Vinícius Júnior": 4,
-    "Diomande": 3,
+    "Huijsen": 6,
+    "Cucurella": 3,
+    "Fede Valverde": 3,
+    "Arda Güler": 9,
+    "Bellingham": 6,
+    "Tchouaméni": 2,
+    "Brahim Díaz": 3,
+    "Mbappé": 13,
+    "Vinícius Júnior": 6,
+    "Diomande": 6,
     "Bernardo Silva": 1,
     "Carlos Espí": 2,
-    "Sivera": 4,
-    "Nahuel Tenaglia": 6,
-    "Ville Koski": 4,
+    "Sivera": 7,
+    "Nahuel Tenaglia": 7,
+    "Ville Koski": 5,
     "Jonny": 4,
-    "Pablo Ibáñez": 5,
-    "Ángel Pérez": 7,
+    "Pablo Ibáñez": 6,
+    "Ángel Pérez": 10,
     "Antonio Blanco": 3,
-    "Denis Suárez": 2,
+    "Denis Suárez": 3,
     "Abde Rebbach": 5,
-    "Toni Martínez": 6,
-    "Mariano Díaz": 6,
+    "Toni Martínez": 8,
+    "Mariano Díaz": 8,
     "Guevara": 1,
     "Valentini": 3,
     "Youssef Enríquez": 2,
@@ -3186,6 +3186,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "cucurella": [
@@ -3213,6 +3218,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "fede valverde": [
@@ -3235,6 +3245,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "arda guler": [
@@ -3267,6 +3282,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "bellingham": [
@@ -3304,6 +3324,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "tchouameni": [
@@ -3311,6 +3336,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "brahim diaz": [
@@ -3323,6 +3353,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "mbappe": [
@@ -3360,6 +3395,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "vinicius junior": [
@@ -3392,13 +3432,33 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "diomande": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
         "puntos": "3",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "bernardo silva": [
@@ -3445,6 +3505,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-3",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "nahuel tenaglia": [
@@ -3467,6 +3532,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "ville koski": [
@@ -3479,6 +3549,11 @@
         "concepto": "Despejes",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "jonny": [
@@ -3518,6 +3593,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "angel perez": [
@@ -3540,6 +3620,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "antonio blanco": [
@@ -3564,6 +3649,11 @@
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "abde rebbach": [
@@ -3603,6 +3693,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "mariano diaz": [
@@ -3620,6 +3715,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "guevara": [
