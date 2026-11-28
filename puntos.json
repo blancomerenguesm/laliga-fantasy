@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 21:40:52",
+  "actualizado_en": "28/11 21:42:42",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -132,8 +132,8 @@
     "Huijsen": 1,
     "Cucurella": 0,
     "Fede Valverde": 1,
-    "Arda Güler": 2,
-    "Bellingham": 0,
+    "Arda Güler": 3,
+    "Bellingham": -1,
     "Tchouaméni": 0,
     "Brahim Díaz": 0,
     "Mbappé": 1,
@@ -146,7 +146,7 @@
     "Ángel Pérez": 0,
     "Antonio Blanco": 0,
     "Denis Suárez": 1,
-    "Abde Rebbach": 0,
+    "Abde Rebbach": 1,
     "Toni Martínez": 4,
     "Mariano Díaz": 0
   },
@@ -3139,10 +3139,22 @@
         "dazn": false
       },
       {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "bellingham": [
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
@@ -3197,6 +3209,13 @@
     "denis suarez": [
       {
         "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "abde rebbach": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
