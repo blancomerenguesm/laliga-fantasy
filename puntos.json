@@ -1,11 +1,11 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 19:46:33",
+  "actualizado_en": "28/11 19:48:36",
   "jugadores": {
     "Matías Dituro": -2,
-    "Buba Sangaré": 3,
+    "Buba Sangaré": 2,
     "Víctor Chust": -2,
-    "Roy Revivo": -2,
+    "Roy Revivo": -3,
     "Martim Neto": 5,
     "Lucas Cepeda": -1,
     "Federico Redondo": -3,
@@ -22,8 +22,10 @@
     "Giuliano Simeone": -1,
     "Pablo Barrios": 0,
     "Hjulmand": 0,
-    "Álex Baena": 2,
+    "Álex Baena": 3,
     "Julián Álvarez": 4,
+    "Koke": 0,
+    "Jonathan David": 0,
     "Ryan": 7,
     "Nacho Pérez": 4,
     "Adrián de la Fuente": 2,
@@ -141,6 +143,8 @@
     "Hjulmand": "Atleti",
     "Álex Baena": "Atleti",
     "Julián Álvarez": "Atleti",
+    "Koke": "Atleti",
+    "Jonathan David": "Atleti",
     "Ryan": "Levante",
     "Nacho Pérez": "Levante",
     "Adrián de la Fuente": "Levante",
@@ -265,6 +269,11 @@
         "dazn": false
       },
       {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -281,6 +290,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -465,6 +479,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
