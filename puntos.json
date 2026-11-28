@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:22:42",
+  "actualizado_en": "28/11 22:24:43",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -127,32 +127,33 @@
     "Randy Nteka": 1,
     "Pedro Díaz": 2,
     "Óscar Valentín": 1,
-    "Courtois": 1,
-    "Konaté": 1,
-    "Huijsen": 2,
-    "Cucurella": 1,
-    "Fede Valverde": 1,
+    "Courtois": -1,
+    "Konaté": -1,
+    "Huijsen": 0,
+    "Cucurella": -1,
+    "Fede Valverde": 0,
     "Arda Güler": 3,
-    "Bellingham": -1,
+    "Bellingham": -2,
     "Tchouaméni": 0,
     "Brahim Díaz": 1,
-    "Mbappé": 2,
-    "Vinícius Júnior": 1,
+    "Mbappé": 1,
+    "Vinícius Júnior": 0,
     "Diomande": 0,
     "Bernardo Silva": 0,
     "Carlos Espí": 0,
     "Sivera": 2,
-    "Nahuel Tenaglia": 1,
+    "Nahuel Tenaglia": 2,
     "Ville Koski": 1,
     "Jonny": 2,
     "Pablo Ibáñez": 0,
-    "Ángel Pérez": 0,
+    "Ángel Pérez": 6,
     "Antonio Blanco": 0,
     "Denis Suárez": 1,
     "Abde Rebbach": 1,
     "Toni Martínez": 4,
-    "Mariano Díaz": 0,
-    "Guevara": 0
+    "Mariano Díaz": 4,
+    "Guevara": 0,
+    "Valentini": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -305,7 +306,8 @@
     "Abde Rebbach": "Alavés",
     "Toni Martínez": "Alavés",
     "Mariano Díaz": "Alavés",
-    "Guevara": "Alavés"
+    "Guevara": "Alavés",
+    "Valentini": "Alavés"
   },
   "entrenadores": {
     "Elche": 0,
@@ -3123,6 +3125,11 @@
     ],
     "courtois": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -3133,6 +3140,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
       }
     ],
     "huijsen": [
@@ -3140,9 +3152,19 @@
         "concepto": "Despejes",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
       }
     ],
     "cucurella": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -3150,6 +3172,11 @@
       }
     ],
     "fede valverde": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -3185,6 +3212,11 @@
     ],
     "bellingham": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -3204,12 +3236,22 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
     ],
     "vinicius junior": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
@@ -3236,7 +3278,7 @@
     "nahuel tenaglia": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -3269,6 +3311,18 @@
         "dazn": false
       }
     ],
+    "angel perez": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "denis suarez": [
       {
         "concepto": "Balones al área",
@@ -3287,6 +3341,18 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "mariano diaz": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       }
     ]
