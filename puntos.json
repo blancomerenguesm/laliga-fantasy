@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:52:43",
+  "actualizado_en": "28/11 22:54:35",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -138,12 +138,12 @@
     "Brahim Díaz": 1,
     "Mbappé": 7,
     "Vinícius Júnior": 2,
-    "Diomande": 2,
+    "Diomande": 3,
     "Bernardo Silva": 1,
     "Carlos Espí": 1,
     "Sivera": 2,
-    "Nahuel Tenaglia": 3,
-    "Ville Koski": 1,
+    "Nahuel Tenaglia": 4,
+    "Ville Koski": 2,
     "Jonny": 2,
     "Pablo Ibáñez": 1,
     "Ángel Pérez": 5,
@@ -3330,7 +3330,7 @@
     "diomande": [
       {
         "concepto": "Regates",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       }
     ],
@@ -3373,7 +3373,7 @@
     "nahuel tenaglia": [
       {
         "concepto": "Despejes",
-        "puntos": "3",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -3390,7 +3390,7 @@
     "ville koski": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
