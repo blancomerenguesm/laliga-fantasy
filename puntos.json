@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 15:34:30",
+  "actualizado_en": "28/11 15:36:41",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -58,7 +58,9 @@
     "Unai López": 1,
     "Pathé Ciss": 1,
     "Sergio Camello": -2,
-    "Tsitaishvili": 0
+    "Tsitaishvili": 0,
+    "Randy Nteka": 0,
+    "Pedro Díaz": 0
   },
   "jugadores_equipos": {
     "Ryan": "Levante",
@@ -117,13 +119,15 @@
     "Unai López": "Rayo",
     "Pathé Ciss": "Rayo",
     "Sergio Camello": "Rayo",
-    "Tsitaishvili": "Rayo"
+    "Tsitaishvili": "Rayo",
+    "Randy Nteka": "Rayo",
+    "Pedro Díaz": "Rayo"
   },
   "entrenadores": {
     "Levante": 0,
     "Racing": 5,
-    "Betis": 2,
-    "Rayo": 2
+    "Betis": 0,
+    "Rayo": 5
   },
   "desgloses": {
     "ryan": [
