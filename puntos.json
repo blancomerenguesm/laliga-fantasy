@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 16:42:30",
+  "actualizado_en": "28/11 16:44:44",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -48,12 +48,12 @@
     "Aitor Paredes": 0,
     "Laporte": 0,
     "Yuri Berchiche": 0,
-    "Ruiz de Galarreta": 1,
+    "Ruiz de Galarreta": 0,
     "Álex Berenguer": 0,
     "Sancet": 0,
     "Gerenabarrena": 0,
     "Williams": 0,
-    "Nico Williams": 0,
+    "Nico Williams": -1,
     "Álvaro Valles": 7,
     "Héctor Bellerín": 7,
     "Marc Bartra": 5,
@@ -174,8 +174,8 @@
   "entrenadores": {
     "Levante": 0,
     "Racing": 5,
-    "Málaga": 2,
-    "Athletic": 2,
+    "Málaga": 0,
+    "Athletic": 5,
     "Betis": 0,
     "Rayo": 5
   },
@@ -843,6 +843,18 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "nico williams": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
