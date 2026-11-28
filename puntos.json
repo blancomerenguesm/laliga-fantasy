@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 21:18:37",
+  "actualizado_en": "28/11 21:20:51",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -137,15 +137,15 @@
     "Tchouaméni": 0,
     "Brahim Díaz": 0,
     "Mbappé": 1,
-    "Vinícius Júnior": 0,
-    "Sivera": 0,
+    "Vinícius Júnior": 1,
+    "Sivera": 1,
     "Nahuel Tenaglia": 0,
     "Ville Koski": 0,
     "Jonny": 0,
     "Pablo Ibáñez": 0,
     "Ángel Pérez": 0,
     "Antonio Blanco": 0,
-    "Denis Suárez": 0,
+    "Denis Suárez": 1,
     "Abde Rebbach": 0,
     "Toni Martínez": 0,
     "Mariano Díaz": 0
@@ -3116,6 +3116,27 @@
     "mbappe": [
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "vinicius junior": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "sivera": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "denis suarez": [
+      {
+        "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
       }
