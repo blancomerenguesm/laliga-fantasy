@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 15:02:33",
+  "actualizado_en": "28/11 15:04:29",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -45,10 +45,10 @@
     "Cucho Hernández": 0,
     "Emil Audero": 2,
     "Ratiu": 0,
-    "Lejeune": 0,
+    "Lejeune": 1,
     "Adrià Pedrosa": 0,
     "Jorge de Frutos": 0,
-    "Isi Palazón": 0,
+    "Isi Palazón": 1,
     "Bouaré": 0,
     "Álvaro García": 0,
     "Unai López": 1,
@@ -821,6 +821,20 @@
       },
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "lejeune": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "isi palazon": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
