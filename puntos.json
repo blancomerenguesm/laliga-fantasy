@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 16:56:37",
+  "actualizado_en": "28/11 16:58:31",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -37,8 +37,8 @@
     "Diego Murillo": -2,
     "Ángel Recio": -2,
     "José Salinas": -2,
-    "David Larrubia": -1,
-    "Cajuste": 0,
+    "David Larrubia": 2,
+    "Cajuste": 5,
     "Izan Merino": -1,
     "Dani Lorenzo": 0,
     "Joaquín Muñoz": -1,
@@ -52,8 +52,8 @@
     "Álex Berenguer": 5,
     "Sancet": 6,
     "Gerenabarrena": 0,
-    "Williams": 1,
-    "Nico Williams": 3,
+    "Williams": 5,
+    "Nico Williams": 8,
     "Álvaro Valles": 7,
     "Héctor Bellerín": 7,
     "Marc Bartra": 5,
@@ -870,12 +870,22 @@
     ],
     "david larrubia": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "cajuste": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
@@ -953,6 +963,16 @@
     ],
     "williams": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
@@ -960,12 +980,22 @@
     ],
     "nico williams": [
       {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       },
