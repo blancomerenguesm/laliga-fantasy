@@ -95,7 +95,7 @@
           "c": false
         },
         {
-          "n": "De jong",
+          "n": "De Jong",
           "t": "Barcelona",
           "p": "",
           "c": false
@@ -444,7 +444,7 @@
     },
     {
       "manager": "Javi",
-      "total": 12,
+      "total": 17,
       "players": [
         {
           "n": "Herrera",
@@ -503,7 +503,7 @@
         {
           "n": "Julián Álvarez",
           "t": "Atleti",
-          "p": 0,
+          "p": 5,
           "c": false
         },
         {
