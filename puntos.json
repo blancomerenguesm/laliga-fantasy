@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 14:26:34",
+  "actualizado_en": "28/11 14:28:31",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -40,7 +40,7 @@
     "Antony": 0,
     "Marc Roca": 0,
     "Isco": 1,
-    "Abde Ezzalzouli": 0,
+    "Abde Ezzalzouli": 1,
     "Cucho Hernández": 0,
     "Emil Audero": 0,
     "Ratiu": 0,
@@ -52,7 +52,7 @@
     "Álvaro García": 0,
     "Unai López": 0,
     "Pathé Ciss": 0,
-    "Sergio Camello": 0
+    "Sergio Camello": -1
   },
   "jugadores_equipos": {
     "Ryan": "Levante",
@@ -756,6 +756,20 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "abde ezzalzouli": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "sergio camello": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ]
