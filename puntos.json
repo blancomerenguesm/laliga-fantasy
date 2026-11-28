@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:40:54",
+  "actualizado_en": "28/11 22:42:36",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -129,7 +129,7 @@
     "Óscar Valentín": 1,
     "Courtois": 0,
     "Konaté": -1,
-    "Huijsen": 1,
+    "Huijsen": 2,
     "Cucurella": -1,
     "Fede Valverde": 0,
     "Arda Güler": 3,
@@ -137,11 +137,11 @@
     "Tchouaméni": 0,
     "Brahim Díaz": 1,
     "Mbappé": 6,
-    "Vinícius Júnior": 0,
+    "Vinícius Júnior": 1,
     "Diomande": 2,
     "Bernardo Silva": 1,
     "Carlos Espí": 0,
-    "Sivera": 1,
+    "Sivera": 0,
     "Nahuel Tenaglia": 3,
     "Ville Koski": 1,
     "Jonny": 1,
@@ -153,7 +153,7 @@
     "Toni Martínez": 3,
     "Mariano Díaz": 4,
     "Guevara": 0,
-    "Valentini": 0,
+    "Valentini": 1,
     "Youssef Enríquez": 0,
     "Aitor Mañas": 0
   },
@@ -3154,7 +3154,7 @@
     "huijsen": [
       {
         "concepto": "Despejes",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -3298,7 +3298,7 @@
       },
       {
         "concepto": "Regates",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -3339,7 +3339,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-2",
+        "puntos": "-3",
         "dazn": false
       }
     ],
@@ -3442,6 +3442,13 @@
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "valentini": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
