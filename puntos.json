@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 15:26:35",
+  "actualizado_en": "28/11 15:28:35",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -44,6 +44,9 @@
     "Abde Ezzalzouli": 1,
     "Cucho Hernández": 0,
     "Fran García": 0,
+    "Aitor Ruibal": 0,
+    "José Morante": 0,
+    "Parrott": 0,
     "Emil Audero": 2,
     "Ratiu": 0,
     "Lejeune": 1,
@@ -54,7 +57,8 @@
     "Álvaro García": 0,
     "Unai López": 1,
     "Pathé Ciss": 1,
-    "Sergio Camello": -2
+    "Sergio Camello": -2,
+    "Tsitaishvili": 0
   },
   "jugadores_equipos": {
     "Ryan": "Levante",
@@ -99,6 +103,9 @@
     "Abde Ezzalzouli": "Betis",
     "Cucho Hernández": "Betis",
     "Fran García": "Betis",
+    "Aitor Ruibal": "Betis",
+    "José Morante": "Betis",
+    "Parrott": "Betis",
     "Emil Audero": "Rayo",
     "Ratiu": "Rayo",
     "Lejeune": "Rayo",
@@ -109,7 +116,8 @@
     "Álvaro García": "Rayo",
     "Unai López": "Rayo",
     "Pathé Ciss": "Rayo",
-    "Sergio Camello": "Rayo"
+    "Sergio Camello": "Rayo",
+    "Tsitaishvili": "Rayo"
   },
   "entrenadores": {
     "Levante": 0,
