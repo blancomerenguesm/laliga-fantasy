@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 19:16:33",
+  "actualizado_en": "28/11 19:18:40",
   "jugadores": {
     "Matías Dituro": -2,
     "Buba Sangaré": -3,
@@ -15,7 +15,7 @@
     "Fernando Niño": -1,
     "Oblak": 0,
     "Marcos Llorente": 0,
-    "Marc Pubill": 0,
+    "Marc Pubill": -1,
     "Hancko": 0,
     "Grimaldo": 8,
     "Kang-In Lee": 5,
@@ -344,6 +344,13 @@
     "fernando nino": [
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "marc pubill": [
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
