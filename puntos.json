@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:24:43",
+  "actualizado_en": "28/11 22:26:34",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -137,7 +137,7 @@
     "Tchouaméni": 0,
     "Brahim Díaz": 1,
     "Mbappé": 1,
-    "Vinícius Júnior": 0,
+    "Vinícius Júnior": -1,
     "Diomande": 0,
     "Bernardo Silva": 0,
     "Carlos Espí": 0,
@@ -145,7 +145,7 @@
     "Nahuel Tenaglia": 2,
     "Ville Koski": 1,
     "Jonny": 2,
-    "Pablo Ibáñez": 0,
+    "Pablo Ibáñez": 1,
     "Ángel Pérez": 6,
     "Antonio Blanco": 0,
     "Denis Suárez": 1,
@@ -3256,6 +3256,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "sivera": [
@@ -3305,6 +3310,13 @@
         "puntos": "1",
         "dazn": false
       },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "pablo ibanez": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
