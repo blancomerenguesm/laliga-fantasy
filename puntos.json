@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 21:48:37",
+  "actualizado_en": "28/11 21:50:58",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -130,9 +130,9 @@
     "Courtois": 1,
     "Konaté": 1,
     "Huijsen": 1,
-    "Cucurella": 0,
+    "Cucurella": 1,
     "Fede Valverde": 1,
-    "Arda Güler": 3,
+    "Arda Güler": 4,
     "Bellingham": -1,
     "Tchouaméni": 0,
     "Brahim Díaz": 1,
@@ -3134,6 +3134,13 @@
         "dazn": false
       }
     ],
+    "cucurella": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "fede valverde": [
       {
         "concepto": "Balones recuperados",
@@ -3154,7 +3161,7 @@
       },
       {
         "concepto": "Regates",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
