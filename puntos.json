@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:38:40",
+  "actualizado_en": "28/11 22:40:54",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -127,7 +127,7 @@
     "Randy Nteka": 1,
     "Pedro Díaz": 2,
     "Óscar Valentín": 1,
-    "Courtois": -1,
+    "Courtois": 0,
     "Konaté": -1,
     "Huijsen": 1,
     "Cucurella": -1,
@@ -142,9 +142,9 @@
     "Bernardo Silva": 1,
     "Carlos Espí": 0,
     "Sivera": 1,
-    "Nahuel Tenaglia": 2,
+    "Nahuel Tenaglia": 3,
     "Ville Koski": 1,
-    "Jonny": 2,
+    "Jonny": 1,
     "Pablo Ibáñez": 1,
     "Ángel Pérez": 5,
     "Antonio Blanco": 0,
@@ -3135,7 +3135,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -3346,7 +3346,7 @@
     "nahuel tenaglia": [
       {
         "concepto": "Despejes",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -3371,6 +3371,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
