@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 19:58:39",
+  "actualizado_en": "28/11 20:01:18",
   "jugadores": {
     "Matías Dituro": -2,
     "Buba Sangaré": 2,
@@ -27,6 +27,8 @@
     "Julián Álvarez": 4,
     "Koke": 0,
     "Jonathan David": 0,
+    "Johnny Cardoso": 0,
+    "Mendoza": 0,
     "Ryan": 7,
     "Nacho Pérez": 4,
     "Adrián de la Fuente": 2,
@@ -147,6 +149,8 @@
     "Julián Álvarez": "Atleti",
     "Koke": "Atleti",
     "Jonathan David": "Atleti",
+    "Johnny Cardoso": "Atleti",
+    "Mendoza": "Atleti",
     "Ryan": "Levante",
     "Nacho Pérez": "Levante",
     "Adrián de la Fuente": "Levante",
