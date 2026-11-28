@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 16:20:52",
+  "actualizado_en": "28/11 16:22:33",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -80,7 +80,7 @@
     "Álvaro García": 4,
     "Unai López": 6,
     "Pathé Ciss": 11,
-    "Sergio Camello": 2,
+    "Sergio Camello": 3,
     "Tsitaishvili": 2,
     "Randy Nteka": 1,
     "Pedro Díaz": 2,
@@ -1460,6 +1460,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "tsitaishvili": [
