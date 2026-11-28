@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 16:24:36",
+  "actualizado_en": "28/11 16:26:31",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -32,7 +32,7 @@
     "Pablo García": 14,
     "Hugo Pérez Sañudo": 0,
     "Villalibre": 1,
-    "Alfonso Herrero": 0,
+    "Alfonso Herrero": 1,
     "Carlos Puga": 0,
     "Diego Murillo": 0,
     "Ángel Recio": 0,
@@ -48,7 +48,7 @@
     "Aitor Paredes": 0,
     "Laporte": 0,
     "Yuri Berchiche": 0,
-    "Ruiz de Galarreta": 0,
+    "Ruiz de Galarreta": 1,
     "Álex Berenguer": 0,
     "Sancet": 0,
     "Gerenabarrena": 0,
@@ -814,6 +814,20 @@
     "villalibre": [
       {
         "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "alfonso herrero": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ruiz de galarreta": [
+      {
+        "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
       }
