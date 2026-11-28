@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 21:26:36",
+  "actualizado_en": "28/11 21:28:41",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -141,13 +141,13 @@
     "Sivera": 2,
     "Nahuel Tenaglia": 0,
     "Ville Koski": 0,
-    "Jonny": 0,
+    "Jonny": 1,
     "Pablo Ibáñez": 0,
     "Ángel Pérez": 0,
     "Antonio Blanco": 0,
     "Denis Suárez": 1,
     "Abde Rebbach": 0,
-    "Toni Martínez": 0,
+    "Toni Martínez": 4,
     "Mariano Díaz": 0
   },
   "jugadores_equipos": {
@@ -3139,10 +3139,24 @@
         "dazn": false
       }
     ],
+    "jonny": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "denis suarez": [
       {
         "concepto": "Balones al área",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "toni martinez": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ]
