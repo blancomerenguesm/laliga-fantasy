@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:36:38",
+  "actualizado_en": "28/11 22:38:40",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -141,7 +141,7 @@
     "Diomande": 2,
     "Bernardo Silva": 1,
     "Carlos Espí": 0,
-    "Sivera": 2,
+    "Sivera": 1,
     "Nahuel Tenaglia": 2,
     "Ville Koski": 1,
     "Jonny": 2,
@@ -154,7 +154,8 @@
     "Mariano Díaz": 4,
     "Guevara": 0,
     "Valentini": 0,
-    "Youssef Enríquez": 0
+    "Youssef Enríquez": 0,
+    "Aitor Mañas": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -309,7 +310,8 @@
     "Mariano Díaz": "Alavés",
     "Guevara": "Alavés",
     "Valentini": "Alavés",
-    "Youssef Enríquez": "Alavés"
+    "Youssef Enríquez": "Alavés",
+    "Aitor Mañas": "Alavés"
   },
   "entrenadores": {
     "Elche": 0,
@@ -3323,6 +3325,11 @@
       {
         "concepto": "Paradas",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
