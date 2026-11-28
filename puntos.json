@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 17:10:54",
+  "actualizado_en": "28/11 17:12:34",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -34,20 +34,20 @@
     "Villalibre": 1,
     "Alfonso Herrero": -3,
     "Carlos Puga": -4,
-    "Diego Murillo": -4,
+    "Diego Murillo": -3,
     "Ángel Recio": -4,
     "José Salinas": -3,
     "David Larrubia": 1,
     "Cajuste": 4,
     "Izan Merino": -2,
     "Dani Lorenzo": -1,
-    "Joaquín Muñoz": -1,
+    "Joaquín Muñoz": 0,
     "Adrián Niño": -2,
     "Unai Simón": 0,
     "Hugo Rincón": 8,
     "Aitor Paredes": 0,
     "Laporte": 0,
-    "Yuri Berchiche": 0,
+    "Yuri Berchiche": 1,
     "Ruiz de Galarreta": 0,
     "Álex Berenguer": 6,
     "Sancet": 6,
@@ -849,6 +849,11 @@
     ],
     "diego murillo": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-4",
         "dazn": false
@@ -931,6 +936,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "adrian nino": [
@@ -953,6 +963,13 @@
       },
       {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "yuri berchiche": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
