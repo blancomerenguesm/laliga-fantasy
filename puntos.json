@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 21:42:42",
+  "actualizado_en": "28/11 21:44:36",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -127,7 +127,7 @@
     "Randy Nteka": 1,
     "Pedro Díaz": 2,
     "Óscar Valentín": 1,
-    "Courtois": 0,
+    "Courtois": 1,
     "Konaté": 0,
     "Huijsen": 1,
     "Cucurella": 0,
@@ -135,7 +135,7 @@
     "Arda Güler": 3,
     "Bellingham": -1,
     "Tchouaméni": 0,
-    "Brahim Díaz": 0,
+    "Brahim Díaz": 1,
     "Mbappé": 1,
     "Vinícius Júnior": 1,
     "Sivera": 1,
@@ -3113,6 +3113,13 @@
         "dazn": false
       }
     ],
+    "courtois": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "huijsen": [
       {
         "concepto": "Despejes",
@@ -3158,6 +3165,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "brahim diaz": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
