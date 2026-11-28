@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 17:16:40",
+  "actualizado_en": "28/11 17:18:34",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -41,7 +41,7 @@
     "Cajuste": 4,
     "Izan Merino": -2,
     "Dani Lorenzo": -1,
-    "Joaquín Muñoz": 0,
+    "Joaquín Muñoz": -1,
     "Adrián Niño": -2,
     "Unai Simón": 0,
     "Hugo Rincón": 8,
@@ -930,11 +930,6 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Regates",
-        "puntos": "1",
         "dazn": false
       },
       {
