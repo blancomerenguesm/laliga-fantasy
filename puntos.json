@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 21:32:38",
+  "actualizado_en": "28/11 21:34:34",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -129,16 +129,16 @@
     "Óscar Valentín": 1,
     "Courtois": 0,
     "Konaté": 0,
-    "Huijsen": 0,
+    "Huijsen": 1,
     "Cucurella": 0,
-    "Fede Valverde": 0,
+    "Fede Valverde": 1,
     "Arda Güler": 0,
     "Bellingham": 0,
     "Tchouaméni": 0,
     "Brahim Díaz": 0,
     "Mbappé": 1,
     "Vinícius Júnior": 1,
-    "Sivera": 2,
+    "Sivera": 1,
     "Nahuel Tenaglia": 1,
     "Ville Koski": 0,
     "Jonny": 1,
@@ -3113,6 +3113,20 @@
         "dazn": false
       }
     ],
+    "huijsen": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "fede valverde": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "mbappe": [
       {
         "concepto": "Asistencias sin gol",
@@ -3136,6 +3150,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
