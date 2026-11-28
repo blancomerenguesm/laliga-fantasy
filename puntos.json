@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 14:28:31",
+  "actualizado_en": "28/11 14:31:00",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -52,7 +52,7 @@
     "Álvaro García": 0,
     "Unai López": 0,
     "Pathé Ciss": 0,
-    "Sergio Camello": -1
+    "Sergio Camello": -2
   },
   "jugadores_equipos": {
     "Ryan": "Levante",
@@ -769,6 +769,11 @@
     "sergio camello": [
       {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
