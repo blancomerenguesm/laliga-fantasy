@@ -1,12 +1,12 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 19:01:12",
+  "actualizado_en": "28/11 19:02:37",
   "jugadores": {
     "Matías Dituro": -2,
     "Buba Sangaré": -2,
     "Víctor Chust": -2,
     "Roy Revivo": -2,
-    "Martim Neto": -1,
+    "Martim Neto": 4,
     "Lucas Cepeda": -1,
     "Federico Redondo": -3,
     "Javi Morcillo": 0,
@@ -20,7 +20,7 @@
     "Grimaldo": 8,
     "Kang-In Lee": 5,
     "Giuliano Simeone": 0,
-    "Pablo Barrios": 0,
+    "Pablo Barrios": 1,
     "Hjulmand": 0,
     "Álex Baena": 0,
     "Julián Álvarez": 0,
@@ -276,6 +276,11 @@
     ],
     "martim neto": [
       {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -349,6 +354,13 @@
       {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      }
+    ],
+    "pablo barrios": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
