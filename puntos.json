@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 14:32:34",
+  "actualizado_en": "28/11 14:34:31",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -33,7 +33,7 @@
     "Villalibre": 1,
     "Álvaro Valles": 0,
     "Héctor Bellerín": 0,
-    "Marc Bartra": 0,
+    "Marc Bartra": 1,
     "Natan": 0,
     "Junior Firpo": 0,
     "Fornals": 0,
@@ -748,6 +748,13 @@
     "villalibre": [
       {
         "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "marc bartra": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
