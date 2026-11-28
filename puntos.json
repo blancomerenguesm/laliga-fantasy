@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:46:35",
+  "actualizado_en": "28/11 22:48:44",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -130,10 +130,10 @@
     "Courtois": 0,
     "Konaté": -1,
     "Huijsen": 2,
-    "Cucurella": -1,
+    "Cucurella": -2,
     "Fede Valverde": -1,
     "Arda Güler": 3,
-    "Bellingham": 2,
+    "Bellingham": 4,
     "Tchouaméni": 0,
     "Brahim Díaz": 1,
     "Mbappé": 7,
@@ -141,7 +141,7 @@
     "Diomande": 2,
     "Bernardo Silva": 1,
     "Carlos Espí": 1,
-    "Sivera": 1,
+    "Sivera": 2,
     "Nahuel Tenaglia": 3,
     "Ville Koski": 1,
     "Jonny": 1,
@@ -153,7 +153,7 @@
     "Toni Martínez": 3,
     "Mariano Díaz": 4,
     "Guevara": 0,
-    "Valentini": 1,
+    "Valentini": -1,
     "Youssef Enríquez": 0,
     "Aitor Mañas": 0
   },
@@ -3178,6 +3178,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "fede valverde": [
@@ -3228,6 +3233,11 @@
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Penaltis provados",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -3346,7 +3356,7 @@
     "sivera": [
       {
         "concepto": "Paradas",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -3472,6 +3482,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Penaltis cometidos",
+        "puntos": "-2",
         "dazn": false
       }
     ]
