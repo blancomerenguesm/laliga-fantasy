@@ -1,18 +1,18 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 18:38:36",
+  "actualizado_en": "28/11 18:40:50",
   "jugadores": {
     "Matías Dituro": 0,
     "Buba Sangaré": 0,
     "Víctor Chust": 0,
-    "Roy Revivo": 0,
+    "Roy Revivo": -2,
     "Martim Neto": 0,
     "Lucas Cepeda": 0,
     "Federico Redondo": -2,
     "Javi Morcillo": 0,
-    "Germán Valera": 0,
+    "Germán Valera": -1,
     "Gonzalo Villar": 0,
-    "Fernando Niño": 0,
+    "Fernando Niño": -1,
     "Oblak": 0,
     "Marcos Llorente": 0,
     "Marc Pubill": 0,
@@ -246,10 +246,31 @@
     "Rayo": 5
   },
   "desgloses": {
+    "roy revivo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "federico redondo": [
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "german valera": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "fernando nino": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
