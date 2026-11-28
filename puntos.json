@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 20:06:37",
+  "actualizado_en": "28/11 20:08:36",
   "jugadores": {
     "Matías Dituro": -2,
     "Buba Sangaré": 2,
@@ -14,6 +14,8 @@
     "Gonzalo Villar": -1,
     "Fernando Niño": -1,
     "Diangana": 0,
+    "Josan": 0,
+    "Ali Houary": 0,
     "Oblak": -2,
     "Marcos Llorente": -2,
     "Marc Pubill": -3,
@@ -136,6 +138,8 @@
     "Gonzalo Villar": "Elche",
     "Fernando Niño": "Elche",
     "Diangana": "Elche",
+    "Josan": "Elche",
+    "Ali Houary": "Elche",
     "Oblak": "Atleti",
     "Marcos Llorente": "Atleti",
     "Marc Pubill": "Atleti",
