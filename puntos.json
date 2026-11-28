@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 14:44:30",
+  "actualizado_en": "28/11 14:46:30",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -31,10 +31,10 @@
     "André Almeida": 10,
     "Pablo García": 14,
     "Villalibre": 1,
-    "Álvaro Valles": 0,
+    "Álvaro Valles": 1,
     "Héctor Bellerín": 0,
     "Marc Bartra": 1,
-    "Natan": 0,
+    "Natan": 1,
     "Junior Firpo": 0,
     "Fornals": 0,
     "Antony": 0,
@@ -42,7 +42,7 @@
     "Isco": 1,
     "Abde Ezzalzouli": 1,
     "Cucho Hernández": 0,
-    "Emil Audero": 1,
+    "Emil Audero": 2,
     "Ratiu": 0,
     "Lejeune": 0,
     "Adrià Pedrosa": 0,
@@ -752,7 +752,21 @@
         "dazn": false
       }
     ],
+    "alvaro valles": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "marc bartra": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "natan": [
       {
         "concepto": "Despejes",
         "puntos": "1",
@@ -774,6 +788,11 @@
       }
     ],
     "emil audero": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
