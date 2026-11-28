@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 15:48:32",
+  "actualizado_en": "28/11 15:50:51",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -61,7 +61,8 @@
     "Sergio Camello": -2,
     "Tsitaishvili": 0,
     "Randy Nteka": 0,
-    "Pedro Díaz": 0
+    "Pedro Díaz": 0,
+    "Óscar Valentín": 0
   },
   "jugadores_equipos": {
     "Ryan": "Levante",
@@ -123,7 +124,8 @@
     "Sergio Camello": "Rayo",
     "Tsitaishvili": "Rayo",
     "Randy Nteka": "Rayo",
-    "Pedro Díaz": "Rayo"
+    "Pedro Díaz": "Rayo",
+    "Óscar Valentín": "Rayo"
   },
   "entrenadores": {
     "Levante": 0,
