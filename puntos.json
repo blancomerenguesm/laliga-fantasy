@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 18:46:39",
+  "actualizado_en": "28/11 18:48:33",
   "jugadores": {
     "Matías Dituro": -2,
     "Buba Sangaré": -2,
@@ -9,7 +9,7 @@
     "Martim Neto": -1,
     "Lucas Cepeda": -1,
     "Federico Redondo": -3,
-    "Javi Morcillo": -1,
+    "Javi Morcillo": 0,
     "Germán Valera": -1,
     "Gonzalo Villar": -1,
     "Fernando Niño": -1,
@@ -304,6 +304,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
