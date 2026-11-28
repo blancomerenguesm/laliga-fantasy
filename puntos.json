@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 18:36:32",
+  "actualizado_en": "28/11 18:38:36",
   "jugadores": {
     "Matías Dituro": 0,
     "Buba Sangaré": 0,
@@ -8,7 +8,7 @@
     "Roy Revivo": 0,
     "Martim Neto": 0,
     "Lucas Cepeda": 0,
-    "Federico Redondo": 0,
+    "Federico Redondo": -2,
     "Javi Morcillo": 0,
     "Germán Valera": 0,
     "Gonzalo Villar": 0,
@@ -17,7 +17,7 @@
     "Marcos Llorente": 0,
     "Marc Pubill": 0,
     "Hancko": 0,
-    "Grimaldo": 0,
+    "Grimaldo": 8,
     "Kang-In Lee": 0,
     "Giuliano Simeone": 0,
     "Pablo Barrios": 0,
@@ -246,6 +246,25 @@
     "Rayo": 5
   },
   "desgloses": {
+    "federico redondo": [
+      {
+        "concepto": "Penaltis cometidos",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "grimaldo": [
+      {
+        "concepto": "Goles",
+        "puntos": "6",
+        "dazn": false
+      },
+      {
+        "concepto": "Penaltis provados",
+        "puntos": "2",
+        "dazn": false
+      }
+    ],
     "ryan": [
       {
         "concepto": "Minutos Jugados",
