@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 21:44:36",
+  "actualizado_en": "28/11 21:46:37",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -128,7 +128,7 @@
     "Pedro Díaz": 2,
     "Óscar Valentín": 1,
     "Courtois": 1,
-    "Konaté": 0,
+    "Konaté": 1,
     "Huijsen": 1,
     "Cucurella": 0,
     "Fede Valverde": 1,
@@ -3116,6 +3116,13 @@
     "courtois": [
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "konate": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
