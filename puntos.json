@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 14:40:49",
+  "actualizado_en": "28/11 14:42:29",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -51,7 +51,7 @@
     "Bouaré": 0,
     "Álvaro García": 0,
     "Unai López": 0,
-    "Pathé Ciss": 0,
+    "Pathé Ciss": 1,
     "Sergio Camello": -2
   },
   "jugadores_equipos": {
@@ -774,6 +774,13 @@
       }
     ],
     "emil audero": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "pathe ciss": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
