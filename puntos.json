@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:31:09",
+  "actualizado_en": "28/11 22:32:39",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -133,7 +133,7 @@
     "Cucurella": -1,
     "Fede Valverde": 0,
     "Arda Güler": 3,
-    "Bellingham": -2,
+    "Bellingham": 1,
     "Tchouaméni": 0,
     "Brahim Díaz": 1,
     "Mbappé": 1,
@@ -3216,6 +3216,11 @@
       }
     ],
     "bellingham": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
