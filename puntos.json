@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 19:44:34",
+  "actualizado_en": "28/11 19:46:33",
   "jugadores": {
     "Matías Dituro": -2,
     "Buba Sangaré": 3,
@@ -21,7 +21,7 @@
     "Kang-In Lee": 3,
     "Giuliano Simeone": -1,
     "Pablo Barrios": 0,
-    "Hjulmand": -1,
+    "Hjulmand": 0,
     "Álex Baena": 2,
     "Julián Álvarez": 4,
     "Ryan": 7,
@@ -448,6 +448,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
