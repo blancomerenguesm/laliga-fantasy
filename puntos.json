@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 17:01:11",
+  "actualizado_en": "28/11 17:02:34",
   "jugadores": {
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -44,7 +44,7 @@
     "Joaquín Muñoz": -1,
     "Adrián Niño": -1,
     "Unai Simón": 0,
-    "Hugo Rincón": 1,
+    "Hugo Rincón": 2,
     "Aitor Paredes": 0,
     "Laporte": 0,
     "Yuri Berchiche": 0,
@@ -921,6 +921,11 @@
     "hugo rincon": [
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
