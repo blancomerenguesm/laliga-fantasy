@@ -1,9 +1,9 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 19:40:54",
+  "actualizado_en": "28/11 19:42:43",
   "jugadores": {
     "Matías Dituro": -2,
-    "Buba Sangaré": -3,
+    "Buba Sangaré": 3,
     "Víctor Chust": -2,
     "Roy Revivo": -2,
     "Martim Neto": 5,
@@ -16,13 +16,13 @@
     "Oblak": 0,
     "Marcos Llorente": 0,
     "Marc Pubill": -1,
-    "Hancko": 0,
+    "Hancko": -2,
     "Grimaldo": 8,
     "Kang-In Lee": 4,
     "Giuliano Simeone": 0,
     "Pablo Barrios": 1,
-    "Hjulmand": 0,
-    "Álex Baena": 3,
+    "Hjulmand": -1,
+    "Álex Baena": 2,
     "Julián Álvarez": 5,
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -255,6 +255,11 @@
     ],
     "buba sangare": [
       {
+        "concepto": "Goles",
+        "puntos": "6",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -355,6 +360,13 @@
         "dazn": false
       }
     ],
+    "hancko": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "grimaldo": [
       {
         "concepto": "Goles",
@@ -386,10 +398,22 @@
         "dazn": false
       }
     ],
+    "hjulmand": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "alex baena": [
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
