@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:14:35",
+  "actualizado_en": "28/11 22:16:37",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -136,11 +136,11 @@
     "Bellingham": -1,
     "Tchouaméni": 0,
     "Brahim Díaz": 1,
-    "Mbappé": 1,
+    "Mbappé": 2,
     "Vinícius Júnior": 1,
     "Diomande": 0,
     "Bernardo Silva": 0,
-    "Sivera": 1,
+    "Sivera": 2,
     "Nahuel Tenaglia": 1,
     "Ville Koski": 1,
     "Jonny": 2,
@@ -3198,6 +3198,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "vinicius junior": [
@@ -3215,7 +3220,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
