@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "28/11 22:32:39",
+  "actualizado_en": "28/11 22:34:38",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -133,13 +133,13 @@
     "Cucurella": -1,
     "Fede Valverde": 0,
     "Arda Güler": 3,
-    "Bellingham": 1,
+    "Bellingham": 2,
     "Tchouaméni": 0,
     "Brahim Díaz": 1,
-    "Mbappé": 1,
+    "Mbappé": 5,
     "Vinícius Júnior": 0,
     "Diomande": 1,
-    "Bernardo Silva": 0,
+    "Bernardo Silva": 1,
     "Carlos Espí": 0,
     "Sivera": 2,
     "Nahuel Tenaglia": 2,
@@ -150,7 +150,7 @@
     "Antonio Blanco": 0,
     "Denis Suárez": 1,
     "Abde Rebbach": 1,
-    "Toni Martínez": 4,
+    "Toni Martínez": 3,
     "Mariano Díaz": 4,
     "Guevara": 0,
     "Valentini": 0
@@ -3227,6 +3227,11 @@
         "dazn": false
       },
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -3241,6 +3246,11 @@
     ],
     "mbappe": [
       {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
@@ -3253,6 +3263,16 @@
       {
         "concepto": "Tiros a puerta",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -3279,6 +3299,13 @@
       }
     ],
     "diomande": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "bernardo silva": [
       {
         "concepto": "Regates",
         "puntos": "1",
@@ -3375,6 +3402,11 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
