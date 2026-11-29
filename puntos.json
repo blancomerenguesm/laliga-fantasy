@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:50:56",
+  "actualizado_en": "29/11 21:52:40",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -224,18 +224,18 @@
     "Alex Remiro": -1,
     "Jon Aramburu": -3,
     "Jon Martín": -1,
-    "Mamadou Sarr": -1,
+    "Mamadou Sarr": 0,
     "Sergio Gómez": -2,
-    "Kubo": 2,
+    "Kubo": 1,
     "Sucic": -1,
-    "Gorrotxategi": 0,
+    "Gorrotxategi": -1,
     "Carlos Soler": -1,
     "Oskarsson": -1,
     "Guedes": -2,
     "Vlachodimos": 1,
     "Juan Iglesias": 4,
     "Andrés Castrín": 1,
-    "Kike Salas": -1,
+    "Kike Salas": -2,
     "Gabriel Suazo": 1,
     "Agoumé": 0,
     "Rubén Vargas": 4,
@@ -5356,6 +5356,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "sergio gomez": [
@@ -5380,6 +5385,11 @@
         "concepto": "Regates",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "sucic": [
@@ -5398,6 +5408,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -5454,6 +5469,11 @@
       }
     ],
     "kike salas": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
