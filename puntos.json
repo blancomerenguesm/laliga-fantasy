@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 14:34:46",
+  "actualizado_en": "29/11 14:36:35",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -157,7 +157,7 @@
     "Selu Diallo": 1,
     "Youssef Enríquez": 2,
     "Aitor Mañas": 1,
-    "Dimitrievski": 0,
+    "Dimitrievski": 1,
     "Arnau Martínez": 0,
     "César Tárrega": 0,
     "Copete": 1,
@@ -3821,6 +3821,13 @@
     "aitor manas": [
       {
         "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "dimitrievski": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
