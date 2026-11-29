@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 20:16:46",
+  "actualizado_en": "29/11 20:18:52",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
@@ -20,11 +20,11 @@
     "El-Abdellaoui": 0,
     "Gulácsi": 2,
     "Alex Freeman": 1,
-    "Logan Costa": 4,
+    "Logan Costa": 5,
     "Renato Veiga": 0,
     "Carlos Romero": 1,
     "Buchanan": 1,
-    "Carlos Macia": 0,
+    "Carlos Macia": -1,
     "Pape Gueye": 0,
     "Comesaña": 4,
     "Mikautadze": 8,
@@ -32,6 +32,8 @@
     "Santiago Mouriño": -1,
     "Sergi Cardona": 0,
     "Alberto Moleiro": 0,
+    "Gerard Moreno": 0,
+    "Ayoze Pérez": 0,
     "Leo Román": 2,
     "Adriá Altimira": -2,
     "Loureiro": 0,
@@ -282,6 +284,8 @@
     "Santiago Mouriño": "Villarreal",
     "Sergi Cardona": "Villarreal",
     "Alberto Moleiro": "Villarreal",
+    "Gerard Moreno": "Villarreal",
+    "Ayoze Pérez": "Villarreal",
     "Leo Román": "Deportivo",
     "Adriá Altimira": "Deportivo",
     "Loureiro": "Deportivo",
@@ -714,7 +718,7 @@
     "logan costa": [
       {
         "concepto": "Despejes",
-        "puntos": "3",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -739,6 +743,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "carlos macia": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
