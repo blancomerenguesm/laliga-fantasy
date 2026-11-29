@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:38:39",
+  "actualizado_en": "29/11 21:40:55",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -226,14 +226,14 @@
     "Jon Martín": 0,
     "Mamadou Sarr": 1,
     "Sergio Gómez": 0,
-    "Kubo": 0,
+    "Kubo": 1,
     "Sucic": 0,
     "Gorrotxategi": 1,
     "Carlos Soler": 0,
     "Oskarsson": 0,
     "Guedes": 0,
     "Vlachodimos": 1,
-    "Juan Iglesias": 0,
+    "Juan Iglesias": 1,
     "Andrés Castrín": 1,
     "Kike Salas": -1,
     "Gabriel Suazo": 1,
@@ -5324,6 +5324,13 @@
         "dazn": false
       }
     ],
+    "kubo": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "gorrotxategi": [
       {
         "concepto": "Balones recuperados",
@@ -5334,6 +5341,13 @@
     "vlachodimos": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "juan iglesias": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
