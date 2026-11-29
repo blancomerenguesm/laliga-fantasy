@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:44:46",
+  "actualizado_en": "29/11 22:46:48",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -223,7 +223,7 @@
     "Aitor Mañas": 1,
     "Alex Remiro": 0,
     "Jon Aramburu": -3,
-    "Jon Martín": 1,
+    "Jon Martín": 0,
     "Mamadou Sarr": -1,
     "Sergio Gómez": -2,
     "Kubo": 0,
@@ -5381,6 +5381,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
