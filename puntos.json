@@ -1,13 +1,13 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 20:01:28",
+  "actualizado_en": "29/11 20:02:39",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
     "Álvaro Núñez": -1,
     "Sebastián Cáceres": 0,
     "Marcos Alonso": -3,
-    "Javi Galán": -4,
+    "Javi Galán": -3,
     "Hugo Álvarez": -2,
     "Ilaix Moriba": 0,
     "Swedberg": 2,
@@ -15,6 +15,7 @@
     "Ferran Jutglà": 3,
     "Pablo Durán": 0,
     "Hugo Burcio": 0,
+    "Iago Aspas": 0,
     "Gulácsi": 1,
     "Alex Freeman": 0,
     "Logan Costa": 4,
@@ -260,6 +261,7 @@
     "Ferran Jutglà": "Celta",
     "Pablo Durán": "Celta",
     "Hugo Burcio": "Celta",
+    "Iago Aspas": "Celta",
     "Gulácsi": "Villarreal",
     "Alex Freeman": "Villarreal",
     "Logan Costa": "Villarreal",
@@ -589,6 +591,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
