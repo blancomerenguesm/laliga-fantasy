@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:18:39",
+  "actualizado_en": "29/11 22:21:02",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -234,7 +234,7 @@
     "Guedes": -2,
     "Oyarzabal": 3,
     "Vlachodimos": 1,
-    "Juan Iglesias": 6,
+    "Juan Iglesias": 5,
     "Andrés Castrín": 1,
     "Kike Salas": -2,
     "Gabriel Suazo": 1,
@@ -5502,6 +5502,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
