@@ -1,13 +1,13 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 20:18:52",
+  "actualizado_en": "29/11 20:21:05",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
     "Álvaro Núñez": -1,
     "Sebastián Cáceres": 0,
     "Marcos Alonso": -2,
-    "Javi Galán": -3,
+    "Javi Galán": -4,
     "Hugo Álvarez": -2,
     "Ilaix Moriba": 0,
     "Swedberg": 2,
@@ -25,11 +25,11 @@
     "Carlos Romero": 1,
     "Buchanan": 1,
     "Carlos Macia": -1,
-    "Pape Gueye": 0,
+    "Pape Gueye": -1,
     "Comesaña": 4,
     "Mikautadze": 8,
     "Oluwaseyi": 1,
-    "Santiago Mouriño": -1,
+    "Santiago Mouriño": 0,
     "Sergi Cardona": 0,
     "Alberto Moleiro": 0,
     "Gerard Moreno": 0,
@@ -622,7 +622,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-2",
+        "puntos": "-3",
         "dazn": false
       }
     ],
@@ -763,6 +763,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "comesana": [
@@ -812,6 +817,11 @@
       }
     ],
     "santiago mourino": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
