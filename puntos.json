@@ -1,12 +1,12 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 20:14:44",
+  "actualizado_en": "29/11 20:16:46",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
-    "Álvaro Núñez": -2,
+    "Álvaro Núñez": -1,
     "Sebastián Cáceres": 0,
-    "Marcos Alonso": -3,
+    "Marcos Alonso": -2,
     "Javi Galán": -3,
     "Hugo Álvarez": -2,
     "Ilaix Moriba": 0,
@@ -562,7 +562,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -592,6 +592,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
