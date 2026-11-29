@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:42:40",
+  "actualizado_en": "29/11 21:44:42",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -228,9 +228,9 @@
     "Sergio Gómez": -2,
     "Kubo": 0,
     "Sucic": -1,
-    "Gorrotxategi": 1,
+    "Gorrotxategi": 0,
     "Carlos Soler": -1,
-    "Oskarsson": 0,
+    "Oskarsson": -1,
     "Guedes": -1,
     "Vlachodimos": 1,
     "Juan Iglesias": 1,
@@ -5381,12 +5381,24 @@
     ],
     "gorrotxategi": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
     ],
     "carlos soler": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "oskarsson": [
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
