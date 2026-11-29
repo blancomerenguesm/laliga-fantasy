@@ -1,18 +1,18 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:48:39",
+  "actualizado_en": "29/11 19:50:57",
   "jugadores": {
-    "Radu": 1,
-    "Javi Rueda": -2,
-    "Álvaro Núñez": 0,
-    "Sebastián Cáceres": 0,
-    "Marcos Alonso": 0,
-    "Javi Galán": -1,
-    "Hugo Álvarez": 0,
-    "Ilaix Moriba": 1,
-    "Swedberg": 3,
-    "Antañón": 0,
-    "Ferran Jutglà": 4,
+    "Radu": -1,
+    "Javi Rueda": -4,
+    "Álvaro Núñez": -2,
+    "Sebastián Cáceres": -2,
+    "Marcos Alonso": -2,
+    "Javi Galán": -3,
+    "Hugo Álvarez": -1,
+    "Ilaix Moriba": 0,
+    "Swedberg": 2,
+    "Antañón": -1,
+    "Ferran Jutglà": 3,
     "Gulácsi": 1,
     "Alex Freeman": 0,
     "Logan Costa": 2,
@@ -21,8 +21,8 @@
     "Buchanan": 1,
     "Carlos Macia": 0,
     "Pape Gueye": 0,
-    "Comesaña": -1,
-    "Mikautadze": 3,
+    "Comesaña": 3,
+    "Mikautadze": 8,
     "Oluwaseyi": 1,
     "Santiago Mouriño": 0,
     "Leo Román": 2,
@@ -508,12 +508,22 @@
   "desgloses": {
     "radu": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
     ],
     "javi rueda": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
@@ -530,14 +540,52 @@
         "dazn": false
       }
     ],
+    "alvaro nunez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "sebastian caceres": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "marcos alonso": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "javi galan": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
+    "hugo alvarez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "ilaix moriba": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -549,12 +597,29 @@
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "antanon": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "ferran jutgla": [
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -600,6 +665,16 @@
     ],
     "comesana": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
@@ -608,12 +683,17 @@
     "mikautadze": [
       {
         "concepto": "Goles",
-        "puntos": "4",
+        "puntos": "8",
         "dazn": false
       },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       }
     ],
