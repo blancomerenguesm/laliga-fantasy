@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:46:48",
+  "actualizado_en": "29/11 22:48:47",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -225,7 +225,7 @@
     "Jon Aramburu": -3,
     "Jon Martín": 0,
     "Mamadou Sarr": -1,
-    "Sergio Gómez": -2,
+    "Sergio Gómez": -1,
     "Kubo": 0,
     "Sucic": 4,
     "Gorrotxategi": 0,
@@ -242,11 +242,11 @@
     "Andrés Castrín": 1,
     "Kike Salas": -2,
     "Gabriel Suazo": 1,
-    "Agoumé": 2,
+    "Agoumé": 6,
     "Rubén Vargas": 4,
     "Guridi": -1,
     "Félix Correia": 5,
-    "Fofana": 1,
+    "Fofana": 2,
     "Lucas Stassin": -1,
     "Giorgi Kochorashvili": 0,
     "Isaac Romero": 0,
@@ -5413,6 +5413,11 @@
     ],
     "sergio gomez": [
       {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -5604,6 +5609,16 @@
     ],
     "agoume": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "2",
         "dazn": false
@@ -5646,6 +5661,11 @@
       }
     ],
     "fofana": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
