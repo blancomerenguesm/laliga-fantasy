@@ -44,12 +44,12 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 11,
+      "total": 34,
       "players": [
         {
           "n": "M. Dituro",
           "t": "Elche",
-          "p": -2,
+          "p": 1,
           "c": false
         },
         {
@@ -61,7 +61,7 @@
         {
           "n": "Hancko",
           "t": "Atleti",
-          "p": 0,
+          "p": 2,
           "c": false
         },
         {
@@ -85,13 +85,13 @@
         {
           "n": "Bellingham",
           "t": "Real Madrid",
-          "p": "",
+          "p": 6,
           "c": true
         },
         {
           "n": "Tchouameni",
           "t": "Real Madrid",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -109,7 +109,7 @@
         {
           "n": "Giuliano Simeone",
           "t": "Atleti",
-          "p": 0,
+          "p": 4,
           "c": false
         }
       ],
@@ -124,12 +124,12 @@
     },
     {
       "manager": "Álex",
-      "total": 33,
+      "total": 43,
       "players": [
         {
           "n": "Oblak",
           "t": "Atleti",
-          "p": 0,
+          "p": 4,
           "c": true
         },
         {
@@ -183,7 +183,7 @@
         {
           "n": "Umar Sadiq",
           "t": "Valencia",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -196,7 +196,7 @@
       "coach": {
         "n": "Aguirre",
         "t": "Valencia",
-        "p": ""
+        "p": 2
       },
       "historicPoints": 887,
       "debt": 6.666666666666667,
@@ -204,7 +204,7 @@
     },
     {
       "manager": "Roy",
-      "total": 6,
+      "total": 13,
       "players": [
         {
           "n": "Gulácsi",
@@ -245,25 +245,25 @@
         {
           "n": "Valverde",
           "t": "Real Madrid",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
           "n": "Rubén García",
           "t": "Osasuna",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
           "n": "Raúl Moro",
           "t": "Osasuna",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
           "n": "Raba",
           "t": "Valencia",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -284,7 +284,7 @@
     },
     {
       "manager": "Humanes",
-      "total": 36,
+      "total": 37,
       "players": [
         {
           "n": "Ryan",
@@ -295,7 +295,7 @@
         {
           "n": "Gaya",
           "t": "Valencia",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -313,7 +313,7 @@
         {
           "n": "Diego Rico",
           "t": "Osasuna",
-          "p": "",
+          "p": -1,
           "c": false
         },
         {
@@ -325,7 +325,7 @@
         {
           "n": "Guido Rodríguez",
           "t": "Valencia",
-          "p": "",
+          "p": -1,
           "c": false
         },
         {
@@ -349,7 +349,7 @@
         {
           "n": "Cepeda",
           "t": "Elche",
-          "p": -1,
+          "p": 2,
           "c": false
         }
       ],
@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 13,
+      "total": 40,
       "players": [
         {
           "n": "Audero",
@@ -393,7 +393,7 @@
         {
           "n": "Rosier",
           "t": "Osasuna",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -411,13 +411,13 @@
         {
           "n": "Javier Guerra",
           "t": "Valencia",
-          "p": "",
+          "p": -1,
           "c": false
         },
         {
           "n": "Pepelu",
           "t": "Valencia",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -429,14 +429,14 @@
         {
           "n": "Mbappe",
           "t": "Real Madrid",
-          "p": "",
+          "p": 13,
           "c": true
         }
       ],
       "coach": {
         "n": "Mourinho",
         "t": "Real Madrid",
-        "p": ""
+        "p": 0
       },
       "historicPoints": 801,
       "debt": 10.166666666666666,
@@ -444,17 +444,17 @@
     },
     {
       "manager": "Javi",
-      "total": 17,
+      "total": 57,
       "players": [
         {
           "n": "Herrera",
           "t": "Osasuna",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
-          "n": "Maffeo",
-          "t": "Valencia",
+          "n": "Boselli",
+          "t": "Getafe",
           "p": "",
           "c": false
         },
@@ -473,7 +473,7 @@
         {
           "n": "Huijsen",
           "t": "Real Madrid",
-          "p": "",
+          "p": 6,
           "c": false
         },
         {
@@ -491,19 +491,19 @@
         {
           "n": "Guler",
           "t": "Real Madrid",
-          "p": "",
+          "p": 9,
           "c": true
         },
         {
           "n": "Ángel Pérez",
           "t": "Alavés",
-          "p": "",
+          "p": 10,
           "c": false
         },
         {
           "n": "Julián Álvarez",
           "t": "Atleti",
-          "p": 5,
+          "p": 11,
           "c": false
         },
         {
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 43,
+      "total": 47,
       "players": [
         {
           "n": "Fortuño",
@@ -547,7 +547,7 @@
         {
           "n": "César Tárrega",
           "t": "Valencia",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -559,7 +559,7 @@
         {
           "n": "Blanco",
           "t": "Alavés",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
@@ -604,7 +604,7 @@
     },
     {
       "manager": "Poty",
-      "total": 43,
+      "total": 42,
       "players": [
         {
           "n": "Joan García",
@@ -651,7 +651,7 @@
         {
           "n": "Luis Rioja",
           "t": "Valencia",
-          "p": "",
+          "p": -1,
           "c": false
         },
         {
@@ -684,7 +684,7 @@
     },
     {
       "manager": "Alberto",
-      "total": 1,
+      "total": 3,
       "players": [
         {
           "n": "Leo Román",
@@ -725,13 +725,13 @@
         {
           "n": "Bernardo",
           "t": "Real Madrid",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
           "n": "Jon Moncayola",
           "t": "Osasuna",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -749,7 +749,7 @@
         {
           "n": "Tete Morente",
           "t": "Elche",
-          "p": "",
+          "p": 0,
           "c": false
         }
       ],
