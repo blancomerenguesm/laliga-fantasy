@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:40:55",
+  "actualizado_en": "29/11 21:42:40",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -221,24 +221,24 @@
     "Selu Diallo": 1,
     "Youssef Enríquez": 2,
     "Aitor Mañas": 1,
-    "Alex Remiro": 1,
-    "Jon Aramburu": 0,
-    "Jon Martín": 0,
-    "Mamadou Sarr": 1,
-    "Sergio Gómez": 0,
-    "Kubo": 1,
-    "Sucic": 0,
+    "Alex Remiro": -1,
+    "Jon Aramburu": -2,
+    "Jon Martín": -1,
+    "Mamadou Sarr": -1,
+    "Sergio Gómez": -2,
+    "Kubo": 0,
+    "Sucic": -1,
     "Gorrotxategi": 1,
-    "Carlos Soler": 0,
+    "Carlos Soler": -1,
     "Oskarsson": 0,
-    "Guedes": 0,
+    "Guedes": -1,
     "Vlachodimos": 1,
     "Juan Iglesias": 1,
     "Andrés Castrín": 1,
     "Kike Salas": -1,
     "Gabriel Suazo": 1,
     "Agoumé": 0,
-    "Rubén Vargas": 0,
+    "Rubén Vargas": 4,
     "Guridi": 0,
     "Félix Correia": 4,
     "Fofana": 0,
@@ -5315,19 +5315,67 @@
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "jon aramburu": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "jon martin": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "mamadou sarr": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
     ],
+    "sergio gomez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "kubo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "sucic": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -5335,6 +5383,20 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "carlos soler": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "guedes": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -5370,6 +5432,13 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ruben vargas": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ],
