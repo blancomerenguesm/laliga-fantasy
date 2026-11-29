@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 20:11:03",
+  "actualizado_en": "29/11 20:12:40",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
@@ -16,7 +16,9 @@
     "Pablo Durán": 0,
     "Hugo Burcio": 0,
     "Iago Aspas": 0,
-    "Gulácsi": 1,
+    "Borja Iglesias": 0,
+    "El-Abdellaoui": 0,
+    "Gulácsi": 2,
     "Alex Freeman": 1,
     "Logan Costa": 4,
     "Renato Veiga": 0,
@@ -27,7 +29,7 @@
     "Comesaña": 4,
     "Mikautadze": 8,
     "Oluwaseyi": 1,
-    "Santiago Mouriño": 0,
+    "Santiago Mouriño": -1,
     "Sergi Cardona": 0,
     "Alberto Moleiro": 0,
     "Leo Román": 2,
@@ -264,6 +266,8 @@
     "Pablo Durán": "Celta",
     "Hugo Burcio": "Celta",
     "Iago Aspas": "Celta",
+    "Borja Iglesias": "Celta",
+    "El-Abdellaoui": "Celta",
     "Gulácsi": "Villarreal",
     "Alex Freeman": "Villarreal",
     "Logan Costa": "Villarreal",
@@ -675,6 +679,11 @@
     ],
     "gulacsi": [
       {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -783,6 +792,13 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "santiago mourino": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
