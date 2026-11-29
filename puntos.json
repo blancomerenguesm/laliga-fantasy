@@ -1,12 +1,12 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 17:04:41",
+  "actualizado_en": "29/11 17:06:38",
   "jugadores": {
     "Leo Román": 0,
     "Adriá Altimira": -2,
     "Loureiro": -2,
     "José Giménez": -1,
-    "Quagliata": -3,
+    "Quagliata": -2,
     "Mella": -1,
     "Amatucci": 2,
     "Marc Casadó": -1,
@@ -22,7 +22,7 @@
     "De Jong": 0,
     "Dani Olmo": 5,
     "Lamine Yamal": 4,
-    "Raphinha": 2,
+    "Raphinha": 3,
     "Gordon": 4,
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -488,6 +488,11 @@
     ],
     "quagliata": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -645,7 +650,7 @@
       },
       {
         "concepto": "Balones al área",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
