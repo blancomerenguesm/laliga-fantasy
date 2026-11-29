@@ -1,10 +1,10 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 20:02:39",
+  "actualizado_en": "29/11 20:04:42",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
-    "Álvaro Núñez": -1,
+    "Álvaro Núñez": -2,
     "Sebastián Cáceres": 0,
     "Marcos Alonso": -3,
     "Javi Galán": -3,
@@ -555,6 +555,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
