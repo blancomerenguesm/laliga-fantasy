@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 15:12:43",
+  "actualizado_en": "29/11 15:14:34",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -157,7 +157,7 @@
     "Selu Diallo": 1,
     "Youssef Enríquez": 2,
     "Aitor Mañas": 1,
-    "Dimitrievski": 1,
+    "Dimitrievski": 2,
     "Arnau Martínez": 1,
     "César Tárrega": 1,
     "Copete": 1,
@@ -174,10 +174,10 @@
     "Herrando": 0,
     "Diego Rico": -1,
     "Aimar Oroz": 0,
-    "Jon Moncayola": 0,
+    "Jon Moncayola": 1,
     "Moi Gómez": 0,
     "Raúl Moro": 3,
-    "Dubasin": 0,
+    "Dubasin": 1,
     "Budimir": 0
   },
   "jugadores_equipos": {
@@ -3828,7 +3828,7 @@
     "dimitrievski": [
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -3912,6 +3912,13 @@
         "dazn": false
       }
     ],
+    "jon moncayola": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "moi gomez": [
       {
         "concepto": "Tarjetas amarillas",
@@ -3947,6 +3954,13 @@
       },
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "dubasin": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
