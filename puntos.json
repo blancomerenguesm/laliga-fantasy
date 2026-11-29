@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:36:43",
+  "actualizado_en": "29/11 21:38:39",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -234,7 +234,7 @@
     "Guedes": 0,
     "Vlachodimos": 1,
     "Juan Iglesias": 0,
-    "Andrés Castrín": 0,
+    "Andrés Castrín": 1,
     "Kike Salas": -1,
     "Gabriel Suazo": 1,
     "Agoumé": 0,
@@ -5334,6 +5334,13 @@
     "vlachodimos": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "andres castrin": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
