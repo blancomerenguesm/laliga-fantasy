@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 14:44:42",
+  "actualizado_en": "29/11 14:46:36",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -176,7 +176,7 @@
     "Aimar Oroz": 0,
     "Jon Moncayola": 0,
     "Moi Gómez": -1,
-    "Raúl Moro": 0,
+    "Raúl Moro": 3,
     "Dubasin": 0,
     "Budimir": 0
   },
@@ -3888,6 +3888,23 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "raul moro": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ]
