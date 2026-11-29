@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:24:45",
+  "actualizado_en": "29/11 22:26:40",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -228,7 +228,7 @@
     "Sergio Gómez": -2,
     "Kubo": 0,
     "Sucic": 5,
-    "Gorrotxategi": -1,
+    "Gorrotxategi": 0,
     "Carlos Soler": -1,
     "Oskarsson": -1,
     "Guedes": -2,
@@ -241,7 +241,7 @@
     "Gabriel Suazo": 1,
     "Agoumé": 2,
     "Rubén Vargas": 4,
-    "Guridi": 0,
+    "Guridi": -1,
     "Félix Correia": 5,
     "Fofana": 1,
     "Lucas Stassin": -1,
@@ -5440,7 +5440,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -5553,6 +5553,13 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "guridi": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
