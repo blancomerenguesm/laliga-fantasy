@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:24:48",
+  "actualizado_en": "29/11 16:26:39",
   "jugadores": {
     "Leo Román": 0,
     "Adriá Altimira": 0,
@@ -8,7 +8,7 @@
     "José Giménez": 0,
     "Quagliata": 0,
     "Mella": 0,
-    "Amatucci": 0,
+    "Amatucci": 1,
     "Marc Casadó": 0,
     "Yeremay": 0,
     "Nsongo": 1,
@@ -17,7 +17,7 @@
     "Eric García": 0,
     "Cubarsí": 0,
     "Gerard Martín": 0,
-    "Joao Cancelo": 0,
+    "Joao Cancelo": -1,
     "Pedri": 3,
     "De Jong": 0,
     "Dani Olmo": 0,
@@ -422,8 +422,8 @@
     "Osambela": "Osasuna"
   },
   "entrenadores": {
-    "Deportivo": 0,
-    "Barcelona": 5,
+    "Deportivo": 2,
+    "Barcelona": 2,
     "Elche": 0,
     "Atleti": 5,
     "Levante": 0,
@@ -438,10 +438,24 @@
     "Osasuna": 2
   },
   "desgloses": {
+    "amatucci": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "nsongo": [
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "joao cancelo": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
