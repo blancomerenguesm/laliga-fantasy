@@ -1,13 +1,13 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:08:48",
+  "actualizado_en": "29/11 19:10:55",
   "jugadores": {
     "Radu": 0,
     "Javi Rueda": -2,
     "Álvaro Núñez": 0,
     "Sebastián Cáceres": 0,
     "Marcos Alonso": 0,
-    "Javi Galán": 0,
+    "Javi Galán": -1,
     "Hugo Álvarez": 0,
     "Ilaix Moriba": 0,
     "Swedberg": 3,
@@ -22,7 +22,7 @@
     "Carlos Macia": 0,
     "Pape Gueye": 0,
     "Comesaña": -1,
-    "Mikautadze": 4,
+    "Mikautadze": 3,
     "Oluwaseyi": 1,
     "Leo Román": 2,
     "Adriá Altimira": -2,
@@ -511,6 +511,13 @@
         "dazn": false
       }
     ],
+    "javi galan": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "swedberg": [
       {
         "concepto": "Asistencias de gol",
@@ -550,6 +557,11 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
