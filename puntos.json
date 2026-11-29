@@ -1,8 +1,8 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:22:45",
+  "actualizado_en": "29/11 19:24:42",
   "jugadores": {
-    "Radu": 0,
+    "Radu": 1,
     "Javi Rueda": -1,
     "Álvaro Núñez": 0,
     "Sebastián Cáceres": 0,
@@ -504,6 +504,13 @@
     "Osasuna": 2
   },
   "desgloses": {
+    "radu": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "javi rueda": [
       {
         "concepto": "Regates",
