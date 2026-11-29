@@ -1,23 +1,25 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:56:38",
+  "actualizado_en": "29/11 19:58:40",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
     "Álvaro Núñez": -1,
-    "Sebastián Cáceres": -1,
-    "Marcos Alonso": -2,
+    "Sebastián Cáceres": 0,
+    "Marcos Alonso": -3,
     "Javi Galán": -3,
-    "Hugo Álvarez": -1,
+    "Hugo Álvarez": -2,
     "Ilaix Moriba": 0,
     "Swedberg": 2,
     "Antañón": -1,
     "Ferran Jutglà": 3,
+    "Pablo Durán": 0,
+    "Hugo Burcio": 0,
     "Gulácsi": 1,
     "Alex Freeman": 0,
     "Logan Costa": 3,
     "Renato Veiga": 0,
-    "Carlos Romero": 1,
+    "Carlos Romero": 0,
     "Buchanan": 1,
     "Carlos Macia": 0,
     "Pape Gueye": 0,
@@ -256,6 +258,8 @@
     "Swedberg": "Celta",
     "Antañón": "Celta",
     "Ferran Jutglà": "Celta",
+    "Pablo Durán": "Celta",
+    "Hugo Burcio": "Celta",
     "Gulácsi": "Villarreal",
     "Alex Freeman": "Villarreal",
     "Logan Costa": "Villarreal",
@@ -562,12 +566,22 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "marcos alonso": [
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -586,6 +600,11 @@
     "hugo alvarez": [
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
@@ -668,6 +687,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
