@@ -1,12 +1,12 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:40:53",
+  "actualizado_en": "29/11 16:42:41",
   "jugadores": {
     "Leo Román": -2,
     "Adriá Altimira": -2,
     "Loureiro": -2,
     "José Giménez": -1,
-    "Quagliata": -2,
+    "Quagliata": -3,
     "Mella": -1,
     "Amatucci": 1,
     "Marc Casadó": -1,
@@ -475,6 +475,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
