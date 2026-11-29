@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 15:28:36",
+  "actualizado_en": "29/11 15:31:07",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -182,7 +182,8 @@
     "Raúl Moro": 3,
     "Dubasin": 1,
     "Budimir": 0,
-    "Rubén García": 0
+    "Rubén García": 0,
+    "Lucas Torró": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -365,7 +366,8 @@
     "Raúl Moro": "Osasuna",
     "Dubasin": "Osasuna",
     "Budimir": "Osasuna",
-    "Rubén García": "Osasuna"
+    "Rubén García": "Osasuna",
+    "Lucas Torró": "Osasuna"
   },
   "entrenadores": {
     "Elche": 0,
