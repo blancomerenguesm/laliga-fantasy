@@ -1,18 +1,18 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:38:43",
+  "actualizado_en": "29/11 16:40:53",
   "jugadores": {
-    "Leo Román": 0,
-    "Adriá Altimira": 0,
-    "Loureiro": 0,
-    "José Giménez": 1,
-    "Quagliata": 0,
-    "Mella": 0,
-    "Amatucci": 2,
-    "Marc Casadó": 0,
-    "Yeremay": 0,
-    "Nsongo": 1,
-    "Aubameyang": 4,
+    "Leo Román": -2,
+    "Adriá Altimira": -2,
+    "Loureiro": -2,
+    "José Giménez": -1,
+    "Quagliata": -2,
+    "Mella": -1,
+    "Amatucci": 1,
+    "Marc Casadó": -1,
+    "Yeremay": -1,
+    "Nsongo": 0,
+    "Aubameyang": 3,
     "Joan García": 1,
     "Eric García": 0,
     "Cubarsí": 0,
@@ -20,10 +20,10 @@
     "Joao Cancelo": 0,
     "Pedri": 4,
     "De Jong": 0,
-    "Dani Olmo": 0,
+    "Dani Olmo": 5,
     "Lamine Yamal": 5,
     "Raphinha": 0,
-    "Gordon": 0,
+    "Gordon": 4,
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
     "Víctor Chust": 0,
@@ -438,10 +438,50 @@
     "Osasuna": 2
   },
   "desgloses": {
+    "leo roman": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "adria altimira": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "loureiro": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "jose gimenez": [
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "quagliata": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "mella": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -455,6 +495,25 @@
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "marc casado": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "yeremay": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "nsongo": [
@@ -462,12 +521,22 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "aubameyang": [
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -502,6 +571,13 @@
         "dazn": false
       }
     ],
+    "dani olmo": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      }
+    ],
     "lamine yamal": [
       {
         "concepto": "Goles",
@@ -510,6 +586,18 @@
       },
       {
         "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "gordon": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
       }
