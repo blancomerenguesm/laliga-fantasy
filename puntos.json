@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:06:37",
+  "actualizado_en": "29/11 19:08:48",
   "jugadores": {
     "Radu": 0,
     "Javi Rueda": -2,
@@ -17,13 +17,13 @@
     "Alex Freeman": 0,
     "Logan Costa": 1,
     "Renato Veiga": 0,
-    "Carlos Romero": 0,
+    "Carlos Romero": 1,
     "Buchanan": 0,
     "Carlos Macia": 0,
     "Pape Gueye": 0,
     "Comesaña": -1,
     "Mikautadze": 4,
-    "Oluwaseyi": 0,
+    "Oluwaseyi": 1,
     "Leo Román": 2,
     "Adriá Altimira": -2,
     "Loureiro": 0,
@@ -532,6 +532,13 @@
         "dazn": false
       }
     ],
+    "carlos romero": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "comesana": [
       {
         "concepto": "Tarjetas amarillas",
@@ -543,6 +550,13 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "oluwaseyi": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
