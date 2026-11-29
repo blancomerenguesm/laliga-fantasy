@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:12:48",
+  "actualizado_en": "29/11 22:14:42",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -227,7 +227,7 @@
     "Mamadou Sarr": 0,
     "Sergio Gómez": -2,
     "Kubo": 0,
-    "Sucic": -1,
+    "Sucic": 5,
     "Gorrotxategi": -1,
     "Carlos Soler": -1,
     "Oskarsson": -1,
@@ -5406,8 +5406,18 @@
     ],
     "sucic": [
       {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       }
     ],
