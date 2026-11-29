@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 14:40:54",
+  "actualizado_en": "29/11 14:42:40",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -168,8 +168,8 @@
     "Luis Rioja": 0,
     "Raba": 1,
     "Umar Sadiq": 0,
-    "Sergio Herrera": -1,
-    "Rosier": 1,
+    "Sergio Herrera": 0,
+    "Rosier": 2,
     "Boyomo": 0,
     "Herrando": 0,
     "Diego Rico": 0,
@@ -3862,6 +3862,11 @@
     ],
     "sergio herrera": [
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -3870,6 +3875,11 @@
     "rosier": [
       {
         "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
