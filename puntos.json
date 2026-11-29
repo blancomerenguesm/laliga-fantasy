@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:52:48",
+  "actualizado_en": "29/11 22:54:47",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -241,17 +241,18 @@
     "Juan Iglesias": 5,
     "Andrés Castrín": 0,
     "Kike Salas": -2,
-    "Gabriel Suazo": 1,
+    "Gabriel Suazo": 2,
     "Agoumé": 6,
     "Rubén Vargas": 4,
     "Guridi": -1,
     "Félix Correia": 5,
-    "Fofana": 6,
+    "Fofana": 5,
     "Lucas Stassin": -1,
     "Giorgi Kochorashvili": 0,
     "Isaac Romero": 0,
     "Ejuke": 0,
     "Peque": 0,
+    "Sangante": 0,
     "Dimitrievski": 8,
     "Arnau Martínez": 3,
     "César Tárrega": 4,
@@ -535,6 +536,7 @@
     "Isaac Romero": "Sevilla",
     "Ejuke": "Sevilla",
     "Peque": "Sevilla",
+    "Sangante": "Sevilla",
     "Dimitrievski": "Valencia",
     "Arnau Martínez": "Valencia",
     "César Tárrega": "Valencia",
@@ -5608,7 +5610,7 @@
     "gabriel suazo": [
       {
         "concepto": "Balones recuperados",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -5689,6 +5691,11 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
