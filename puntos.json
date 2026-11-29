@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:18:38",
+  "actualizado_en": "29/11 19:21:06",
   "jugadores": {
     "Radu": 0,
     "Javi Rueda": -1,
@@ -14,7 +14,7 @@
     "Antañón": 0,
     "Ferran Jutglà": 4,
     "Gulácsi": 0,
-    "Alex Freeman": 0,
+    "Alex Freeman": 1,
     "Logan Costa": 1,
     "Renato Veiga": 0,
     "Carlos Romero": 1,
@@ -534,6 +534,13 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "alex freeman": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
