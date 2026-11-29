@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 17:42:37",
+  "actualizado_en": "29/11 17:44:48",
   "jugadores": {
     "Leo Román": 0,
     "Adriá Altimira": -2,
@@ -28,6 +28,8 @@
     "Gordon": 4,
     "Rodri Hernández": 0,
     "Gavi": 0,
+    "Kounde": 0,
+    "Christensen": 0,
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
     "Víctor Chust": 0,
@@ -242,6 +244,8 @@
     "Gordon": "Barcelona",
     "Rodri Hernández": "Barcelona",
     "Gavi": "Barcelona",
+    "Kounde": "Barcelona",
+    "Christensen": "Barcelona",
     "Matías Dituro": "Elche",
     "Buba Sangaré": "Elche",
     "Víctor Chust": "Elche",
