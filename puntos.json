@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:44:42",
+  "actualizado_en": "29/11 21:46:51",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -233,7 +233,7 @@
     "Oskarsson": -1,
     "Guedes": -1,
     "Vlachodimos": 1,
-    "Juan Iglesias": 1,
+    "Juan Iglesias": 4,
     "Andrés Castrín": 1,
     "Kike Salas": -1,
     "Gabriel Suazo": 1,
@@ -5420,6 +5420,11 @@
       }
     ],
     "juan iglesias": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
