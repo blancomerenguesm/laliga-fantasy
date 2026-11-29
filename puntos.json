@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:58:36",
+  "actualizado_en": "29/11 17:01:23",
   "jugadores": {
     "Leo Román": 0,
     "Adriá Altimira": -2,
@@ -22,7 +22,7 @@
     "De Jong": 0,
     "Dani Olmo": 5,
     "Lamine Yamal": 5,
-    "Raphinha": 1,
+    "Raphinha": 2,
     "Gordon": 4,
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -628,6 +628,11 @@
       }
     ],
     "raphinha": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones al área",
         "puntos": "1",
