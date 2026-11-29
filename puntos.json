@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 14:01:22",
+  "actualizado_en": "29/11 14:02:38",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -156,7 +156,29 @@
     "Valentini": 3,
     "Selu Diallo": 1,
     "Youssef Enríquez": 2,
-    "Aitor Mañas": 1
+    "Aitor Mañas": 1,
+    "Dimitrievski": 0,
+    "Arnau Martínez": 0,
+    "César Tárrega": 0,
+    "Copete": 0,
+    "Gayà": 0,
+    "Javier Guerra": 0,
+    "Guido Rodríguez": 0,
+    "Pepelu": 0,
+    "Luis Rioja": 0,
+    "Raba": 0,
+    "Umar Sadiq": 0,
+    "Sergio Herrera": 0,
+    "Rosier": 0,
+    "Boyomo": 0,
+    "Herrando": 0,
+    "Diego Rico": 0,
+    "Aimar Oroz": 0,
+    "Jon Moncayola": 0,
+    "Moi Gómez": 0,
+    "Raúl Moro": 0,
+    "Dubasin": 0,
+    "Budimir": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -313,7 +335,29 @@
     "Valentini": "Alavés",
     "Selu Diallo": "Alavés",
     "Youssef Enríquez": "Alavés",
-    "Aitor Mañas": "Alavés"
+    "Aitor Mañas": "Alavés",
+    "Dimitrievski": "Valencia",
+    "Arnau Martínez": "Valencia",
+    "César Tárrega": "Valencia",
+    "Copete": "Valencia",
+    "Gayà": "Valencia",
+    "Javier Guerra": "Valencia",
+    "Guido Rodríguez": "Valencia",
+    "Pepelu": "Valencia",
+    "Luis Rioja": "Valencia",
+    "Raba": "Valencia",
+    "Umar Sadiq": "Valencia",
+    "Sergio Herrera": "Osasuna",
+    "Rosier": "Osasuna",
+    "Boyomo": "Osasuna",
+    "Herrando": "Osasuna",
+    "Diego Rico": "Osasuna",
+    "Aimar Oroz": "Osasuna",
+    "Jon Moncayola": "Osasuna",
+    "Moi Gómez": "Osasuna",
+    "Raúl Moro": "Osasuna",
+    "Dubasin": "Osasuna",
+    "Budimir": "Osasuna"
   },
   "entrenadores": {
     "Elche": 0,
@@ -325,7 +369,9 @@
     "Betis": 0,
     "Rayo": 5,
     "Real Madrid": 0,
-    "Alavés": 5
+    "Alavés": 5,
+    "Valencia": 2,
+    "Osasuna": 2
   },
   "desgloses": {
     "matias dituro": [
