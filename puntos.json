@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:34:47",
+  "actualizado_en": "29/11 22:36:45",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -227,14 +227,16 @@
     "Mamadou Sarr": 0,
     "Sergio Gómez": -2,
     "Kubo": 0,
-    "Sucic": 5,
+    "Sucic": 4,
     "Gorrotxategi": 0,
     "Carlos Soler": -1,
     "Oskarsson": -1,
     "Guedes": -1,
     "Oyarzabal": 3,
     "Héctor Fort": 0,
-    "Vlachodimos": 1,
+    "Zakharyan": 0,
+    "Dani Díaz": 0,
+    "Vlachodimos": 0,
     "Juan Iglesias": 5,
     "Andrés Castrín": 1,
     "Kike Salas": -2,
@@ -512,6 +514,8 @@
     "Guedes": "Real Sociedad",
     "Oyarzabal": "Real Sociedad",
     "Héctor Fort": "Real Sociedad",
+    "Zakharyan": "Real Sociedad",
+    "Dani Díaz": "Real Sociedad",
     "Vlachodimos": "Sevilla",
     "Juan Iglesias": "Sevilla",
     "Andrés Castrín": "Sevilla",
@@ -5435,6 +5439,11 @@
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "gorrotxategi": [
@@ -5496,6 +5505,21 @@
       {
         "concepto": "Paradas",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
