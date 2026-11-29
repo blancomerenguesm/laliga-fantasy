@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:22:39",
+  "actualizado_en": "29/11 22:24:45",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -233,17 +233,20 @@
     "Oskarsson": -1,
     "Guedes": -2,
     "Oyarzabal": 3,
+    "Héctor Fort": 0,
     "Vlachodimos": 1,
     "Juan Iglesias": 5,
     "Andrés Castrín": 1,
     "Kike Salas": -2,
     "Gabriel Suazo": 1,
-    "Agoumé": 1,
+    "Agoumé": 2,
     "Rubén Vargas": 4,
     "Guridi": 0,
-    "Félix Correia": 4,
+    "Félix Correia": 5,
     "Fofana": 1,
     "Lucas Stassin": -1,
+    "Giorgi Kochorashvili": 0,
+    "Isaac Romero": 0,
     "Dimitrievski": 8,
     "Arnau Martínez": 3,
     "César Tárrega": 4,
@@ -508,6 +511,7 @@
     "Oskarsson": "Real Sociedad",
     "Guedes": "Real Sociedad",
     "Oyarzabal": "Real Sociedad",
+    "Héctor Fort": "Real Sociedad",
     "Vlachodimos": "Sevilla",
     "Juan Iglesias": "Sevilla",
     "Andrés Castrín": "Sevilla",
@@ -519,6 +523,8 @@
     "Félix Correia": "Sevilla",
     "Fofana": "Sevilla",
     "Lucas Stassin": "Sevilla",
+    "Giorgi Kochorashvili": "Sevilla",
+    "Isaac Romero": "Sevilla",
     "Dimitrievski": "Valencia",
     "Arnau Martínez": "Valencia",
     "César Tárrega": "Valencia",
@@ -5539,7 +5545,7 @@
     "agoume": [
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -5554,6 +5560,11 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
