@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:06:40",
+  "actualizado_en": "29/11 22:08:52",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -226,12 +226,13 @@
     "Jon Martín": -1,
     "Mamadou Sarr": 0,
     "Sergio Gómez": -2,
-    "Kubo": 1,
+    "Kubo": 0,
     "Sucic": -1,
     "Gorrotxategi": -1,
     "Carlos Soler": -1,
     "Oskarsson": -1,
     "Guedes": -2,
+    "Oyarzabal": 0,
     "Vlachodimos": 1,
     "Juan Iglesias": 4,
     "Andrés Castrín": 1,
@@ -506,6 +507,7 @@
     "Carlos Soler": "Real Sociedad",
     "Oskarsson": "Real Sociedad",
     "Guedes": "Real Sociedad",
+    "Oyarzabal": "Real Sociedad",
     "Vlachodimos": "Sevilla",
     "Juan Iglesias": "Sevilla",
     "Andrés Castrín": "Sevilla",
@@ -5383,7 +5385,7 @@
       },
       {
         "concepto": "Regates",
-        "puntos": "2",
+        "puntos": "1",
         "dazn": false
       },
       {
