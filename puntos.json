@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 14:32:37",
+  "actualizado_en": "29/11 14:34:46",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -160,13 +160,13 @@
     "Dimitrievski": 0,
     "Arnau Martínez": 0,
     "César Tárrega": 0,
-    "Copete": 0,
+    "Copete": 1,
     "Gayà": 0,
     "Javier Guerra": 0,
     "Guido Rodríguez": -1,
     "Pepelu": 0,
     "Luis Rioja": 0,
-    "Raba": 0,
+    "Raba": 1,
     "Umar Sadiq": 0,
     "Sergio Herrera": 0,
     "Rosier": 0,
@@ -175,7 +175,7 @@
     "Diego Rico": 0,
     "Aimar Oroz": 0,
     "Jon Moncayola": 0,
-    "Moi Gómez": 0,
+    "Moi Gómez": -1,
     "Raúl Moro": 0,
     "Dubasin": 0,
     "Budimir": 0
@@ -3825,7 +3825,28 @@
         "dazn": false
       }
     ],
+    "copete": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "guido rodriguez": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "raba": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "moi gomez": [
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
