@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:34:42",
+  "actualizado_en": "29/11 16:36:38",
   "jugadores": {
     "Leo Román": 0,
     "Adriá Altimira": 0,
@@ -18,7 +18,7 @@
     "Cubarsí": 0,
     "Gerard Martín": 0,
     "Joao Cancelo": 0,
-    "Pedri": 3,
+    "Pedri": 4,
     "De Jong": 0,
     "Dani Olmo": 0,
     "Lamine Yamal": 5,
@@ -487,6 +487,11 @@
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
