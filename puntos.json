@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 23:11:02",
+  "actualizado_en": "29/11 23:12:42",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -221,38 +221,38 @@
     "Selu Diallo": 1,
     "Youssef Enríquez": 2,
     "Aitor Mañas": 1,
-    "Alex Remiro": -1,
+    "Alex Remiro": 0,
     "Jon Aramburu": -1,
-    "Jon Martín": 0,
-    "Mamadou Sarr": -1,
-    "Sergio Gómez": 1,
-    "Kubo": 2,
-    "Sucic": 5,
-    "Gorrotxategi": 2,
-    "Carlos Soler": 1,
+    "Jon Martín": 1,
+    "Mamadou Sarr": 0,
+    "Sergio Gómez": 2,
+    "Kubo": 4,
+    "Sucic": 8,
+    "Gorrotxategi": 3,
+    "Carlos Soler": 2,
     "Oskarsson": 0,
-    "Guedes": 1,
-    "Oyarzabal": 8,
+    "Guedes": 3,
+    "Oyarzabal": 12,
     "Héctor Fort": -1,
-    "Zakharyan": 0,
+    "Zakharyan": 1,
     "Dani Díaz": 0,
     "Beñat Turrientes": 0,
-    "Vlachodimos": 2,
-    "Juan Iglesias": 5,
+    "Vlachodimos": 4,
+    "Juan Iglesias": 8,
     "Andrés Castrín": 0,
     "Kike Salas": -2,
-    "Gabriel Suazo": 2,
-    "Agoumé": 6,
-    "Rubén Vargas": 6,
-    "Guridi": 1,
-    "Félix Correia": 7,
-    "Fofana": 6,
+    "Gabriel Suazo": 4,
+    "Agoumé": 9,
+    "Rubén Vargas": 9,
+    "Guridi": 2,
+    "Félix Correia": 10,
+    "Fofana": 9,
     "Lucas Stassin": 1,
     "Giorgi Kochorashvili": 1,
-    "Isaac Romero": 6,
-    "Ejuke": 1,
-    "Peque": 5,
-    "Sangante": 1,
+    "Isaac Romero": 8,
+    "Ejuke": 2,
+    "Peque": 8,
+    "Sangante": 2,
     "Dimitrievski": 8,
     "Arnau Martínez": 3,
     "César Tárrega": 4,
@@ -5355,6 +5355,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "jon aramburu": [
@@ -5409,6 +5414,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "mamadou sarr": [
@@ -5436,6 +5446,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "sergio gomez": [
@@ -5458,6 +5473,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "kubo": [
@@ -5485,6 +5505,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "sucic": [
@@ -5512,6 +5537,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "gorrotxategi": [
@@ -5527,13 +5557,18 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "2",
+        "puntos": "1",
         "dazn": false
       },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "carlos soler": [
@@ -5546,6 +5581,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "oskarsson": [
@@ -5585,6 +5625,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "oyarzabal": [
@@ -5612,6 +5657,11 @@
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "hector fort": [
@@ -5636,6 +5686,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "benat turrientes": [
@@ -5680,6 +5735,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "juan iglesias": [
@@ -5717,6 +5777,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "andres castrin": [
@@ -5783,6 +5848,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "agoume": [
@@ -5815,6 +5885,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "ruben vargas": [
@@ -5827,6 +5902,11 @@
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "guridi": [
@@ -5839,6 +5919,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "felix correia": [
@@ -5866,6 +5951,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "fofana": [
@@ -5903,6 +5993,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "lucas stassin": [
@@ -5939,6 +6034,11 @@
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "ejuke": [
@@ -5946,6 +6046,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "peque": [
@@ -5963,6 +6068,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "sangante": [
@@ -5970,6 +6080,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "dimitrievski": [
