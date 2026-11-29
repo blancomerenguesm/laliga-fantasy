@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:32:51",
+  "actualizado_en": "29/11 16:34:42",
   "jugadores": {
     "Leo Román": 0,
     "Adriá Altimira": 0,
@@ -8,12 +8,12 @@
     "José Giménez": 0,
     "Quagliata": 0,
     "Mella": 0,
-    "Amatucci": 1,
+    "Amatucci": 2,
     "Marc Casadó": 0,
     "Yeremay": 0,
     "Nsongo": 1,
     "Aubameyang": 4,
-    "Joan García": 0,
+    "Joan García": 1,
     "Eric García": 0,
     "Cubarsí": 0,
     "Gerard Martín": 0,
@@ -440,6 +440,11 @@
   "desgloses": {
     "amatucci": [
       {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
@@ -456,6 +461,13 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "joan garcia": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
         "dazn": false
       }
     ],
