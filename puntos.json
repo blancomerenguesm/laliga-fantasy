@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:54:47",
+  "actualizado_en": "29/11 22:56:43",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -225,28 +225,28 @@
     "Jon Aramburu": -3,
     "Jon Martín": 0,
     "Mamadou Sarr": -1,
-    "Sergio Gómez": 0,
+    "Sergio Gómez": 1,
     "Kubo": 0,
     "Sucic": 4,
     "Gorrotxategi": 0,
     "Carlos Soler": -1,
     "Oskarsson": -1,
     "Guedes": 0,
-    "Oyarzabal": 4,
+    "Oyarzabal": 8,
     "Héctor Fort": 0,
     "Zakharyan": 0,
     "Dani Díaz": 0,
     "Beñat Turrientes": 0,
-    "Vlachodimos": 2,
-    "Juan Iglesias": 5,
-    "Andrés Castrín": 0,
-    "Kike Salas": -2,
-    "Gabriel Suazo": 2,
-    "Agoumé": 6,
+    "Vlachodimos": 0,
+    "Juan Iglesias": 3,
+    "Andrés Castrín": -2,
+    "Kike Salas": -4,
+    "Gabriel Suazo": 0,
+    "Agoumé": 4,
     "Rubén Vargas": 4,
     "Guridi": -1,
     "Félix Correia": 5,
-    "Fofana": 5,
+    "Fofana": 4,
     "Lucas Stassin": -1,
     "Giorgi Kochorashvili": 0,
     "Isaac Romero": 0,
@@ -5423,6 +5423,11 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "kubo": [
@@ -5525,7 +5530,12 @@
     "oyarzabal": [
       {
         "concepto": "Asistencias de gol",
-        "puntos": "3",
+        "puntos": "6",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -5538,6 +5548,11 @@
       {
         "concepto": "Paradas",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -5568,6 +5583,11 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
@@ -5590,12 +5610,22 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "kike salas": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -5608,6 +5638,11 @@
       }
     ],
     "gabriel suazo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "3",
@@ -5631,8 +5666,18 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -5681,6 +5726,11 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       },
       {
