@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:22:42",
+  "actualizado_en": "29/11 21:24:48",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -224,7 +224,7 @@
     "Alex Remiro": 0,
     "Jon Aramburu": 0,
     "Jon Martín": 0,
-    "Mamadou Sarr": 0,
+    "Mamadou Sarr": 1,
     "Sergio Gómez": 0,
     "Kubo": 0,
     "Sucic": 0,
@@ -232,7 +232,7 @@
     "Carlos Soler": 0,
     "Oskarsson": 0,
     "Guedes": 0,
-    "Vlachodimos": 0,
+    "Vlachodimos": 1,
     "Juan Iglesias": 0,
     "Andrés Castrín": 0,
     "Kike Salas": 0,
@@ -5306,6 +5306,20 @@
     "aitor manas": [
       {
         "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "mamadou sarr": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "vlachodimos": [
+      {
+        "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
       }
