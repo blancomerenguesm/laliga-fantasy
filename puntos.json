@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:34:40",
+  "actualizado_en": "29/11 21:36:43",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -235,7 +235,7 @@
     "Vlachodimos": 1,
     "Juan Iglesias": 0,
     "Andrés Castrín": 0,
-    "Kike Salas": 0,
+    "Kike Salas": -1,
     "Gabriel Suazo": 1,
     "Agoumé": 0,
     "Rubén Vargas": 0,
@@ -5310,6 +5310,13 @@
         "dazn": false
       }
     ],
+    "alex remiro": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "mamadou sarr": [
       {
         "concepto": "Regates",
@@ -5328,6 +5335,13 @@
       {
         "concepto": "Paradas",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "kike salas": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
