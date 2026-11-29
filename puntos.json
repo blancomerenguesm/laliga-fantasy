@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:16:46",
+  "actualizado_en": "29/11 22:18:39",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -222,7 +222,7 @@
     "Youssef Enríquez": 2,
     "Aitor Mañas": 1,
     "Alex Remiro": 0,
-    "Jon Aramburu": -4,
+    "Jon Aramburu": -3,
     "Jon Martín": -1,
     "Mamadou Sarr": 0,
     "Sergio Gómez": -2,
@@ -234,7 +234,7 @@
     "Guedes": -2,
     "Oyarzabal": 3,
     "Vlachodimos": 1,
-    "Juan Iglesias": 4,
+    "Juan Iglesias": 6,
     "Andrés Castrín": 1,
     "Kike Salas": -2,
     "Gabriel Suazo": 1,
@@ -5341,6 +5341,11 @@
         "dazn": false
       },
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -5485,7 +5490,17 @@
         "dazn": false
       },
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
