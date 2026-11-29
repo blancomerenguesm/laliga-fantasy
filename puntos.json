@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 17:11:02",
+  "actualizado_en": "29/11 17:12:39",
   "jugadores": {
     "Leo Román": 0,
     "Adriá Altimira": -2,
@@ -21,7 +21,7 @@
     "Pedri": 6,
     "De Jong": 0,
     "Dani Olmo": 5,
-    "Lamine Yamal": 4,
+    "Lamine Yamal": 5,
     "Raphinha": 5,
     "Gordon": 4,
     "Matías Dituro": 1,
@@ -629,11 +629,6 @@
       {
         "concepto": "Tiros a puerta",
         "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
         "dazn": false
       }
     ],
