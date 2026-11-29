@@ -1,39 +1,39 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 20:28:44",
+  "actualizado_en": "29/11 20:31:09",
   "jugadores": {
-    "Radu": -1,
-    "Javi Rueda": -4,
-    "Álvaro Núñez": -1,
-    "Sebastián Cáceres": 1,
+    "Radu": 1,
+    "Javi Rueda": -2,
+    "Álvaro Núñez": 1,
+    "Sebastián Cáceres": 3,
     "Marcos Alonso": -2,
-    "Javi Galán": -4,
-    "Hugo Álvarez": -2,
-    "Ilaix Moriba": 0,
-    "Swedberg": 2,
-    "Antañón": 0,
-    "Ferran Jutglà": 3,
-    "Pablo Durán": 0,
-    "Hugo Burcio": 0,
-    "Iago Aspas": 0,
-    "Borja Iglesias": 0,
-    "El-Abdellaoui": 0,
-    "Gulácsi": 2,
-    "Alex Freeman": 1,
-    "Logan Costa": 5,
-    "Renato Veiga": 0,
-    "Carlos Romero": 1,
-    "Buchanan": 1,
-    "Carlos Macia": -1,
-    "Pape Gueye": -1,
-    "Comesaña": 4,
-    "Mikautadze": 8,
-    "Oluwaseyi": 1,
-    "Santiago Mouriño": 0,
-    "Sergi Cardona": 0,
-    "Alberto Moleiro": 0,
-    "Gerard Moreno": 0,
-    "Ayoze Pérez": -1,
+    "Javi Galán": -2,
+    "Hugo Álvarez": 0,
+    "Ilaix Moriba": 2,
+    "Swedberg": 4,
+    "Antañón": 2,
+    "Ferran Jutglà": 5,
+    "Pablo Durán": 1,
+    "Hugo Burcio": 1,
+    "Iago Aspas": 1,
+    "Borja Iglesias": 1,
+    "El-Abdellaoui": 1,
+    "Gulácsi": 4,
+    "Alex Freeman": 3,
+    "Logan Costa": 7,
+    "Renato Veiga": 1,
+    "Carlos Romero": 3,
+    "Buchanan": 3,
+    "Carlos Macia": 1,
+    "Pape Gueye": 1,
+    "Comesaña": 6,
+    "Mikautadze": 10,
+    "Oluwaseyi": 3,
+    "Santiago Mouriño": 1,
+    "Sergi Cardona": 1,
+    "Alberto Moleiro": 1,
+    "Gerard Moreno": 1,
+    "Ayoze Pérez": 0,
     "Leo Román": 2,
     "Adriá Altimira": -2,
     "Loureiro": 0,
@@ -526,6 +526,11 @@
   "desgloses": {
     "radu": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -537,6 +542,11 @@
       }
     ],
     "javi rueda": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
@@ -560,6 +570,11 @@
     ],
     "alvaro nunez": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -576,6 +591,11 @@
       }
     ],
     "sebastian caceres": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "2",
@@ -621,6 +641,11 @@
     ],
     "javi galan": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -638,6 +663,11 @@
     ],
     "hugo alvarez": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -649,6 +679,11 @@
       }
     ],
     "ilaix moriba": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
@@ -662,6 +697,11 @@
     ],
     "swedberg": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
@@ -673,6 +713,11 @@
       }
     ],
     "antanon": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
@@ -686,6 +731,11 @@
     ],
     "ferran jutgla": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
@@ -696,7 +746,47 @@
         "dazn": false
       }
     ],
+    "pablo duran": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "hugo burcio": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "iago aspas": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "borja iglesias": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "el-abdellaoui": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "gulacsi": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Paradas",
         "puntos": "1",
@@ -709,6 +799,11 @@
       }
     ],
     "alex freeman": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
@@ -727,6 +822,11 @@
     ],
     "logan costa": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "4",
         "dazn": false
@@ -737,7 +837,19 @@
         "dazn": false
       }
     ],
+    "renato veiga": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "carlos romero": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "2",
@@ -751,6 +863,11 @@
     ],
     "buchanan": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -758,12 +875,22 @@
     ],
     "carlos macia": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "pape gueye": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -781,6 +908,11 @@
       }
     ],
     "comesana": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
@@ -804,6 +936,11 @@
     ],
     "mikautadze": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles",
         "puntos": "8",
         "dazn": false
@@ -821,12 +958,22 @@
     ],
     "oluwaseyi": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
     ],
     "santiago mourino": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "1",
@@ -838,7 +985,33 @@
         "dazn": false
       }
     ],
+    "sergi cardona": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "alberto moleiro": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "gerard moreno": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "ayoze perez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
