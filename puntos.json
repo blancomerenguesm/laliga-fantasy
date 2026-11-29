@@ -1,14 +1,14 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:56:35",
+  "actualizado_en": "29/11 16:58:36",
   "jugadores": {
-    "Leo Román": -2,
+    "Leo Román": 0,
     "Adriá Altimira": -2,
     "Loureiro": -2,
     "José Giménez": -1,
     "Quagliata": -3,
     "Mella": -1,
-    "Amatucci": 1,
+    "Amatucci": 2,
     "Marc Casadó": -1,
     "Yeremay": 0,
     "Nsongo": 0,
@@ -440,8 +440,23 @@
   "desgloses": {
     "leo roman": [
       {
+        "concepto": "Paradas",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -504,6 +519,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
