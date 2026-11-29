@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 20:06:45",
+  "actualizado_en": "29/11 20:08:43",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
@@ -11,7 +11,7 @@
     "Hugo Álvarez": -2,
     "Ilaix Moriba": 0,
     "Swedberg": 2,
-    "Antañón": -1,
+    "Antañón": 0,
     "Ferran Jutglà": 3,
     "Pablo Durán": 0,
     "Hugo Burcio": 0,
@@ -23,7 +23,7 @@
     "Carlos Romero": 1,
     "Buchanan": 1,
     "Carlos Macia": 0,
-    "Pape Gueye": -1,
+    "Pape Gueye": 0,
     "Comesaña": 4,
     "Mikautadze": 8,
     "Oluwaseyi": 1,
@@ -651,6 +651,11 @@
     ],
     "antanon": [
       {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -727,6 +732,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
