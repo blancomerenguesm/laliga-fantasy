@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:26:40",
+  "actualizado_en": "29/11 22:28:42",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -223,7 +223,7 @@
     "Aitor Mañas": 1,
     "Alex Remiro": 0,
     "Jon Aramburu": -3,
-    "Jon Martín": -1,
+    "Jon Martín": 0,
     "Mamadou Sarr": 0,
     "Sergio Gómez": -2,
     "Kubo": 0,
@@ -231,11 +231,11 @@
     "Gorrotxategi": 0,
     "Carlos Soler": -1,
     "Oskarsson": -1,
-    "Guedes": -2,
+    "Guedes": -1,
     "Oyarzabal": 3,
     "Héctor Fort": 0,
     "Vlachodimos": 1,
-    "Juan Iglesias": 5,
+    "Juan Iglesias": 11,
     "Andrés Castrín": 1,
     "Kike Salas": -2,
     "Gabriel Suazo": 1,
@@ -5359,6 +5359,11 @@
     ],
     "jon martin": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -5470,6 +5475,11 @@
         "dazn": false
       },
       {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -5490,6 +5500,11 @@
       }
     ],
     "juan iglesias": [
+      {
+        "concepto": "Goles",
+        "puntos": "6",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
