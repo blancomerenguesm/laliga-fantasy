@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:14:43",
+  "actualizado_en": "29/11 21:16:40",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -236,7 +236,7 @@
     "Juan Iglesias": 0,
     "Andrés Castrín": 0,
     "Kike Salas": 0,
-    "Gabriel Suazo": 0,
+    "Gabriel Suazo": 1,
     "Agoumé": 0,
     "Rubén Vargas": 0,
     "Guridi": 0,
@@ -5306,6 +5306,13 @@
     "aitor manas": [
       {
         "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "gabriel suazo": [
+      {
+        "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
       }
