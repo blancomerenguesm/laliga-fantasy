@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:02:42",
+  "actualizado_en": "29/11 19:04:38",
   "jugadores": {
     "Radu": 0,
     "Javi Rueda": -2,
@@ -12,7 +12,7 @@
     "Ilaix Moriba": 0,
     "Swedberg": 0,
     "Antañón": 0,
-    "Ferran Jutglà": 0,
+    "Ferran Jutglà": 4,
     "Gulácsi": 0,
     "Alex Freeman": 0,
     "Logan Costa": 1,
@@ -508,6 +508,13 @@
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "ferran jutgla": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ],
