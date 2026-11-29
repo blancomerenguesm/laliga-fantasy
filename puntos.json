@@ -1,11 +1,11 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:50:57",
+  "actualizado_en": "29/11 19:52:39",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
-    "Álvaro Núñez": -2,
-    "Sebastián Cáceres": -2,
+    "Álvaro Núñez": -1,
+    "Sebastián Cáceres": -1,
     "Marcos Alonso": -2,
     "Javi Galán": -3,
     "Hugo Álvarez": -1,
@@ -545,9 +545,19 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "sebastian caceres": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
