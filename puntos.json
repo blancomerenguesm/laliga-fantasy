@@ -1,9 +1,9 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 18:34:41",
+  "actualizado_en": "29/11 18:36:37",
   "jugadores": {
     "Radu": 0,
-    "Javi Rueda": 0,
+    "Javi Rueda": -2,
     "Álvaro Núñez": 0,
     "Sebastián Cáceres": 0,
     "Marcos Alonso": 0,
@@ -22,7 +22,7 @@
     "Carlos Macia": 0,
     "Pape Gueye": 0,
     "Comesaña": 0,
-    "Mikautadze": 0,
+    "Mikautadze": 4,
     "Oluwaseyi": 0,
     "Leo Román": 2,
     "Adriá Altimira": -2,
@@ -486,8 +486,8 @@
     "Osambela": "Osasuna"
   },
   "entrenadores": {
-    "Celta": 2,
-    "Villarreal": 2,
+    "Celta": 0,
+    "Villarreal": 5,
     "Deportivo": 0,
     "Barcelona": 5,
     "Elche": 0,
@@ -504,6 +504,20 @@
     "Osasuna": 2
   },
   "desgloses": {
+    "javi rueda": [
+      {
+        "concepto": "Penaltis cometidos",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "mikautadze": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      }
+    ],
     "leo roman": [
       {
         "concepto": "Minutos Jugados",
