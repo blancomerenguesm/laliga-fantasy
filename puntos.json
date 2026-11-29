@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:58:42",
+  "actualizado_en": "29/11 23:01:24",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -221,22 +221,22 @@
     "Selu Diallo": 1,
     "Youssef Enríquez": 2,
     "Aitor Mañas": 1,
-    "Alex Remiro": 0,
+    "Alex Remiro": -3,
     "Jon Aramburu": -3,
-    "Jon Martín": 0,
-    "Mamadou Sarr": -1,
-    "Sergio Gómez": 1,
+    "Jon Martín": -2,
+    "Mamadou Sarr": -3,
+    "Sergio Gómez": -1,
     "Kubo": 0,
-    "Sucic": 4,
+    "Sucic": 3,
     "Gorrotxategi": 0,
     "Carlos Soler": -1,
     "Oskarsson": -1,
-    "Guedes": 0,
-    "Oyarzabal": 8,
-    "Héctor Fort": 0,
-    "Zakharyan": 0,
+    "Guedes": -1,
+    "Oyarzabal": 7,
+    "Héctor Fort": -2,
+    "Zakharyan": -1,
     "Dani Díaz": 0,
-    "Beñat Turrientes": 0,
+    "Beñat Turrientes": -1,
     "Vlachodimos": 0,
     "Juan Iglesias": 3,
     "Andrés Castrín": -2,
@@ -249,9 +249,9 @@
     "Fofana": 4,
     "Lucas Stassin": -1,
     "Giorgi Kochorashvili": 0,
-    "Isaac Romero": 0,
+    "Isaac Romero": 5,
     "Ejuke": 0,
-    "Peque": 0,
+    "Peque": 4,
     "Sangante": 0,
     "Dimitrievski": 8,
     "Arnau Martínez": 3,
@@ -5338,12 +5338,17 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -5377,7 +5382,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -5394,7 +5399,7 @@
     "mamadou sarr": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -5421,7 +5426,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -5460,7 +5465,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -5508,7 +5513,7 @@
     "guedes": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -5539,8 +5544,34 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Tiros a puerta",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "hector fort": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "zakharyan": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "benat turrientes": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -5753,6 +5784,30 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "isaac romero": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "peque": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       }
     ],
