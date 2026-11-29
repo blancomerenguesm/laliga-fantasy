@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:04:38",
+  "actualizado_en": "29/11 19:06:37",
   "jugadores": {
     "Radu": 0,
     "Javi Rueda": -2,
@@ -10,7 +10,7 @@
     "Javi Galán": 0,
     "Hugo Álvarez": 0,
     "Ilaix Moriba": 0,
-    "Swedberg": 0,
+    "Swedberg": 3,
     "Antañón": 0,
     "Ferran Jutglà": 4,
     "Gulácsi": 0,
@@ -508,6 +508,13 @@
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "swedberg": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
         "dazn": false
       }
     ],
