@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 12:02:37",
+  "actualizado_en": "29/11 12:04:34",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -154,6 +154,7 @@
     "Mariano Díaz": 8,
     "Guevara": 1,
     "Valentini": 3,
+    "Selu Diallo": 1,
     "Youssef Enríquez": 2,
     "Aitor Mañas": 1
   },
@@ -310,6 +311,7 @@
     "Mariano Díaz": "Alavés",
     "Guevara": "Alavés",
     "Valentini": "Alavés",
+    "Selu Diallo": "Alavés",
     "Youssef Enríquez": "Alavés",
     "Aitor Mañas": "Alavés"
   },
@@ -3738,6 +3740,23 @@
       {
         "concepto": "Despejes",
         "puntos": "2",
+        "dazn": false
+      }
+    ],
+    "selu diallo": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
