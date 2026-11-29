@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:51:01",
+  "actualizado_en": "29/11 22:52:48",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -225,7 +225,7 @@
     "Jon Aramburu": -3,
     "Jon Martín": 0,
     "Mamadou Sarr": -1,
-    "Sergio Gómez": -1,
+    "Sergio Gómez": 0,
     "Kubo": 0,
     "Sucic": 4,
     "Gorrotxategi": 0,
@@ -239,14 +239,14 @@
     "Beñat Turrientes": 0,
     "Vlachodimos": 2,
     "Juan Iglesias": 5,
-    "Andrés Castrín": 1,
+    "Andrés Castrín": 0,
     "Kike Salas": -2,
     "Gabriel Suazo": 1,
     "Agoumé": 6,
     "Rubén Vargas": 4,
     "Guridi": -1,
     "Félix Correia": 5,
-    "Fofana": 2,
+    "Fofana": 6,
     "Lucas Stassin": -1,
     "Giorgi Kochorashvili": 0,
     "Isaac Romero": 0,
@@ -5414,7 +5414,7 @@
     "sergio gomez": [
       {
         "concepto": "Balones al área",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -5586,6 +5586,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "kike salas": [
@@ -5602,8 +5607,13 @@
     ],
     "gabriel suazo": [
       {
-        "concepto": "Asistencias sin gol",
-        "puntos": "1",
+        "concepto": "Balones recuperados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -5662,8 +5672,18 @@
     ],
     "fofana": [
       {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
