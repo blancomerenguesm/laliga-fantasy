@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:08:51",
+  "actualizado_en": "29/11 21:10:58",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -240,7 +240,7 @@
     "Agoumé": 0,
     "Rubén Vargas": 0,
     "Guridi": 0,
-    "Félix Correia": 0,
+    "Félix Correia": 4,
     "Fofana": 0,
     "Lucas Stassin": 0,
     "Dimitrievski": 8,
@@ -5307,6 +5307,13 @@
       {
         "concepto": "Minutos Jugados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "felix correia": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ],
