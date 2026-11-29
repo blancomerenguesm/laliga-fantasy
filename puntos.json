@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:52:40",
+  "actualizado_en": "29/11 21:54:41",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -241,7 +241,7 @@
     "Rubén Vargas": 4,
     "Guridi": 0,
     "Félix Correia": 4,
-    "Fofana": 0,
+    "Fofana": 1,
     "Lucas Stassin": 0,
     "Dimitrievski": 8,
     "Arnau Martínez": 3,
@@ -5498,6 +5498,13 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "fofana": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
