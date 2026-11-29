@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 14:14:35",
+  "actualizado_en": "29/11 14:16:38",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -163,7 +163,7 @@
     "Copete": 0,
     "Gayà": 0,
     "Javier Guerra": 0,
-    "Guido Rodríguez": 0,
+    "Guido Rodríguez": -1,
     "Pepelu": 0,
     "Luis Rioja": 0,
     "Raba": 0,
@@ -3822,6 +3822,13 @@
       {
         "concepto": "Minutos Jugados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "guido rodriguez": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ]
