@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:52:39",
+  "actualizado_en": "29/11 19:54:42",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
@@ -15,13 +15,13 @@
     "Ferran Jutglà": 3,
     "Gulácsi": 1,
     "Alex Freeman": 0,
-    "Logan Costa": 2,
+    "Logan Costa": 3,
     "Renato Veiga": 0,
     "Carlos Romero": 1,
     "Buchanan": 1,
     "Carlos Macia": 0,
     "Pape Gueye": 0,
-    "Comesaña": 3,
+    "Comesaña": 4,
     "Mikautadze": 8,
     "Oluwaseyi": 1,
     "Santiago Mouriño": 0,
@@ -657,6 +657,11 @@
         "concepto": "Despejes",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "carlos romero": [
@@ -687,6 +692,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
