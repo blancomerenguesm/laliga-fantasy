@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 20:04:42",
+  "actualizado_en": "29/11 20:06:45",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
@@ -17,17 +17,19 @@
     "Hugo Burcio": 0,
     "Iago Aspas": 0,
     "Gulácsi": 1,
-    "Alex Freeman": 0,
+    "Alex Freeman": 1,
     "Logan Costa": 4,
     "Renato Veiga": 0,
     "Carlos Romero": 1,
     "Buchanan": 1,
     "Carlos Macia": 0,
-    "Pape Gueye": 0,
+    "Pape Gueye": -1,
     "Comesaña": 4,
     "Mikautadze": 8,
     "Oluwaseyi": 1,
     "Santiago Mouriño": 0,
+    "Sergi Cardona": 0,
+    "Alberto Moleiro": 0,
     "Leo Román": 2,
     "Adriá Altimira": -2,
     "Loureiro": 0,
@@ -274,6 +276,8 @@
     "Mikautadze": "Villarreal",
     "Oluwaseyi": "Villarreal",
     "Santiago Mouriño": "Villarreal",
+    "Sergi Cardona": "Villarreal",
+    "Alberto Moleiro": "Villarreal",
     "Leo Román": "Deportivo",
     "Adriá Altimira": "Deportivo",
     "Loureiro": "Deportivo",
@@ -673,6 +677,11 @@
     ],
     "alex freeman": [
       {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -711,6 +720,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "pape gueye": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
