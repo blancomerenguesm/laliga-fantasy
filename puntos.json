@@ -1,13 +1,13 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:58:40",
+  "actualizado_en": "29/11 20:01:28",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
     "Álvaro Núñez": -1,
     "Sebastián Cáceres": 0,
     "Marcos Alonso": -3,
-    "Javi Galán": -3,
+    "Javi Galán": -4,
     "Hugo Álvarez": -2,
     "Ilaix Moriba": 0,
     "Swedberg": 2,
@@ -17,9 +17,9 @@
     "Hugo Burcio": 0,
     "Gulácsi": 1,
     "Alex Freeman": 0,
-    "Logan Costa": 3,
+    "Logan Costa": 4,
     "Renato Veiga": 0,
-    "Carlos Romero": 0,
+    "Carlos Romero": 1,
     "Buchanan": 1,
     "Carlos Macia": 0,
     "Pape Gueye": 0,
@@ -593,7 +593,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -674,7 +674,7 @@
     "logan costa": [
       {
         "concepto": "Despejes",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -686,7 +686,7 @@
     "carlos romero": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
