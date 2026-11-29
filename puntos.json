@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 15:08:35",
+  "actualizado_en": "29/11 15:10:52",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -158,7 +158,7 @@
     "Youssef Enríquez": 2,
     "Aitor Mañas": 1,
     "Dimitrievski": 1,
-    "Arnau Martínez": 0,
+    "Arnau Martínez": 1,
     "César Tárrega": 1,
     "Copete": 1,
     "Gayà": 0,
@@ -172,10 +172,10 @@
     "Rosier": 2,
     "Boyomo": 0,
     "Herrando": 0,
-    "Diego Rico": 0,
+    "Diego Rico": -1,
     "Aimar Oroz": 0,
     "Jon Moncayola": 0,
-    "Moi Gómez": -2,
+    "Moi Gómez": 0,
     "Raúl Moro": 3,
     "Dubasin": 0,
     "Budimir": 0
@@ -3832,6 +3832,13 @@
         "dazn": false
       }
     ],
+    "arnau martinez": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "cesar tarrega": [
       {
         "concepto": "Despejes",
@@ -3898,10 +3905,27 @@
         "dazn": false
       }
     ],
+    "diego rico": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "moi gomez": [
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
