@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:31:14",
+  "actualizado_en": "29/11 22:32:40",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -235,7 +235,7 @@
     "Oyarzabal": 3,
     "Héctor Fort": 0,
     "Vlachodimos": 1,
-    "Juan Iglesias": 11,
+    "Juan Iglesias": 5,
     "Andrés Castrín": 1,
     "Kike Salas": -2,
     "Gabriel Suazo": 1,
@@ -5500,11 +5500,6 @@
       }
     ],
     "juan iglesias": [
-      {
-        "concepto": "Goles",
-        "puntos": "6",
-        "dazn": false
-      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
