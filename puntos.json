@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:22:44",
+  "actualizado_en": "29/11 16:24:48",
   "jugadores": {
     "Leo Román": 0,
     "Adriá Altimira": 0,
@@ -11,7 +11,7 @@
     "Amatucci": 0,
     "Marc Casadó": 0,
     "Yeremay": 0,
-    "Nsongo": 0,
+    "Nsongo": 1,
     "Aubameyang": 0,
     "Joan García": 0,
     "Eric García": 0,
@@ -438,6 +438,13 @@
     "Osasuna": 2
   },
   "desgloses": {
+    "nsongo": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "pedri": [
       {
         "concepto": "Asistencias de gol",
