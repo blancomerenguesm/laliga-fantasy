@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:21:02",
+  "actualizado_en": "29/11 22:22:39",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -243,7 +243,7 @@
     "Guridi": 0,
     "Félix Correia": 4,
     "Fofana": 1,
-    "Lucas Stassin": 0,
+    "Lucas Stassin": -1,
     "Dimitrievski": 8,
     "Arnau Martínez": 3,
     "César Tárrega": 4,
@@ -5561,6 +5561,13 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "lucas stassin": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
