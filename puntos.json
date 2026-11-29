@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 21:31:15",
+  "actualizado_en": "29/11 21:32:49",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -228,7 +228,7 @@
     "Sergio Gómez": 0,
     "Kubo": 0,
     "Sucic": 0,
-    "Gorrotxategi": 0,
+    "Gorrotxategi": 1,
     "Carlos Soler": 0,
     "Oskarsson": 0,
     "Guedes": 0,
@@ -5313,6 +5313,13 @@
     "mamadou sarr": [
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "gorrotxategi": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
