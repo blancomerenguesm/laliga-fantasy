@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 18:40:59",
+  "actualizado_en": "29/11 18:42:38",
   "jugadores": {
     "Radu": 0,
     "Javi Rueda": -2,
@@ -15,7 +15,7 @@
     "Ferran Jutglà": 0,
     "Gulácsi": 0,
     "Alex Freeman": 0,
-    "Logan Costa": 0,
+    "Logan Costa": 1,
     "Renato Veiga": 0,
     "Carlos Romero": 0,
     "Buchanan": 0,
@@ -508,6 +508,13 @@
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "logan costa": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
