@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 23:12:42",
+  "actualizado_en": "29/11 23:14:40",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -229,7 +229,7 @@
     "Kubo": 4,
     "Sucic": 8,
     "Gorrotxategi": 3,
-    "Carlos Soler": 2,
+    "Carlos Soler": 3,
     "Oskarsson": 0,
     "Guedes": 3,
     "Oyarzabal": 12,
@@ -5580,6 +5580,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
