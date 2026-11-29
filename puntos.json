@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:44:37",
+  "actualizado_en": "29/11 19:46:43",
   "jugadores": {
     "Radu": 1,
     "Javi Rueda": -2,
@@ -9,7 +9,7 @@
     "Marcos Alonso": 0,
     "Javi Galán": -1,
     "Hugo Álvarez": 0,
-    "Ilaix Moriba": 0,
+    "Ilaix Moriba": 1,
     "Swedberg": 3,
     "Antañón": 0,
     "Ferran Jutglà": 4,
@@ -488,8 +488,8 @@
     "Osambela": "Osasuna"
   },
   "entrenadores": {
-    "Celta": 2,
-    "Villarreal": 2,
+    "Celta": 0,
+    "Villarreal": 5,
     "Deportivo": 0,
     "Barcelona": 5,
     "Elche": 0,
@@ -534,6 +534,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "ilaix moriba": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
