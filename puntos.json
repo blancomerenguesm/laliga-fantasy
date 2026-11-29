@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:48:42",
+  "actualizado_en": "29/11 16:50:57",
   "jugadores": {
     "Leo Román": -2,
     "Adriá Altimira": -2,
@@ -22,7 +22,7 @@
     "De Jong": 0,
     "Dani Olmo": 5,
     "Lamine Yamal": 5,
-    "Raphinha": 0,
+    "Raphinha": 1,
     "Gordon": 4,
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -591,6 +591,13 @@
       },
       {
         "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "raphinha": [
+      {
+        "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
       }
