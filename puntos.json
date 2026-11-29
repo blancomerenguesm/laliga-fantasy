@@ -1,9 +1,9 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:12:42",
+  "actualizado_en": "29/11 19:14:37",
   "jugadores": {
     "Radu": 0,
-    "Javi Rueda": -2,
+    "Javi Rueda": -1,
     "Álvaro Núñez": 0,
     "Sebastián Cáceres": 0,
     "Marcos Alonso": 0,
@@ -505,6 +505,11 @@
   },
   "desgloses": {
     "javi rueda": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
