@@ -1,11 +1,11 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:36:38",
+  "actualizado_en": "29/11 16:38:43",
   "jugadores": {
     "Leo Román": 0,
     "Adriá Altimira": 0,
     "Loureiro": 0,
-    "José Giménez": 0,
+    "José Giménez": 1,
     "Quagliata": 0,
     "Mella": 0,
     "Amatucci": 2,
@@ -422,8 +422,8 @@
     "Osambela": "Osasuna"
   },
   "entrenadores": {
-    "Deportivo": 2,
-    "Barcelona": 2,
+    "Deportivo": 0,
+    "Barcelona": 5,
     "Elche": 0,
     "Atleti": 5,
     "Levante": 0,
@@ -438,6 +438,13 @@
     "Osasuna": 2
   },
   "desgloses": {
+    "jose gimenez": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "amatucci": [
       {
         "concepto": "Asistencias sin gol",
