@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:42:42",
+  "actualizado_en": "29/11 22:44:46",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -223,8 +223,8 @@
     "Aitor Mañas": 1,
     "Alex Remiro": 0,
     "Jon Aramburu": -3,
-    "Jon Martín": 0,
-    "Mamadou Sarr": 0,
+    "Jon Martín": 1,
+    "Mamadou Sarr": -1,
     "Sergio Gómez": -2,
     "Kubo": 0,
     "Sucic": 4,
@@ -236,6 +236,7 @@
     "Héctor Fort": 0,
     "Zakharyan": 0,
     "Dani Díaz": 0,
+    "Beñat Turrientes": 0,
     "Vlachodimos": 2,
     "Juan Iglesias": 5,
     "Andrés Castrín": 1,
@@ -244,11 +245,13 @@
     "Agoumé": 2,
     "Rubén Vargas": 4,
     "Guridi": -1,
-    "Félix Correia": 4,
+    "Félix Correia": 5,
     "Fofana": 1,
     "Lucas Stassin": -1,
     "Giorgi Kochorashvili": 0,
     "Isaac Romero": 0,
+    "Ejuke": 0,
+    "Peque": 0,
     "Dimitrievski": 8,
     "Arnau Martínez": 3,
     "César Tárrega": 4,
@@ -516,6 +519,7 @@
     "Héctor Fort": "Real Sociedad",
     "Zakharyan": "Real Sociedad",
     "Dani Díaz": "Real Sociedad",
+    "Beñat Turrientes": "Real Sociedad",
     "Vlachodimos": "Sevilla",
     "Juan Iglesias": "Sevilla",
     "Andrés Castrín": "Sevilla",
@@ -529,6 +533,8 @@
     "Lucas Stassin": "Sevilla",
     "Giorgi Kochorashvili": "Sevilla",
     "Isaac Romero": "Sevilla",
+    "Ejuke": "Sevilla",
+    "Peque": "Sevilla",
     "Dimitrievski": "Valencia",
     "Arnau Martínez": "Valencia",
     "César Tárrega": "Valencia",
@@ -5374,7 +5380,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -5392,6 +5398,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -5611,6 +5622,11 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       },
       {
