@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 14:46:36",
+  "actualizado_en": "29/11 14:48:36",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -165,7 +165,7 @@
     "Javier Guerra": 0,
     "Guido Rodríguez": -1,
     "Pepelu": 0,
-    "Luis Rioja": 0,
+    "Luis Rioja": -1,
     "Raba": 1,
     "Umar Sadiq": 0,
     "Sergio Herrera": 0,
@@ -3847,6 +3847,13 @@
       }
     ],
     "guido rodriguez": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "luis rioja": [
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
