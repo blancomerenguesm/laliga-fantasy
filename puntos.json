@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:26:39",
+  "actualizado_en": "29/11 16:28:36",
   "jugadores": {
     "Leo Román": 0,
     "Adriá Altimira": 0,
@@ -12,16 +12,16 @@
     "Marc Casadó": 0,
     "Yeremay": 0,
     "Nsongo": 1,
-    "Aubameyang": 0,
+    "Aubameyang": 4,
     "Joan García": 0,
     "Eric García": 0,
     "Cubarsí": 0,
     "Gerard Martín": 0,
-    "Joao Cancelo": -1,
+    "Joao Cancelo": 0,
     "Pedri": 3,
     "De Jong": 0,
     "Dani Olmo": 0,
-    "Lamine Yamal": 4,
+    "Lamine Yamal": 5,
     "Raphinha": 0,
     "Gordon": 0,
     "Matías Dituro": 1,
@@ -452,7 +452,19 @@
         "dazn": false
       }
     ],
+    "aubameyang": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      }
+    ],
     "joao cancelo": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -470,6 +482,11 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       }
     ],
