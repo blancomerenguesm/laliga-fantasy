@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 16:52:36",
+  "actualizado_en": "29/11 16:54:44",
   "jugadores": {
     "Leo Román": -2,
     "Adriá Altimira": -2,
@@ -10,12 +10,12 @@
     "Mella": -1,
     "Amatucci": 1,
     "Marc Casadó": -1,
-    "Yeremay": -1,
+    "Yeremay": 0,
     "Nsongo": 0,
     "Aubameyang": 3,
     "Joan García": 1,
     "Eric García": 0,
-    "Cubarsí": 0,
+    "Cubarsí": 1,
     "Gerard Martín": 0,
     "Joao Cancelo": 0,
     "Pedri": 4,
@@ -519,6 +519,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "nsongo": [
@@ -548,6 +553,13 @@
     "joan garcia": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "cubarsi": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
