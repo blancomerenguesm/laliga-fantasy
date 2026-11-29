@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 14:36:35",
+  "actualizado_en": "29/11 14:38:38",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -159,7 +159,7 @@
     "Aitor Mañas": 1,
     "Dimitrievski": 1,
     "Arnau Martínez": 0,
-    "César Tárrega": 0,
+    "César Tárrega": 1,
     "Copete": 1,
     "Gayà": 0,
     "Javier Guerra": 0,
@@ -168,8 +168,8 @@
     "Luis Rioja": 0,
     "Raba": 1,
     "Umar Sadiq": 0,
-    "Sergio Herrera": 0,
-    "Rosier": 0,
+    "Sergio Herrera": -1,
+    "Rosier": 1,
     "Boyomo": 0,
     "Herrando": 0,
     "Diego Rico": 0,
@@ -3832,6 +3832,13 @@
         "dazn": false
       }
     ],
+    "cesar tarrega": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "copete": [
       {
         "concepto": "Despejes",
@@ -3849,6 +3856,20 @@
     "raba": [
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "sergio herrera": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "rosier": [
+      {
+        "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
       }
