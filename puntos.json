@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 15:16:42",
+  "actualizado_en": "29/11 15:18:40",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 8,
@@ -168,6 +168,7 @@
     "Luis Rioja": -1,
     "Raba": 1,
     "Umar Sadiq": 0,
+    "Danjuma": 0,
     "Sergio Herrera": 0,
     "Rosier": 2,
     "Boyomo": 0,
@@ -178,7 +179,8 @@
     "Moi Gómez": 0,
     "Raúl Moro": 3,
     "Dubasin": 1,
-    "Budimir": 0
+    "Budimir": 0,
+    "Rubén García": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -347,6 +349,7 @@
     "Luis Rioja": "Valencia",
     "Raba": "Valencia",
     "Umar Sadiq": "Valencia",
+    "Danjuma": "Valencia",
     "Sergio Herrera": "Osasuna",
     "Rosier": "Osasuna",
     "Boyomo": "Osasuna",
@@ -357,7 +360,8 @@
     "Moi Gómez": "Osasuna",
     "Raúl Moro": "Osasuna",
     "Dubasin": "Osasuna",
-    "Budimir": "Osasuna"
+    "Budimir": "Osasuna",
+    "Rubén García": "Osasuna"
   },
   "entrenadores": {
     "Elche": 0,
