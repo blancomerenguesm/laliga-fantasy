@@ -1,9 +1,9 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 19:42:44",
+  "actualizado_en": "29/11 19:44:37",
   "jugadores": {
     "Radu": 1,
-    "Javi Rueda": -1,
+    "Javi Rueda": -2,
     "Álvaro Núñez": 0,
     "Sebastián Cáceres": 0,
     "Marcos Alonso": 0,
@@ -13,12 +13,12 @@
     "Swedberg": 3,
     "Antañón": 0,
     "Ferran Jutglà": 4,
-    "Gulácsi": 0,
-    "Alex Freeman": 1,
-    "Logan Costa": 1,
+    "Gulácsi": 1,
+    "Alex Freeman": 0,
+    "Logan Costa": 2,
     "Renato Veiga": 0,
     "Carlos Romero": 1,
-    "Buchanan": 0,
+    "Buchanan": 1,
     "Carlos Macia": 0,
     "Pape Gueye": 0,
     "Comesaña": -1,
@@ -520,6 +520,11 @@
         "dazn": false
       },
       {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
         "dazn": false
@@ -546,23 +551,42 @@
         "dazn": false
       }
     ],
-    "alex freeman": [
+    "gulacsi": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
     ],
+    "alex freeman": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "logan costa": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
     "carlos romero": [
       {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "buchanan": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
