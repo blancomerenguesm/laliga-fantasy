@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 23:02:49",
+  "actualizado_en": "29/11 23:04:50",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -221,38 +221,38 @@
     "Selu Diallo": 1,
     "Youssef Enríquez": 2,
     "Aitor Mañas": 1,
-    "Alex Remiro": -3,
-    "Jon Aramburu": -3,
-    "Jon Martín": -2,
-    "Mamadou Sarr": -3,
-    "Sergio Gómez": -1,
-    "Kubo": 0,
-    "Sucic": 3,
-    "Gorrotxategi": 0,
-    "Carlos Soler": -1,
-    "Oskarsson": -1,
-    "Guedes": -1,
-    "Oyarzabal": 7,
-    "Héctor Fort": -2,
-    "Zakharyan": -1,
+    "Alex Remiro": -1,
+    "Jon Aramburu": -1,
+    "Jon Martín": 0,
+    "Mamadou Sarr": -1,
+    "Sergio Gómez": 1,
+    "Kubo": 2,
+    "Sucic": 5,
+    "Gorrotxategi": 2,
+    "Carlos Soler": 1,
+    "Oskarsson": 0,
+    "Guedes": 1,
+    "Oyarzabal": 8,
+    "Héctor Fort": -1,
+    "Zakharyan": 0,
     "Dani Díaz": 0,
-    "Beñat Turrientes": -1,
-    "Vlachodimos": 0,
-    "Juan Iglesias": 3,
-    "Andrés Castrín": -2,
-    "Kike Salas": -4,
-    "Gabriel Suazo": 0,
-    "Agoumé": 4,
-    "Rubén Vargas": 4,
-    "Guridi": -1,
-    "Félix Correia": 5,
-    "Fofana": 4,
-    "Lucas Stassin": -1,
-    "Giorgi Kochorashvili": 0,
-    "Isaac Romero": 5,
-    "Ejuke": 0,
-    "Peque": 4,
-    "Sangante": 0,
+    "Beñat Turrientes": 0,
+    "Vlachodimos": 2,
+    "Juan Iglesias": 5,
+    "Andrés Castrín": 0,
+    "Kike Salas": -2,
+    "Gabriel Suazo": 2,
+    "Agoumé": 6,
+    "Rubén Vargas": 6,
+    "Guridi": 1,
+    "Félix Correia": 7,
+    "Fofana": 6,
+    "Lucas Stassin": 1,
+    "Giorgi Kochorashvili": 1,
+    "Isaac Romero": 6,
+    "Ejuke": 1,
+    "Peque": 5,
+    "Sangante": 1,
     "Dimitrievski": 8,
     "Arnau Martínez": 3,
     "César Tárrega": 4,
@@ -5332,6 +5332,11 @@
     ],
     "alex remiro": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
@@ -5353,6 +5358,11 @@
       }
     ],
     "jon aramburu": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
@@ -5376,6 +5386,11 @@
     ],
     "jon martin": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
@@ -5397,6 +5412,11 @@
       }
     ],
     "mamadou sarr": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-4",
@@ -5420,6 +5440,11 @@
     ],
     "sergio gomez": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones al área",
         "puntos": "2",
         "dazn": false
@@ -5436,6 +5461,11 @@
       }
     ],
     "kubo": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
@@ -5459,6 +5489,11 @@
     ],
     "sucic": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles",
         "puntos": "5",
         "dazn": false
@@ -5481,6 +5516,11 @@
     ],
     "gorrotxategi": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -5498,6 +5538,11 @@
     ],
     "carlos soler": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -5505,12 +5550,22 @@
     ],
     "oskarsson": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "guedes": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
@@ -5534,6 +5589,11 @@
     ],
     "oyarzabal": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias de gol",
         "puntos": "6",
         "dazn": false
@@ -5556,12 +5616,22 @@
     ],
     "hector fort": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
       }
     ],
     "zakharyan": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
@@ -5570,12 +5640,22 @@
     ],
     "benat turrientes": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "vlachodimos": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Paradas",
         "puntos": "3",
@@ -5603,6 +5683,11 @@
       }
     ],
     "juan iglesias": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
@@ -5636,6 +5721,11 @@
     ],
     "andres castrin": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
@@ -5652,6 +5742,11 @@
       }
     ],
     "kike salas": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
@@ -5670,6 +5765,11 @@
     ],
     "gabriel suazo": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -5686,6 +5786,11 @@
       }
     ],
     "agoume": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
@@ -5714,6 +5819,11 @@
     ],
     "ruben vargas": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
@@ -5721,12 +5831,22 @@
     ],
     "guridi": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "felix correia": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "4",
@@ -5749,6 +5869,11 @@
       }
     ],
     "fofana": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "5",
@@ -5782,12 +5907,29 @@
     ],
     "lucas stassin": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
+    "giorgi kochorashvili": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "isaac romero": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "4",
@@ -5799,7 +5941,19 @@
         "dazn": false
       }
     ],
+    "ejuke": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "peque": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
@@ -5807,6 +5961,13 @@
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "sangante": [
+      {
+        "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
       }
