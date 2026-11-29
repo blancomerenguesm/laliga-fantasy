@@ -1,37 +1,37 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 20:31:09",
+  "actualizado_en": "29/11 20:32:43",
   "jugadores": {
-    "Radu": 1,
-    "Javi Rueda": -2,
-    "Álvaro Núñez": 1,
-    "Sebastián Cáceres": 3,
-    "Marcos Alonso": -2,
-    "Javi Galán": -2,
-    "Hugo Álvarez": 0,
-    "Ilaix Moriba": 2,
-    "Swedberg": 4,
-    "Antañón": 2,
-    "Ferran Jutglà": 5,
-    "Pablo Durán": 1,
-    "Hugo Burcio": 1,
-    "Iago Aspas": 1,
+    "Radu": 2,
+    "Javi Rueda": -1,
+    "Álvaro Núñez": 2,
+    "Sebastián Cáceres": 4,
+    "Marcos Alonso": -1,
+    "Javi Galán": 0,
+    "Hugo Álvarez": 2,
+    "Ilaix Moriba": 4,
+    "Swedberg": 7,
+    "Antañón": 3,
+    "Ferran Jutglà": 8,
+    "Pablo Durán": 2,
+    "Hugo Burcio": 2,
+    "Iago Aspas": 2,
     "Borja Iglesias": 1,
-    "El-Abdellaoui": 1,
-    "Gulácsi": 4,
-    "Alex Freeman": 3,
-    "Logan Costa": 7,
-    "Renato Veiga": 1,
-    "Carlos Romero": 3,
-    "Buchanan": 3,
+    "El-Abdellaoui": 2,
+    "Gulácsi": 6,
+    "Alex Freeman": 5,
+    "Logan Costa": 10,
+    "Renato Veiga": 2,
+    "Carlos Romero": 4,
+    "Buchanan": 4,
     "Carlos Macia": 1,
-    "Pape Gueye": 1,
-    "Comesaña": 6,
-    "Mikautadze": 10,
-    "Oluwaseyi": 3,
-    "Santiago Mouriño": 1,
-    "Sergi Cardona": 1,
-    "Alberto Moleiro": 1,
+    "Pape Gueye": 2,
+    "Comesaña": 10,
+    "Mikautadze": 14,
+    "Oluwaseyi": 4,
+    "Santiago Mouriño": 2,
+    "Sergi Cardona": 2,
+    "Alberto Moleiro": 2,
     "Gerard Moreno": 1,
     "Ayoze Pérez": 0,
     "Leo Román": 2,
@@ -539,6 +539,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "javi rueda": [
@@ -566,6 +571,11 @@
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "alvaro nunez": [
@@ -588,6 +598,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "sebastian caceres": [
@@ -610,6 +625,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "marcos alonso": [
@@ -637,6 +657,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "javi galan": [
@@ -659,6 +684,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-3",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "hugo alvarez": [
@@ -676,6 +706,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "ilaix moriba": [
@@ -693,6 +728,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "swedberg": [
@@ -710,6 +750,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "antanon": [
@@ -727,6 +772,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "ferran jutgla": [
@@ -744,6 +794,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "pablo duran": [
@@ -751,6 +806,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "hugo burcio": [
@@ -758,6 +818,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "iago aspas": [
@@ -765,6 +830,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "borja iglesias": [
@@ -779,6 +849,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "gulacsi": [
@@ -796,6 +871,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "alex freeman": [
@@ -818,6 +898,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "logan costa": [
@@ -835,6 +920,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "renato veiga": [
@@ -842,6 +932,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "carlos romero": [
@@ -859,6 +954,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "buchanan": [
@@ -871,6 +971,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "carlos macia": [
@@ -905,6 +1010,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "comesana": [
@@ -932,6 +1042,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "mikautadze": [
@@ -954,6 +1069,11 @@
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "oluwaseyi": [
@@ -966,6 +1086,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "santiago mourino": [
@@ -983,6 +1108,11 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "sergi cardona": [
@@ -990,6 +1120,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "alberto moleiro": [
@@ -997,6 +1132,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "gerard moreno": [
