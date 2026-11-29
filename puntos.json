@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:40:56",
+  "actualizado_en": "29/11 22:42:42",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -231,12 +231,12 @@
     "Gorrotxategi": 0,
     "Carlos Soler": -1,
     "Oskarsson": -1,
-    "Guedes": -1,
-    "Oyarzabal": 3,
+    "Guedes": 0,
+    "Oyarzabal": 4,
     "Héctor Fort": 0,
     "Zakharyan": 0,
     "Dani Díaz": 0,
-    "Vlachodimos": 0,
+    "Vlachodimos": 2,
     "Juan Iglesias": 5,
     "Andrés Castrín": 1,
     "Kike Salas": -2,
@@ -244,7 +244,7 @@
     "Agoumé": 2,
     "Rubén Vargas": 4,
     "Guridi": -1,
-    "Félix Correia": 5,
+    "Félix Correia": 4,
     "Fofana": 1,
     "Lucas Stassin": -1,
     "Giorgi Kochorashvili": 0,
@@ -5484,6 +5484,11 @@
         "dazn": false
       },
       {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
@@ -5499,12 +5504,17 @@
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "vlachodimos": [
       {
         "concepto": "Paradas",
-        "puntos": "1",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -5606,6 +5616,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
