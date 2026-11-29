@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 20:24:48",
+  "actualizado_en": "29/11 20:26:53",
   "jugadores": {
     "Radu": -1,
     "Javi Rueda": -4,
@@ -33,7 +33,7 @@
     "Sergi Cardona": 0,
     "Alberto Moleiro": 0,
     "Gerard Moreno": 0,
-    "Ayoze Pérez": 0,
+    "Ayoze Pérez": -1,
     "Leo Román": 2,
     "Adriá Altimira": -2,
     "Loureiro": 0,
@@ -822,6 +822,13 @@
         "puntos": "1",
         "dazn": false
       },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "ayoze perez": [
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
