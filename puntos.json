@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "29/11 22:08:52",
+  "actualizado_en": "29/11 22:10:56",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -221,8 +221,8 @@
     "Selu Diallo": 1,
     "Youssef Enríquez": 2,
     "Aitor Mañas": 1,
-    "Alex Remiro": -1,
-    "Jon Aramburu": -3,
+    "Alex Remiro": 0,
+    "Jon Aramburu": -4,
     "Jon Martín": -1,
     "Mamadou Sarr": 0,
     "Sergio Gómez": -2,
@@ -238,7 +238,7 @@
     "Andrés Castrín": 1,
     "Kike Salas": -2,
     "Gabriel Suazo": 1,
-    "Agoumé": 0,
+    "Agoumé": 1,
     "Rubén Vargas": 4,
     "Guridi": 0,
     "Félix Correia": 4,
@@ -5322,12 +5322,22 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "jon aramburu": [
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
@@ -5485,6 +5495,13 @@
     "gabriel suazo": [
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "agoume": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
