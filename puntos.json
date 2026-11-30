@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:44:44",
+  "actualizado_en": "30/11 22:46:47",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -100,7 +100,7 @@
     "Le Normand": 2,
     "Fortuño": 2,
     "Omar El Hilali": 0,
-    "Leandro Cabrera": 2,
+    "Leandro Cabrera": 1,
     "Roger Hinojo": -1,
     "Hartman": 0,
     "Rafa Bauza": 1,
@@ -116,7 +116,7 @@
     "Marcos Fernández": 0,
     "David Soria": 2,
     "Andrés García": 1,
-    "Boselli": -1,
+    "Boselli": 0,
     "Zaid Romero": 1,
     "Johan Mojica": 0,
     "Ramón Terrats": 0,
@@ -124,7 +124,7 @@
     "Gudelj": 1,
     "Mario Martín": -1,
     "Enes Ünal": 1,
-    "Satriano": -1,
+    "Satriano": 0,
     "Francho Serrano": 0,
     "Iván Azón": 0,
     "Ryan": 7,
@@ -2630,13 +2630,18 @@
     ],
     "omar el hilali": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -2644,6 +2649,11 @@
       {
         "concepto": "Despejes",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
@@ -2782,6 +2792,11 @@
     ],
     "boselli": [
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -2865,6 +2880,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
