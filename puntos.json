@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 23:11:12",
+  "actualizado_en": "30/11 23:12:45",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -111,7 +111,7 @@
     "Javi Puado": 4,
     "Javier Hernández": 2,
     "Tyrhys Dolan": 3,
-    "Edu Expósito": 5,
+    "Edu Expósito": 6,
     "Jofre Carreras": 2,
     "Marcos Fernández": 2,
     "David Soria": 10,
@@ -2965,7 +2965,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": true
       }
     ],
