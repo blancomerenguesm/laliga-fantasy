@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 08:24:49",
+  "actualizado_en": "30/11 08:26:50",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -181,8 +181,8 @@
     "Lejeune": 9,
     "Adrià Pedrosa": 8,
     "Jorge de Frutos": 9,
-    "Isi Palazón": 15,
     "Bouaré": 6,
+    "Isi Palazón": 15,
     "Álvaro García": 4,
     "Unai López": 6,
     "Pathé Ciss": 11,
@@ -258,8 +258,8 @@
     "César Tárrega": 4,
     "Copete": 8,
     "Gayà": 3,
-    "Javier Guerra": 2,
     "Guido Rodríguez": 3,
+    "Javier Guerra": 2,
     "Pepelu": 5,
     "Luis Rioja": 1,
     "Raba": 5,
@@ -465,8 +465,8 @@
     "Lejeune": "Rayo",
     "Adrià Pedrosa": "Rayo",
     "Jorge de Frutos": "Rayo",
-    "Isi Palazón": "Rayo",
     "Bouaré": "Rayo",
+    "Isi Palazón": "Rayo",
     "Álvaro García": "Rayo",
     "Unai López": "Rayo",
     "Pathé Ciss": "Rayo",
@@ -542,8 +542,8 @@
     "César Tárrega": "Valencia",
     "Copete": "Valencia",
     "Gayà": "Valencia",
-    "Javier Guerra": "Valencia",
     "Guido Rodríguez": "Valencia",
+    "Javier Guerra": "Valencia",
     "Pepelu": "Valencia",
     "Luis Rioja": "Valencia",
     "Raba": "Valencia",
@@ -4470,6 +4470,28 @@
         "dazn": true
       }
     ],
+    "bouare": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
     "isi palazon": [
       {
         "concepto": "Minutos Jugados",
@@ -4504,28 +4526,6 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "4",
-        "dazn": true
-      }
-    ],
-    "bouare": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
         "dazn": true
       }
     ],
@@ -6207,23 +6207,6 @@
         "dazn": true
       }
     ],
-    "javier guerra": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "2",
-        "dazn": true
-      }
-    ],
     "guido rodriguez": [
       {
         "concepto": "Minutos Jugados",
@@ -6243,6 +6226,23 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "javier guerra": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
         "dazn": true
       }
     ],
