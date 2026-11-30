@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:52:52",
+  "actualizado_en": "30/11 22:54:45",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -102,7 +102,7 @@
     "Omar El Hilali": 0,
     "Leandro Cabrera": 1,
     "Roger Hinojo": -1,
-    "Hartman": 0,
+    "Hartman": 1,
     "Rafa Bauza": 1,
     "Alejandro Santiago": 1,
     "Pol Lozano": -1,
@@ -120,7 +120,7 @@
     "Zaid Romero": 2,
     "Johan Mojica": 0,
     "Ramón Terrats": 0,
-    "Orel Mangala": 1,
+    "Orel Mangala": 0,
     "Gudelj": 1,
     "Mario Martín": -1,
     "Enes Ünal": 1,
@@ -2681,6 +2681,11 @@
     ],
     "hartman": [
       {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -2869,6 +2874,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
