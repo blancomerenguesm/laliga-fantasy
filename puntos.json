@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 23:01:30",
+  "actualizado_en": "30/11 23:02:50",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -98,35 +98,35 @@
     "Johnny Cardoso": 2,
     "Mendoza": 2,
     "Le Normand": 2,
-    "Fortuño": 9,
-    "Omar El Hilali": 4,
-    "Leandro Cabrera": 6,
-    "Roger Hinojo": 4,
-    "Hartman": 6,
-    "Rafa Bauza": 5,
-    "Alejandro Santiago": 5,
-    "Pol Lozano": 3,
-    "Bryan Zaragoza": 4,
-    "Roberto Fernández": 3,
-    "Javi Puado": 3,
-    "Javier Hernández": 1,
-    "Tyrhys Dolan": 1,
-    "Edu Expósito": 2,
-    "Jofre Carreras": 1,
-    "Marcos Fernández": 1,
-    "David Soria": 7,
-    "Andrés García": 7,
-    "Boselli": 6,
-    "Zaid Romero": 7,
-    "Johan Mojica": 5,
-    "Ramón Terrats": 4,
-    "Orel Mangala": 4,
-    "Gudelj": 6,
+    "Fortuño": 13,
+    "Omar El Hilali": 7,
+    "Leandro Cabrera": 9,
+    "Roger Hinojo": 6,
+    "Hartman": 9,
+    "Rafa Bauza": 6,
+    "Alejandro Santiago": 6,
+    "Pol Lozano": 5,
+    "Bryan Zaragoza": 6,
+    "Roberto Fernández": 5,
+    "Javi Puado": 4,
+    "Javier Hernández": 2,
+    "Tyrhys Dolan": 3,
+    "Edu Expósito": 4,
+    "Jofre Carreras": 2,
+    "Marcos Fernández": 2,
+    "David Soria": 10,
+    "Andrés García": 9,
+    "Boselli": 7,
+    "Zaid Romero": 10,
+    "Johan Mojica": 7,
+    "Ramón Terrats": 5,
+    "Orel Mangala": 6,
+    "Gudelj": 8,
     "Mario Martín": 3,
-    "Enes Ünal": 4,
-    "Satriano": 3,
+    "Enes Ünal": 6,
+    "Satriano": 4,
     "Francho Serrano": 1,
-    "Iván Azón": 2,
+    "Iván Azón": 3,
     "Ryan": 7,
     "Nacho Pérez": 4,
     "Aïssa Mandi": 1,
@@ -2636,6 +2636,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "omar el hilali": [
@@ -2658,6 +2663,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "leandro cabrera": [
@@ -2690,6 +2700,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "roger hinojo": [
@@ -2712,6 +2727,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "hartman": [
@@ -2739,6 +2759,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "rafa bauza": [
@@ -2756,6 +2781,11 @@
         "concepto": "Goles en contra",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "alejandro santiago": [
@@ -2783,6 +2813,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "pol lozano": [
@@ -2800,6 +2835,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "bryan zaragoza": [
@@ -2827,6 +2867,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "roberto fernandez": [
@@ -2849,6 +2894,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "javi puado": [
@@ -2866,6 +2916,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "javier hernandez": [
@@ -2873,6 +2928,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "tyrhys dolan": [
@@ -2880,6 +2940,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "edu exposito": [
@@ -2892,6 +2957,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "jofre carreras": [
@@ -2899,6 +2969,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "marcos fernandez": [
@@ -2906,6 +2981,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "david soria": [
@@ -2933,6 +3013,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "andres garcia": [
@@ -2997,6 +3082,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "zaid romero": [
@@ -3019,6 +3109,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "johan mojica": [
@@ -3068,6 +3163,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "orel mangala": [
@@ -3095,6 +3195,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "gudelj": [
@@ -3112,6 +3217,11 @@
         "concepto": "Goles en contra",
         "puntos": "3",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "mario martin": [
