@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:28:42",
+  "actualizado_en": "30/11 22:31:22",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -122,6 +122,8 @@
     "Mario Martín": -1,
     "Enes Ünal": 1,
     "Satriano": -1,
+    "Iván Azón": 0,
+    "Francho Serrano": 0,
     "Ryan": 7,
     "Nacho Pérez": 4,
     "Aïssa Mandi": 1,
@@ -430,6 +432,8 @@
     "Mario Martín": "Getafe",
     "Enes Ünal": "Getafe",
     "Satriano": "Getafe",
+    "Iván Azón": "Getafe",
+    "Francho Serrano": "Getafe",
     "Ryan": "Levante",
     "Nacho Pérez": "Levante",
     "Aïssa Mandi": "Levante",
