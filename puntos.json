@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:48:45",
+  "actualizado_en": "30/11 22:51:12",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -98,14 +98,14 @@
     "Johnny Cardoso": 2,
     "Mendoza": 2,
     "Le Normand": 2,
-    "Fortuño": 2,
+    "Fortuño": 3,
     "Omar El Hilali": 0,
     "Leandro Cabrera": 1,
     "Roger Hinojo": -1,
     "Hartman": 0,
     "Rafa Bauza": 1,
     "Alejandro Santiago": 1,
-    "Pol Lozano": 0,
+    "Pol Lozano": -1,
     "Bryan Zaragoza": 1,
     "Roberto Fernández": 0,
     "Javi Puado": -1,
@@ -114,7 +114,7 @@
     "Edu Expósito": 0,
     "Jofre Carreras": 0,
     "Marcos Fernández": 0,
-    "David Soria": 2,
+    "David Soria": 1,
     "Andrés García": 1,
     "Boselli": 1,
     "Zaid Romero": 2,
@@ -126,7 +126,7 @@
     "Enes Ünal": 1,
     "Satriano": 0,
     "Francho Serrano": 0,
-    "Iván Azón": 0,
+    "Iván Azón": 1,
     "Ryan": 7,
     "Nacho Pérez": 4,
     "Aïssa Mandi": 1,
@@ -2619,7 +2619,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -2715,6 +2715,13 @@
         "dazn": false
       }
     ],
+    "pol lozano": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "bryan zaragoza": [
       {
         "concepto": "Asistencias sin gol",
@@ -2760,6 +2767,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -2889,6 +2901,13 @@
       },
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ivan azon": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
