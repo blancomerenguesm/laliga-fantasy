@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:51:12",
+  "actualizado_en": "30/11 22:52:52",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -115,7 +115,7 @@
     "Jofre Carreras": 0,
     "Marcos Fernández": 0,
     "David Soria": 1,
-    "Andrés García": 1,
+    "Andrés García": 2,
     "Boselli": 1,
     "Zaid Romero": 2,
     "Johan Mojica": 0,
@@ -2793,7 +2793,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
