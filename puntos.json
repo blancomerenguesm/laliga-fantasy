@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:42:44",
+  "actualizado_en": "30/11 22:44:44",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -100,9 +100,9 @@
     "Le Normand": 2,
     "Fortuño": 2,
     "Omar El Hilali": 0,
-    "Leandro Cabrera": 1,
+    "Leandro Cabrera": 2,
     "Roger Hinojo": -1,
-    "Hartman": -1,
+    "Hartman": 0,
     "Rafa Bauza": 1,
     "Alejandro Santiago": 1,
     "Pol Lozano": 0,
@@ -113,14 +113,15 @@
     "Tyrhys Dolan": 0,
     "Edu Expósito": 0,
     "Jofre Carreras": 0,
-    "David Soria": 1,
+    "Marcos Fernández": 0,
+    "David Soria": 2,
     "Andrés García": 1,
     "Boselli": -1,
     "Zaid Romero": 1,
-    "Johan Mojica": 1,
+    "Johan Mojica": 0,
     "Ramón Terrats": 0,
-    "Orel Mangala": 0,
-    "Gudelj": 0,
+    "Orel Mangala": 1,
+    "Gudelj": 1,
     "Mario Martín": -1,
     "Enes Ünal": 1,
     "Satriano": -1,
@@ -425,6 +426,7 @@
     "Tyrhys Dolan": "Espanyol",
     "Edu Expósito": "Espanyol",
     "Jofre Carreras": "Espanyol",
+    "Marcos Fernández": "Espanyol",
     "David Soria": "Getafe",
     "Andrés García": "Getafe",
     "Boselli": "Getafe",
@@ -2645,6 +2647,11 @@
         "dazn": false
       },
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -2663,6 +2670,11 @@
       }
     ],
     "hartman": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
@@ -2734,6 +2746,11 @@
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "andres garcia": [
@@ -2795,7 +2812,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -2819,6 +2836,13 @@
       },
       {
         "concepto": "Balones recuperados",
+        "puntos": "2",
+        "dazn": false
+      }
+    ],
+    "gudelj": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
