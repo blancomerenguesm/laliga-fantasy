@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 08:22:39",
+  "actualizado_en": "30/11 08:24:49",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -134,8 +134,8 @@
     "Ángel Recio": -1,
     "Diego Murillo": 0,
     "David Larrubia": 7,
-    "Cajuste": 8,
     "Izan Merino": 1,
+    "Cajuste": 8,
     "Dani Lorenzo": 1,
     "Joaquín Muñoz": 4,
     "Adrián Niño": 12,
@@ -273,8 +273,8 @@
     "Boyomo": 3,
     "Herrando": 4,
     "Diego Rico": 4,
-    "Aimar Oroz": 4,
     "Jon Moncayola": 5,
+    "Aimar Oroz": 4,
     "Moi Gómez": 3,
     "Raúl Moro": 13,
     "Dubasin": 3,
@@ -418,8 +418,8 @@
     "Ángel Recio": "Málaga",
     "Diego Murillo": "Málaga",
     "David Larrubia": "Málaga",
-    "Cajuste": "Málaga",
     "Izan Merino": "Málaga",
+    "Cajuste": "Málaga",
     "Dani Lorenzo": "Málaga",
     "Joaquín Muñoz": "Málaga",
     "Adrián Niño": "Málaga",
@@ -557,8 +557,8 @@
     "Boyomo": "Osasuna",
     "Herrando": "Osasuna",
     "Diego Rico": "Osasuna",
-    "Aimar Oroz": "Osasuna",
     "Jon Moncayola": "Osasuna",
+    "Aimar Oroz": "Osasuna",
     "Moi Gómez": "Osasuna",
     "Raúl Moro": "Osasuna",
     "Dubasin": "Osasuna",
@@ -3371,6 +3371,23 @@
         "dazn": true
       }
     ],
+    "izan merino": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "cajuste": [
       {
         "concepto": "Minutos Jugados",
@@ -3396,23 +3413,6 @@
         "concepto": "Puntos DAZN",
         "puntos": "2",
         "dazn": true
-      }
-    ],
-    "izan merino": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Regates",
-        "puntos": "1",
-        "dazn": false
       }
     ],
     "dani lorenzo": [
@@ -6497,28 +6497,6 @@
         "dazn": true
       }
     ],
-    "aimar oroz": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Tarjetas amarillas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
     "jon moncayola": [
       {
         "concepto": "Minutos Jugados",
@@ -6533,6 +6511,28 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "aimar oroz": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
