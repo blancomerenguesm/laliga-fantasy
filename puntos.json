@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:58:47",
+  "actualizado_en": "30/11 23:01:30",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -99,10 +99,10 @@
     "Mendoza": 2,
     "Le Normand": 2,
     "Fortuño": 9,
-    "Omar El Hilali": 0,
-    "Leandro Cabrera": 1,
+    "Omar El Hilali": 4,
+    "Leandro Cabrera": 6,
     "Roger Hinojo": 4,
-    "Hartman": 1,
+    "Hartman": 6,
     "Rafa Bauza": 5,
     "Alejandro Santiago": 5,
     "Pol Lozano": 3,
@@ -120,7 +120,7 @@
     "Zaid Romero": 7,
     "Johan Mojica": 5,
     "Ramón Terrats": 4,
-    "Orel Mangala": 0,
+    "Orel Mangala": 4,
     "Gudelj": 6,
     "Mario Martín": 3,
     "Enes Ünal": 4,
@@ -2640,8 +2640,13 @@
     ],
     "omar el hilali": [
       {
-        "concepto": "Despejes",
-        "puntos": "1",
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -2657,8 +2662,18 @@
     ],
     "leandro cabrera": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -2701,8 +2716,18 @@
     ],
     "hartman": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -3046,6 +3071,16 @@
       }
     ],
     "orel mangala": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
