@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 21:14:54",
+  "actualizado_en": "30/11 21:16:45",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -104,7 +104,7 @@
     "Roger Hinojo": 0,
     "Hartman": 0,
     "Rafa Bauza": 0,
-    "Alejandro Santiago": 0,
+    "Alejandro Santiago": -1,
     "Pol Lozano": 0,
     "Bryan Zaragoza": 0,
     "Roberto Fernández": 0,
@@ -2595,6 +2595,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "alejandro santiago": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "ryan": [
