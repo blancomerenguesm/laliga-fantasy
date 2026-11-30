@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 21:46:47",
+  "actualizado_en": "30/11 21:48:51",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -119,7 +119,7 @@
     "Gudelj": 0,
     "Mario Martín": 0,
     "Enes Ünal": 0,
-    "Satriano": 0,
+    "Satriano": -1,
     "Ryan": 7,
     "Nacho Pérez": 4,
     "Aïssa Mandi": 1,
@@ -2657,6 +2657,13 @@
       },
       {
         "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "satriano": [
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
