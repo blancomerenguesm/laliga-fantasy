@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:21:05",
+  "actualizado_en": "30/11 22:22:47",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -99,7 +99,7 @@
     "Mendoza": 2,
     "Le Normand": 2,
     "Fortuño": 2,
-    "Omar El Hilali": -1,
+    "Omar El Hilali": 0,
     "Leandro Cabrera": 0,
     "Roger Hinojo": -1,
     "Hartman": -1,
@@ -109,15 +109,17 @@
     "Bryan Zaragoza": -1,
     "Roberto Fernández": 1,
     "Javi Puado": -1,
+    "Javier Hernández": 0,
+    "Tyrhys Dolan": 0,
     "David Soria": 0,
-    "Andrés García": -1,
+    "Andrés García": 0,
     "Boselli": 0,
     "Zaid Romero": 1,
     "Johan Mojica": 1,
     "Ramón Terrats": 0,
     "Orel Mangala": 1,
     "Gudelj": 0,
-    "Mario Martín": 0,
+    "Mario Martín": -1,
     "Enes Ünal": 0,
     "Satriano": -1,
     "Ryan": 7,
@@ -415,6 +417,8 @@
     "Bryan Zaragoza": "Espanyol",
     "Roberto Fernández": "Espanyol",
     "Javi Puado": "Espanyol",
+    "Javier Hernández": "Espanyol",
+    "Tyrhys Dolan": "Espanyol",
     "David Soria": "Getafe",
     "Andrés García": "Getafe",
     "Boselli": "Getafe",
@@ -2616,6 +2620,11 @@
     ],
     "omar el hilali": [
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -2692,6 +2701,21 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "zaid romero": [
@@ -2739,6 +2763,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "mario martin": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
