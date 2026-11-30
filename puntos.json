@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:14:52",
+  "actualizado_en": "30/11 22:16:41",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -98,7 +98,7 @@
     "Johnny Cardoso": 2,
     "Mendoza": 2,
     "Le Normand": 2,
-    "Fortuño": 1,
+    "Fortuño": 0,
     "Omar El Hilali": 0,
     "Leandro Cabrera": 1,
     "Roger Hinojo": -1,
@@ -110,7 +110,7 @@
     "Roberto Fernández": 0,
     "Javi Puado": -1,
     "David Soria": 0,
-    "Andrés García": 0,
+    "Andrés García": -1,
     "Boselli": 0,
     "Zaid Romero": 1,
     "Johan Mojica": 1,
@@ -2602,6 +2602,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "leandro cabrera": [
@@ -2654,6 +2659,13 @@
     "javi puado": [
       {
         "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "andres garcia": [
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
