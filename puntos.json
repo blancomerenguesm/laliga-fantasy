@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:16:41",
+  "actualizado_en": "30/11 22:18:41",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -98,9 +98,9 @@
     "Johnny Cardoso": 2,
     "Mendoza": 2,
     "Le Normand": 2,
-    "Fortuño": 0,
+    "Fortuño": 1,
     "Omar El Hilali": 0,
-    "Leandro Cabrera": 1,
+    "Leandro Cabrera": 0,
     "Roger Hinojo": -1,
     "Hartman": -1,
     "Rafa Bauza": 1,
@@ -2600,7 +2600,7 @@
     "fortuno": [
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -2613,6 +2613,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
