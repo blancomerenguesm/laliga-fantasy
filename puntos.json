@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:24:44",
+  "actualizado_en": "30/11 22:26:54",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -120,7 +120,7 @@
     "Orel Mangala": 1,
     "Gudelj": 0,
     "Mario Martín": -1,
-    "Enes Ünal": 0,
+    "Enes Ünal": 1,
     "Satriano": -1,
     "Ryan": 7,
     "Nacho Pérez": 4,
@@ -2775,6 +2775,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "enes unal": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
