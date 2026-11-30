@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:32:47",
+  "actualizado_en": "30/11 22:34:46",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -101,7 +101,7 @@
     "Fortuño": 2,
     "Omar El Hilali": 0,
     "Leandro Cabrera": 1,
-    "Roger Hinojo": -1,
+    "Roger Hinojo": -2,
     "Hartman": -1,
     "Rafa Bauza": 1,
     "Alejandro Santiago": 1,
@@ -111,8 +111,10 @@
     "Javi Puado": -1,
     "Javier Hernández": 0,
     "Tyrhys Dolan": 0,
-    "David Soria": 0,
-    "Andrés García": 0,
+    "Edu Expósito": 0,
+    "Jofre Carreras": 0,
+    "David Soria": 1,
+    "Andrés García": 1,
     "Boselli": -1,
     "Zaid Romero": 1,
     "Johan Mojica": 1,
@@ -421,6 +423,8 @@
     "Javi Puado": "Espanyol",
     "Javier Hernández": "Espanyol",
     "Tyrhys Dolan": "Espanyol",
+    "Edu Expósito": "Espanyol",
+    "Jofre Carreras": "Espanyol",
     "David Soria": "Getafe",
     "Andrés García": "Getafe",
     "Boselli": "Getafe",
@@ -2649,7 +2653,7 @@
     "roger hinojo": [
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -2710,7 +2714,19 @@
         "dazn": false
       }
     ],
+    "david soria": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "andres garcia": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
