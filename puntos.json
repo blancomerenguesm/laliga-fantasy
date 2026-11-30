@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:46:47",
+  "actualizado_en": "30/11 22:48:45",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -116,8 +116,8 @@
     "Marcos Fernández": 0,
     "David Soria": 2,
     "Andrés García": 1,
-    "Boselli": 0,
-    "Zaid Romero": 1,
+    "Boselli": 1,
+    "Zaid Romero": 2,
     "Johan Mojica": 0,
     "Ramón Terrats": 0,
     "Orel Mangala": 1,
@@ -2792,6 +2792,11 @@
     ],
     "boselli": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -2805,7 +2810,7 @@
     "zaid romero": [
       {
         "concepto": "Despejes",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
