@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 21:48:51",
+  "actualizado_en": "30/11 21:51:11",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -101,21 +101,21 @@
     "Fortuño": 1,
     "Omar El Hilali": 0,
     "Leandro Cabrera": 1,
-    "Roger Hinojo": 0,
-    "Hartman": 0,
+    "Roger Hinojo": -1,
+    "Hartman": -1,
     "Rafa Bauza": 1,
     "Alejandro Santiago": 0,
     "Pol Lozano": 0,
     "Bryan Zaragoza": 0,
     "Roberto Fernández": 0,
-    "Javi Puado": 0,
+    "Javi Puado": -1,
     "David Soria": 0,
     "Andrés García": 0,
     "Boselli": 0,
     "Zaid Romero": 1,
     "Johan Mojica": 0,
     "Ramón Terrats": 0,
-    "Orel Mangala": 0,
+    "Orel Mangala": 1,
     "Gudelj": 0,
     "Mario Martín": 0,
     "Enes Ünal": 0,
@@ -2611,6 +2611,20 @@
         "dazn": false
       }
     ],
+    "roger hinojo": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "hartman": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "rafa bauza": [
       {
         "concepto": "Despejes",
@@ -2627,6 +2641,13 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "javi puado": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -2658,6 +2679,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "orel mangala": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
