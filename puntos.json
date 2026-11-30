@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 08:26:50",
+  "actualizado_en": "30/11 08:28:47",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -23,9 +23,9 @@
     "Logan Costa": 10,
     "Renato Veiga": 2,
     "Carlos Romero": 4,
+    "Pape Gueye": 2,
     "Buchanan": 4,
     "Carlos Macia": 1,
-    "Pape Gueye": 2,
     "Comesaña": 10,
     "Mikautadze": 14,
     "Oluwaseyi": 4,
@@ -307,9 +307,9 @@
     "Logan Costa": "Villarreal",
     "Renato Veiga": "Villarreal",
     "Carlos Romero": "Villarreal",
+    "Pape Gueye": "Villarreal",
     "Buchanan": "Villarreal",
     "Carlos Macia": "Villarreal",
-    "Pape Gueye": "Villarreal",
     "Comesaña": "Villarreal",
     "Mikautadze": "Villarreal",
     "Oluwaseyi": "Villarreal",
@@ -1032,6 +1032,33 @@
         "dazn": true
       }
     ],
+    "pape gueye": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
     "buchanan": [
       {
         "concepto": "Minutos Jugados",
@@ -1059,33 +1086,6 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
-      }
-    ],
-    "pape gueye": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Tarjetas amarillas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
       }
     ],
     "comesana": [
