@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:18:41",
+  "actualizado_en": "30/11 22:21:05",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -98,8 +98,8 @@
     "Johnny Cardoso": 2,
     "Mendoza": 2,
     "Le Normand": 2,
-    "Fortuño": 1,
-    "Omar El Hilali": 0,
+    "Fortuño": 2,
+    "Omar El Hilali": -1,
     "Leandro Cabrera": 0,
     "Roger Hinojo": -1,
     "Hartman": -1,
@@ -107,7 +107,7 @@
     "Alejandro Santiago": 0,
     "Pol Lozano": 0,
     "Bryan Zaragoza": -1,
-    "Roberto Fernández": 0,
+    "Roberto Fernández": 1,
     "Javi Puado": -1,
     "David Soria": 0,
     "Andrés García": -1,
@@ -2599,10 +2599,22 @@
     ],
     "fortuno": [
       {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "2",
         "dazn": false
       },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "omar el hilali": [
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
@@ -2658,6 +2670,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "roberto fernandez": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
