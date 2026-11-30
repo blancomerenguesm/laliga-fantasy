@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:56:53",
+  "actualizado_en": "30/11 22:58:47",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -98,35 +98,35 @@
     "Johnny Cardoso": 2,
     "Mendoza": 2,
     "Le Normand": 2,
-    "Fortuño": 3,
+    "Fortuño": 9,
     "Omar El Hilali": 0,
     "Leandro Cabrera": 1,
-    "Roger Hinojo": -1,
+    "Roger Hinojo": 4,
     "Hartman": 1,
-    "Rafa Bauza": 1,
-    "Alejandro Santiago": 1,
-    "Pol Lozano": -1,
-    "Bryan Zaragoza": 1,
-    "Roberto Fernández": 0,
-    "Javi Puado": -1,
-    "Javier Hernández": 0,
-    "Tyrhys Dolan": 0,
-    "Edu Expósito": 1,
-    "Jofre Carreras": 0,
-    "Marcos Fernández": 0,
-    "David Soria": 1,
-    "Andrés García": 2,
-    "Boselli": 1,
-    "Zaid Romero": 2,
-    "Johan Mojica": 0,
-    "Ramón Terrats": 0,
+    "Rafa Bauza": 5,
+    "Alejandro Santiago": 5,
+    "Pol Lozano": 3,
+    "Bryan Zaragoza": 4,
+    "Roberto Fernández": 3,
+    "Javi Puado": 3,
+    "Javier Hernández": 1,
+    "Tyrhys Dolan": 1,
+    "Edu Expósito": 2,
+    "Jofre Carreras": 1,
+    "Marcos Fernández": 1,
+    "David Soria": 7,
+    "Andrés García": 7,
+    "Boselli": 6,
+    "Zaid Romero": 7,
+    "Johan Mojica": 5,
+    "Ramón Terrats": 4,
     "Orel Mangala": 0,
-    "Gudelj": 1,
-    "Mario Martín": -1,
-    "Enes Ünal": 1,
-    "Satriano": 0,
-    "Francho Serrano": 0,
-    "Iván Azón": 1,
+    "Gudelj": 6,
+    "Mario Martín": 3,
+    "Enes Ünal": 4,
+    "Satriano": 3,
+    "Francho Serrano": 1,
+    "Iván Azón": 2,
     "Ryan": 7,
     "Nacho Pérez": 4,
     "Aïssa Mandi": 1,
@@ -2613,8 +2613,18 @@
     ],
     "fortuno": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Paradas",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -2669,6 +2679,16 @@
     ],
     "roger hinojo": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -2698,15 +2718,35 @@
     ],
     "rafa bauza": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       }
     ],
     "alejandro santiago": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -2722,12 +2762,27 @@
     ],
     "pol lozano": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "bryan zaragoza": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
@@ -2739,12 +2794,27 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "roberto fernandez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
@@ -2758,22 +2828,75 @@
     ],
     "javi puado": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
+    "javier hernandez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "tyrhys dolan": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "edu exposito": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
     ],
+    "jofre carreras": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "marcos fernandez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "david soria": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Paradas",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -2789,8 +2912,18 @@
     ],
     "andres garcia": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -2816,8 +2949,18 @@
     ],
     "boselli": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -2833,7 +2976,17 @@
     ],
     "zaid romero": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
         "puntos": "3",
         "dazn": false
       },
@@ -2845,8 +2998,18 @@
     ],
     "johan mojica": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -2861,6 +3024,16 @@
       }
     ],
     "ramon terrats": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -2891,12 +3064,32 @@
     ],
     "gudelj": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       }
     ],
     "mario martin": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
@@ -2905,12 +3098,32 @@
     ],
     "enes unal": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
     ],
     "satriano": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -2922,7 +3135,19 @@
         "dazn": false
       }
     ],
+    "francho serrano": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "ivan azon": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "1",
