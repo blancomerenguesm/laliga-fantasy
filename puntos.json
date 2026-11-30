@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 21:26:43",
+  "actualizado_en": "30/11 21:28:41",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -100,7 +100,7 @@
     "Le Normand": 2,
     "Fortuño": 0,
     "Omar El Hilali": 0,
-    "Leandro Cabrera": 0,
+    "Leandro Cabrera": 1,
     "Roger Hinojo": 0,
     "Hartman": 0,
     "Rafa Bauza": 0,
@@ -2595,6 +2595,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "leandro cabrera": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "alejandro santiago": [
