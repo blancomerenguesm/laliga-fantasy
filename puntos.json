@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 21:18:46",
+  "actualizado_en": "30/11 21:21:06",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -112,7 +112,7 @@
     "David Soria": 0,
     "Andrés García": 0,
     "Boselli": 0,
-    "Zaid Romero": 0,
+    "Zaid Romero": 1,
     "Johan Mojica": 0,
     "Ramón Terrats": 0,
     "Orel Mangala": 0,
@@ -2601,6 +2601,13 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "zaid romero": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
