@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 08:08:41",
+  "actualizado_en": "30/11 08:10:58",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -56,8 +56,8 @@
     "Gerard Martín": 4,
     "Joao Cancelo": 1,
     "Pedri": 12,
-    "De Jong": 3,
     "Dani Olmo": 8,
+    "De Jong": 3,
     "Lamine Yamal": 19,
     "Raphinha": 25,
     "Gordon": 9,
@@ -196,8 +196,8 @@
     "Huijsen": 6,
     "Cucurella": 3,
     "Fede Valverde": 3,
-    "Arda Güler": 9,
     "Bellingham": 6,
+    "Arda Güler": 9,
     "Tchouaméni": 2,
     "Brahim Díaz": 3,
     "Mbappé": 13,
@@ -223,8 +223,8 @@
     "Aitor Mañas": 1,
     "Alex Remiro": 0,
     "Jon Aramburu": -1,
-    "Jon Martín": 1,
     "Mamadou Sarr": 0,
+    "Jon Martín": 1,
     "Sergio Gómez": 2,
     "Kubo": 4,
     "Sucic": 8,
@@ -340,8 +340,8 @@
     "Gerard Martín": "Barcelona",
     "Joao Cancelo": "Barcelona",
     "Pedri": "Barcelona",
-    "De Jong": "Barcelona",
     "Dani Olmo": "Barcelona",
+    "De Jong": "Barcelona",
     "Lamine Yamal": "Barcelona",
     "Raphinha": "Barcelona",
     "Gordon": "Barcelona",
@@ -480,8 +480,8 @@
     "Huijsen": "Real Madrid",
     "Cucurella": "Real Madrid",
     "Fede Valverde": "Real Madrid",
-    "Arda Güler": "Real Madrid",
     "Bellingham": "Real Madrid",
+    "Arda Güler": "Real Madrid",
     "Tchouaméni": "Real Madrid",
     "Brahim Díaz": "Real Madrid",
     "Mbappé": "Real Madrid",
@@ -507,8 +507,8 @@
     "Aitor Mañas": "Alavés",
     "Alex Remiro": "Real Sociedad",
     "Jon Aramburu": "Real Sociedad",
-    "Jon Martín": "Real Sociedad",
     "Mamadou Sarr": "Real Sociedad",
+    "Jon Martín": "Real Sociedad",
     "Sergio Gómez": "Real Sociedad",
     "Kubo": "Real Sociedad",
     "Sucic": "Real Sociedad",
@@ -1654,18 +1654,6 @@
         "dazn": true
       }
     ],
-    "de jong": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
     "dani olmo": [
       {
         "concepto": "Minutos Jugados",
@@ -1685,6 +1673,18 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "de jong": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
         "dazn": true
       }
     ],
@@ -4805,43 +4805,6 @@
         "dazn": true
       }
     ],
-    "arda guler": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Asistencias sin gol",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones al área",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Regates",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "4",
-        "dazn": true
-      }
-    ],
     "bellingham": [
       {
         "concepto": "Minutos Jugados",
@@ -4881,6 +4844,43 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "arda guler": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
         "dazn": true
       }
     ],
@@ -5389,38 +5389,6 @@
         "dazn": false
       }
     ],
-    "jon martin": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-4",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
     "mamadou sarr": [
       {
         "concepto": "Minutos Jugados",
@@ -5440,6 +5408,38 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "jon martin": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-4",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "2",
         "dazn": false
       },
       {
