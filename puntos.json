@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 08:18:46",
+  "actualizado_en": "30/11 08:21:04",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -100,12 +100,12 @@
     "Le Normand": 2,
     "Ryan": 7,
     "Nacho Pérez": 4,
-    "Adrián de la Fuente": 2,
     "Aïssa Mandi": 1,
+    "Adrián de la Fuente": 2,
     "Marc Santos": 5,
     "Víctor García": 0,
-    "Olasagasti": 8,
     "Oriol Rey": 7,
+    "Olasagasti": 8,
     "Requena": 1,
     "Thiago Fernández": 1,
     "Iván Romero": 7,
@@ -384,12 +384,12 @@
     "Le Normand": "Atleti",
     "Ryan": "Levante",
     "Nacho Pérez": "Levante",
-    "Adrián de la Fuente": "Levante",
     "Aïssa Mandi": "Levante",
+    "Adrián de la Fuente": "Levante",
     "Marc Santos": "Levante",
     "Víctor García": "Levante",
-    "Olasagasti": "Levante",
     "Oriol Rey": "Levante",
+    "Olasagasti": "Levante",
     "Requena": "Levante",
     "Thiago Fernández": "Levante",
     "Iván Romero": "Levante",
@@ -2625,6 +2625,23 @@
         "dazn": true
       }
     ],
+    "aissa mandi": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "adrian de la fuente": [
       {
         "concepto": "Minutos Jugados",
@@ -2655,23 +2672,6 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
-      }
-    ],
-    "aissa mandi": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
       }
     ],
     "marc santos": [
@@ -2733,6 +2733,23 @@
         "dazn": true
       }
     ],
+    "oriol rey": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
     "olasagasti": [
       {
         "concepto": "Minutos Jugados",
@@ -2767,23 +2784,6 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "3",
-        "dazn": true
-      }
-    ],
-    "oriol rey": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Asistencias de gol",
-        "puntos": "3",
         "dazn": false
       },
       {
