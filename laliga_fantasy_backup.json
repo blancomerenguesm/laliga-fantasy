@@ -44,7 +44,7 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 34,
+      "total": 35,
       "players": [
         {
           "n": "M. Dituro",
@@ -67,7 +67,7 @@
         {
           "n": "Kike Salas",
           "t": "Sevilla",
-          "p": "",
+          "p": -2,
           "c": false
         },
         {
@@ -97,7 +97,7 @@
         {
           "n": "De Jong",
           "t": "Barcelona",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
@@ -124,7 +124,7 @@
     },
     {
       "manager": "Álex",
-      "total": 43,
+      "total": 51,
       "players": [
         {
           "n": "Oblak",
@@ -141,13 +141,13 @@
         {
           "n": "Jon Martín",
           "t": "Real Sociedad",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
           "n": "Carlos Romero",
           "t": "Villarreal",
-          "p": "",
+          "p": 4,
           "c": false
         },
         {
@@ -183,7 +183,7 @@
         {
           "n": "Umar Sadiq",
           "t": "Valencia",
-          "p": 0,
+          "p": 3,
           "c": false
         },
         {
@@ -204,12 +204,12 @@
     },
     {
       "manager": "Roy",
-      "total": 13,
+      "total": 106,
       "players": [
         {
           "n": "Gulácsi",
           "t": "Villarreal",
-          "p": "",
+          "p": 6,
           "c": false
         },
         {
@@ -221,13 +221,13 @@
         {
           "n": "Suazo",
           "t": "Sevilla",
-          "p": "",
+          "p": 4,
           "c": false
         },
         {
           "n": "Sergio Gómez",
           "t": "Real Sociedad",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -239,7 +239,7 @@
         {
           "n": "Sucic",
           "t": "Real Sociedad",
-          "p": "",
+          "p": 8,
           "c": false
         },
         {
@@ -251,25 +251,25 @@
         {
           "n": "Rubén García",
           "t": "Osasuna",
-          "p": 0,
+          "p": 9,
           "c": false
         },
         {
           "n": "Raúl Moro",
           "t": "Osasuna",
-          "p": 3,
+          "p": 13,
           "c": false
         },
         {
           "n": "Raba",
           "t": "Valencia",
-          "p": 1,
+          "p": 5,
           "c": false
         },
         {
           "n": "Raphinha",
           "t": "Barcelona",
-          "p": "",
+          "p": 25,
           "c": true
         }
       ],
@@ -284,7 +284,7 @@
     },
     {
       "manager": "Humanes",
-      "total": 37,
+      "total": 91,
       "players": [
         {
           "n": "Ryan",
@@ -295,7 +295,7 @@
         {
           "n": "Gaya",
           "t": "Valencia",
-          "p": 0,
+          "p": 3,
           "c": false
         },
         {
@@ -313,7 +313,7 @@
         {
           "n": "Diego Rico",
           "t": "Osasuna",
-          "p": -1,
+          "p": 4,
           "c": false
         },
         {
@@ -325,13 +325,13 @@
         {
           "n": "Guido Rodríguez",
           "t": "Valencia",
-          "p": -1,
+          "p": 3,
           "c": false
         },
         {
           "n": "Buchanan",
           "t": "Villarreal",
-          "p": "",
+          "p": 4,
           "c": false
         },
         {
@@ -343,7 +343,7 @@
         {
           "n": "Lamine Yamal",
           "t": "Barcelona",
-          "p": "",
+          "p": 19,
           "c": true
         },
         {
@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 40,
+      "total": 74,
       "players": [
         {
           "n": "Audero",
@@ -375,7 +375,7 @@
         {
           "n": "Mamadou Sarr",
           "t": "Real Sociedad",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -393,13 +393,13 @@
         {
           "n": "Rosier",
           "t": "Osasuna",
-          "p": 2,
+          "p": 7,
           "c": false
         },
         {
           "n": "Swedberg",
           "t": "Celta",
-          "p": "",
+          "p": 7,
           "c": false
         },
         {
@@ -411,19 +411,19 @@
         {
           "n": "Javier Guerra",
           "t": "Valencia",
-          "p": -1,
+          "p": 2,
           "c": false
         },
         {
           "n": "Pepelu",
           "t": "Valencia",
-          "p": 0,
+          "p": 5,
           "c": false
         },
         {
           "n": "Mikautadze",
           "t": "Villarreal",
-          "p": "",
+          "p": 14,
           "c": false
         },
         {
@@ -444,12 +444,12 @@
     },
     {
       "manager": "Javi",
-      "total": 57,
+      "total": 68,
       "players": [
         {
           "n": "Herrera",
           "t": "Osasuna",
-          "p": 0,
+          "p": 6,
           "c": false
         },
         {
@@ -516,7 +516,7 @@
       "coach": {
         "n": "Íñigo ",
         "t": "Villarreal",
-        "p": ""
+        "p": 5
       },
       "historicPoints": 768,
       "debt": 7.666666666666667,
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 47,
+      "total": 66,
       "players": [
         {
           "n": "Fortuño",
@@ -534,7 +534,7 @@
         },
         {
           "n": "De Haas",
-          "t": "Espanyol",
+          "t": "Valencia",
           "p": "",
           "c": false
         },
@@ -547,7 +547,7 @@
         {
           "n": "César Tárrega",
           "t": "Valencia",
-          "p": 1,
+          "p": 4,
           "c": false
         },
         {
@@ -565,7 +565,7 @@
         {
           "n": "Agoume",
           "t": "Sevilla",
-          "p": "",
+          "p": 9,
           "c": false
         },
         {
@@ -577,7 +577,7 @@
         {
           "n": "Duran",
           "t": "Celta",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -596,7 +596,7 @@
       "coach": {
         "n": "Flick",
         "t": "Barcelona",
-        "p": ""
+        "p": 5
       },
       "historicPoints": 769,
       "debt": 11,
@@ -604,12 +604,12 @@
     },
     {
       "manager": "Poty",
-      "total": 42,
+      "total": 63,
       "players": [
         {
           "n": "Joan García",
           "t": "Barcelona",
-          "p": "",
+          "p": 8,
           "c": true
         },
         {
@@ -639,7 +639,7 @@
         {
           "n": "Gorrotxategi",
           "t": "Real Sociedad",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
@@ -651,7 +651,7 @@
         {
           "n": "Luis Rioja",
           "t": "Valencia",
-          "p": -1,
+          "p": 1,
           "c": false
         },
         {
@@ -684,36 +684,36 @@
     },
     {
       "manager": "Alberto",
-      "total": 3,
+      "total": 29,
       "players": [
         {
           "n": "Leo Román",
           "t": "Deportivo",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
           "n": "Gerard Martín",
           "t": "Barcelona",
-          "p": "",
+          "p": 4,
           "c": false
         },
         {
           "n": "Juan Iglesias",
           "t": "Sevilla",
-          "p": "",
+          "p": 8,
           "c": false
         },
         {
           "n": "Veiga",
           "t": "Villarreal",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
           "n": "Cubarsí",
           "t": "Barcelona",
-          "p": "",
+          "p": 3,
           "c": true
         },
         {
@@ -731,7 +731,7 @@
         {
           "n": "Jon Moncayola",
           "t": "Osasuna",
-          "p": 1,
+          "p": 5,
           "c": false
         },
         {
@@ -756,7 +756,7 @@
       "coach": {
         "n": "Matarazzo",
         "t": "Real Sociedad",
-        "p": ""
+        "p": 0
       },
       "historicPoints": 687,
       "debt": 16,
