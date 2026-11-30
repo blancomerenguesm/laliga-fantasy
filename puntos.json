@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 21:42:48",
+  "actualizado_en": "30/11 21:44:50",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -104,7 +104,7 @@
     "Roger Hinojo": 0,
     "Hartman": 0,
     "Rafa Bauza": 1,
-    "Alejandro Santiago": -1,
+    "Alejandro Santiago": 0,
     "Pol Lozano": 0,
     "Bryan Zaragoza": 0,
     "Roberto Fernández": 0,
@@ -114,7 +114,7 @@
     "Boselli": 0,
     "Zaid Romero": 1,
     "Johan Mojica": 1,
-    "Ramón Terrats": -1,
+    "Ramón Terrats": 0,
     "Orel Mangala": 0,
     "Gudelj": 0,
     "Mario Martín": 0,
@@ -2623,6 +2623,11 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "zaid romero": [
@@ -2640,6 +2645,11 @@
       }
     ],
     "ramon terrats": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
