@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:54:45",
+  "actualizado_en": "30/11 22:56:53",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -111,7 +111,7 @@
     "Javi Puado": -1,
     "Javier Hernández": 0,
     "Tyrhys Dolan": 0,
-    "Edu Expósito": 0,
+    "Edu Expósito": 1,
     "Jofre Carreras": 0,
     "Marcos Fernández": 0,
     "David Soria": 1,
@@ -2760,6 +2760,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "edu exposito": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
