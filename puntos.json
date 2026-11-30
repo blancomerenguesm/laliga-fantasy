@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 08:14:35",
+  "actualizado_en": "30/11 08:16:39",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -70,10 +70,10 @@
     "Buba Sangaré": 8,
     "Víctor Chust": 0,
     "Roy Revivo": -2,
-    "Martim Neto": 11,
     "Lucas Cepeda": 2,
-    "Federico Redondo": 0,
     "Javi Morcillo": 3,
+    "Martim Neto": 11,
+    "Federico Redondo": 0,
     "Germán Valera": 1,
     "Gonzalo Villar": 3,
     "Fernando Niño": 1,
@@ -354,10 +354,10 @@
     "Buba Sangaré": "Elche",
     "Víctor Chust": "Elche",
     "Roy Revivo": "Elche",
-    "Martim Neto": "Elche",
     "Lucas Cepeda": "Elche",
-    "Federico Redondo": "Elche",
     "Javi Morcillo": "Elche",
+    "Martim Neto": "Elche",
+    "Federico Redondo": "Elche",
     "Germán Valera": "Elche",
     "Gonzalo Villar": "Elche",
     "Fernando Niño": "Elche",
@@ -1987,6 +1987,50 @@
         "dazn": false
       }
     ],
+    "lucas cepeda": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "javi morcillo": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
     "martim neto": [
       {
         "concepto": "Minutos Jugados",
@@ -2019,28 +2063,6 @@
         "dazn": true
       }
     ],
-    "lucas cepeda": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "2",
-        "dazn": true
-      }
-    ],
     "federico redondo": [
       {
         "concepto": "Minutos Jugados",
@@ -2055,28 +2077,6 @@
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
-    "javi morcillo": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Regates",
-        "puntos": "1",
         "dazn": false
       },
       {
