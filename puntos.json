@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 22:36:54",
+  "actualizado_en": "30/11 22:38:49",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -101,12 +101,12 @@
     "Fortuño": 2,
     "Omar El Hilali": 0,
     "Leandro Cabrera": 1,
-    "Roger Hinojo": -2,
+    "Roger Hinojo": -1,
     "Hartman": -1,
     "Rafa Bauza": 1,
     "Alejandro Santiago": 1,
     "Pol Lozano": 0,
-    "Bryan Zaragoza": 0,
+    "Bryan Zaragoza": 1,
     "Roberto Fernández": 1,
     "Javi Puado": -1,
     "Javier Hernández": 0,
@@ -2652,6 +2652,11 @@
     ],
     "roger hinojo": [
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
@@ -2689,6 +2694,11 @@
       }
     ],
     "bryan zaragoza": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones al área",
         "puntos": "1",
