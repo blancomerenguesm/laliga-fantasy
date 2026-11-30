@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 08:12:41",
+  "actualizado_en": "30/11 08:14:35",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -211,8 +211,8 @@
     "Jonny": 4,
     "Pablo Ibáñez": 6,
     "Ángel Pérez": 10,
-    "Antonio Blanco": 3,
     "Denis Suárez": 3,
+    "Antonio Blanco": 3,
     "Abde Rebbach": 5,
     "Toni Martínez": 8,
     "Mariano Díaz": 8,
@@ -495,8 +495,8 @@
     "Jonny": "Alavés",
     "Pablo Ibáñez": "Alavés",
     "Ángel Pérez": "Alavés",
-    "Antonio Blanco": "Alavés",
     "Denis Suárez": "Alavés",
+    "Antonio Blanco": "Alavés",
     "Abde Rebbach": "Alavés",
     "Toni Martínez": "Alavés",
     "Mariano Díaz": "Alavés",
@@ -5180,18 +5180,6 @@
         "dazn": true
       }
     ],
-    "antonio blanco": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
     "denis suarez": [
       {
         "concepto": "Minutos Jugados",
@@ -5207,6 +5195,18 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "antonio blanco": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "abde rebbach": [
