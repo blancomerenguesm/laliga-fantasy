@@ -1,6 +1,6 @@
 {
   "jornada": "14",
-  "actualizado_en": "30/11 08:21:04",
+  "actualizado_en": "30/11 08:22:39",
   "jugadores": {
     "Radu": 2,
     "Javi Rueda": -1,
@@ -129,10 +129,10 @@
     "Hugo Pérez Sañudo": 0,
     "Villalibre": 1,
     "Alfonso Herrero": 1,
-    "Carlos Puga": 0,
-    "Diego Murillo": 0,
-    "Ángel Recio": -1,
     "José Salinas": -2,
+    "Carlos Puga": 0,
+    "Ángel Recio": -1,
+    "Diego Murillo": 0,
     "David Larrubia": 7,
     "Cajuste": 8,
     "Izan Merino": 1,
@@ -413,10 +413,10 @@
     "Hugo Pérez Sañudo": "Racing",
     "Villalibre": "Racing",
     "Alfonso Herrero": "Málaga",
-    "Carlos Puga": "Málaga",
-    "Diego Murillo": "Málaga",
-    "Ángel Recio": "Málaga",
     "José Salinas": "Málaga",
+    "Carlos Puga": "Málaga",
+    "Ángel Recio": "Málaga",
+    "Diego Murillo": "Málaga",
     "David Larrubia": "Málaga",
     "Cajuste": "Málaga",
     "Izan Merino": "Málaga",
@@ -3221,6 +3221,23 @@
         "dazn": true
       }
     ],
+    "jose salinas": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-4",
+        "dazn": false
+      }
+    ],
     "carlos puga": [
       {
         "concepto": "Minutos Jugados",
@@ -3251,6 +3268,33 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "angel recio": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-4",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "diego murillo": [
@@ -3288,50 +3332,6 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
-      }
-    ],
-    "angel recio": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-4",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
-    "jose salinas": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-4",
-        "dazn": false
       }
     ],
     "david larrubia": [
