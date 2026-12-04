@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:58:34",
+  "actualizado_en": "04/12 23:01:12",
   "jugadores": {
     "Sivera": 1,
     "Nahuel Tenaglia": 1,
@@ -11,19 +11,19 @@
     "Pablo Ibáñez": 0,
     "Denis Suárez": -1,
     "Abde Rebbach": -1,
-    "Toni Martínez": 0,
+    "Toni Martínez": 4,
     "Lucas Boyé": 4,
     "Mariano Díaz": -1,
-    "Guevara": 1,
+    "Guevara": -1,
     "Youssef Enríquez": 0,
     "Miguel Rodríguez": 0,
     "Fortuño": 3,
     "Omar El Hilali": 2,
-    "Riedel": 7,
-    "Drkusic": 4,
+    "Riedel": 5,
+    "Drkusic": 2,
     "Pere Milla": 4,
     "Alejandro Santiago": 0,
-    "Javier Hernández": 4,
+    "Javier Hernández": 3,
     "Moscardo": 0,
     "Edu Expósito": 0,
     "Tyrhys Dolan": -3,
@@ -68,8 +68,8 @@
     "Hartman": "Espanyol"
   },
   "entrenadores": {
-    "Alavés": 0,
-    "Espanyol": 5
+    "Alavés": 2,
+    "Espanyol": 2
   },
   "desgloses": {
     "sivera": [
@@ -220,6 +220,11 @@
     ],
     "toni martinez": [
       {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
@@ -245,11 +250,6 @@
       }
     ],
     "guevara": [
-      {
-        "concepto": "Penaltis provados",
-        "puntos": "2",
-        "dazn": false
-      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -297,6 +297,11 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -311,6 +316,11 @@
       {
         "concepto": "Despejes",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -352,6 +362,11 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       },
       {
