@@ -1,31 +1,31 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 23:08:30",
+  "actualizado_en": "04/12 23:10:48",
   "jugadores": {
     "Sivera": 3,
     "Nahuel Tenaglia": 5,
     "Ville Koski": 2,
     "Jonny": 2,
-    "Ángel Pérez": 2,
-    "Antonio Blanco": -1,
-    "Pablo Ibáñez": 0,
+    "Ángel Pérez": 3,
+    "Antonio Blanco": 1,
+    "Pablo Ibáñez": 2,
     "Denis Suárez": 2,
     "Abde Rebbach": 1,
     "Toni Martínez": 6,
     "Lucas Boyé": 5,
-    "Mariano Díaz": -2,
+    "Mariano Díaz": 1,
     "Guevara": 0,
     "Youssef Enríquez": 1,
     "Miguel Rodríguez": 0,
     "Fortuño": 3,
     "Omar El Hilali": -1,
     "Riedel": 7,
-    "Drkusic": 3,
+    "Drkusic": 5,
     "Pere Milla": 6,
     "Alejandro Santiago": 2,
     "Javier Hernández": 5,
     "Moscardo": 1,
-    "Edu Expósito": -3,
+    "Edu Expósito": -1,
     "Tyrhys Dolan": -1,
     "Roberto Fernández": 6,
     "Pol Lozano": 2,
@@ -172,6 +172,11 @@
         "dazn": false
       },
       {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
@@ -204,6 +209,11 @@
     ],
     "antonio blanco": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -216,6 +226,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "pablo ibanez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -294,6 +311,11 @@
     ],
     "mariano diaz": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -301,6 +323,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -423,6 +450,11 @@
     ],
     "drkusic": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "4",
         "dazn": false
@@ -512,6 +544,11 @@
       }
     ],
     "edu exposito": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
