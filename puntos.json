@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 23:02:41",
+  "actualizado_en": "04/12 23:04:44",
   "jugadores": {
     "Sivera": 1,
     "Nahuel Tenaglia": 3,
@@ -9,14 +9,14 @@
     "Ángel Pérez": 0,
     "Antonio Blanco": -1,
     "Pablo Ibáñez": 0,
-    "Denis Suárez": -1,
+    "Denis Suárez": 0,
     "Abde Rebbach": -1,
-    "Toni Martínez": 4,
+    "Toni Martínez": 9,
     "Lucas Boyé": 4,
-    "Mariano Díaz": -1,
+    "Mariano Díaz": 3,
     "Guevara": -1,
     "Youssef Enríquez": 0,
-    "Miguel Rodríguez": 0,
+    "Miguel Rodríguez": -1,
     "Fortuño": 1,
     "Omar El Hilali": -3,
     "Riedel": 5,
@@ -25,14 +25,14 @@
     "Alejandro Santiago": 0,
     "Javier Hernández": 3,
     "Moscardo": 0,
-    "Edu Expósito": -1,
+    "Edu Expósito": -3,
     "Tyrhys Dolan": -3,
     "Roberto Fernández": 4,
-    "Pol Lozano": 1,
-    "Jofre Carreras": 0,
-    "Marcos Fernández": 0,
-    "Rafa Bauza": 0,
-    "Hartman": -1
+    "Pol Lozano": 0,
+    "Jofre Carreras": -1,
+    "Marcos Fernández": -1,
+    "Rafa Bauza": -1,
+    "Hartman": -3
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -68,8 +68,8 @@
     "Hartman": "Espanyol"
   },
   "entrenadores": {
-    "Alavés": 5,
-    "Espanyol": 0
+    "Alavés": 2,
+    "Espanyol": 2
   },
   "desgloses": {
     "sivera": [
@@ -197,7 +197,7 @@
     "denis suarez": [
       {
         "concepto": "Balones al área",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -226,7 +226,7 @@
     "toni martinez": [
       {
         "concepto": "Goles",
-        "puntos": "4",
+        "puntos": "8",
         "dazn": false
       },
       {
@@ -237,6 +237,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -249,12 +254,29 @@
     ],
     "mariano diaz": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "guevara": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "miguel rodriguez": [
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -407,13 +429,18 @@
         "dazn": false
       },
       {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -438,12 +465,43 @@
     ],
     "pol lozano": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
     ],
+    "jofre carreras": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "marcos fernandez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "rafa bauza": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "hartman": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
