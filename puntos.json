@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:56:36",
+  "actualizado_en": "04/12 22:58:34",
   "jugadores": {
     "Sivera": 1,
     "Nahuel Tenaglia": 1,
@@ -9,12 +9,12 @@
     "Ángel Pérez": 0,
     "Antonio Blanco": -1,
     "Pablo Ibáñez": 0,
-    "Denis Suárez": -2,
+    "Denis Suárez": -1,
     "Abde Rebbach": -1,
     "Toni Martínez": 0,
     "Lucas Boyé": 4,
     "Mariano Díaz": -1,
-    "Guevara": -1,
+    "Guevara": 1,
     "Youssef Enríquez": 0,
     "Miguel Rodríguez": 0,
     "Fortuño": 3,
@@ -32,7 +32,7 @@
     "Jofre Carreras": 0,
     "Marcos Fernández": 0,
     "Rafa Bauza": 0,
-    "Hartman": 0
+    "Hartman": -1
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -191,6 +191,11 @@
     ],
     "denis suarez": [
       {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -240,6 +245,11 @@
       }
     ],
     "guevara": [
+      {
+        "concepto": "Penaltis provados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -390,6 +400,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "hartman": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ]
