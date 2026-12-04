@@ -1,8 +1,8 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:52:32",
+  "actualizado_en": "04/12 22:54:30",
   "jugadores": {
-    "Sivera": 0,
+    "Sivera": 1,
     "Nahuel Tenaglia": 1,
     "Ville Koski": 0,
     "Jonny": 0,
@@ -25,7 +25,7 @@
     "Alejandro Santiago": 0,
     "Javier Hernández": 4,
     "Moscardo": 0,
-    "Edu Expósito": -1,
+    "Edu Expósito": 0,
     "Tyrhys Dolan": -3,
     "Roberto Fernández": 4,
     "Pol Lozano": 1,
@@ -85,7 +85,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -356,6 +356,11 @@
       }
     ],
     "edu exposito": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
