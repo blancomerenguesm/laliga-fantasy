@@ -1,38 +1,38 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 23:06:34",
+  "actualizado_en": "04/12 23:08:30",
   "jugadores": {
-    "Sivera": 1,
-    "Nahuel Tenaglia": 3,
-    "Ville Koski": 0,
-    "Jonny": 0,
-    "Ángel Pérez": 0,
+    "Sivera": 3,
+    "Nahuel Tenaglia": 5,
+    "Ville Koski": 2,
+    "Jonny": 2,
+    "Ángel Pérez": 2,
     "Antonio Blanco": -1,
     "Pablo Ibáñez": 0,
-    "Denis Suárez": 0,
-    "Abde Rebbach": -1,
-    "Toni Martínez": 4,
-    "Lucas Boyé": 4,
+    "Denis Suárez": 2,
+    "Abde Rebbach": 1,
+    "Toni Martínez": 6,
+    "Lucas Boyé": 5,
     "Mariano Díaz": -2,
-    "Guevara": -1,
-    "Youssef Enríquez": 0,
-    "Miguel Rodríguez": -1,
-    "Fortuño": 1,
-    "Omar El Hilali": -3,
-    "Riedel": 5,
-    "Drkusic": 2,
-    "Pere Milla": 4,
-    "Alejandro Santiago": 0,
-    "Javier Hernández": 3,
-    "Moscardo": 0,
+    "Guevara": 0,
+    "Youssef Enríquez": 1,
+    "Miguel Rodríguez": 0,
+    "Fortuño": 3,
+    "Omar El Hilali": -1,
+    "Riedel": 7,
+    "Drkusic": 3,
+    "Pere Milla": 6,
+    "Alejandro Santiago": 2,
+    "Javier Hernández": 5,
+    "Moscardo": 1,
     "Edu Expósito": -3,
-    "Tyrhys Dolan": -3,
-    "Roberto Fernández": 4,
-    "Pol Lozano": 1,
-    "Jofre Carreras": 0,
-    "Marcos Fernández": 0,
-    "Rafa Bauza": 0,
-    "Hartman": -1
+    "Tyrhys Dolan": -1,
+    "Roberto Fernández": 6,
+    "Pol Lozano": 2,
+    "Jofre Carreras": 1,
+    "Marcos Fernández": 1,
+    "Rafa Bauza": 1,
+    "Hartman": 0
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -74,6 +74,11 @@
   "desgloses": {
     "sivera": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
@@ -90,6 +95,11 @@
       }
     ],
     "nahuel tenaglia": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
@@ -118,6 +128,11 @@
     ],
     "ville koski": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "2",
         "dazn": false
@@ -129,6 +144,11 @@
       }
     ],
     "jonny": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "1",
@@ -146,6 +166,11 @@
       }
     ],
     "angel perez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Balones al área",
         "puntos": "1",
@@ -196,6 +221,11 @@
     ],
     "denis suarez": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones al área",
         "puntos": "2",
         "dazn": false
@@ -218,12 +248,22 @@
     ],
     "abde rebbach": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "toni martinez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "4",
@@ -241,6 +281,11 @@
       }
     ],
     "lucas boye": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "4",
@@ -261,12 +306,29 @@
     ],
     "guevara": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
     ],
+    "youssef enriquez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "miguel rodriguez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -274,6 +336,11 @@
       }
     ],
     "fortuno": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Paradas",
         "puntos": "1",
@@ -302,6 +369,11 @@
     ],
     "omar el hilali": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "2",
         "dazn": false
@@ -318,6 +390,11 @@
       }
     ],
     "riedel": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "6",
@@ -347,7 +424,7 @@
     "drkusic": [
       {
         "concepto": "Despejes",
-        "puntos": "3",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -363,6 +440,11 @@
     ],
     "pere milla": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
@@ -375,6 +457,11 @@
     ],
     "alejandro santiago": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -386,6 +473,11 @@
       }
     ],
     "javier hernandez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
@@ -409,6 +501,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "moscardo": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -436,6 +535,11 @@
     ],
     "tyrhys dolan": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -448,6 +552,11 @@
     ],
     "roberto fernandez": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
@@ -455,12 +564,43 @@
     ],
     "pol lozano": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
     ],
+    "jofre carreras": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "marcos fernandez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "rafa bauza": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "hartman": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
