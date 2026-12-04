@@ -1,11 +1,11 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:44:32",
+  "actualizado_en": "04/12 22:46:32",
   "jugadores": {
     "Sivera": 0,
     "Nahuel Tenaglia": 1,
-    "Ville Koski": -1,
-    "Jonny": -1,
+    "Ville Koski": 0,
+    "Jonny": 0,
     "Ángel Pérez": -1,
     "Antonio Blanco": -1,
     "Pablo Ibáñez": 0,
@@ -16,7 +16,7 @@
     "Mariano Díaz": -1,
     "Guevara": 0,
     "Youssef Enríquez": 0,
-    "Fortuño": 2,
+    "Fortuño": 3,
     "Omar El Hilali": 1,
     "Riedel": 7,
     "Drkusic": 4,
@@ -108,7 +108,7 @@
     "ville koski": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -118,6 +118,11 @@
       }
     ],
     "jonny": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
@@ -231,7 +236,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
