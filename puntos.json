@@ -1,8 +1,8 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 23:22:29",
+  "actualizado_en": "04/12 23:24:26",
   "jugadores": {
-    "Sivera": 4,
+    "Sivera": 5,
     "Nahuel Tenaglia": 6,
     "Ville Koski": 3,
     "Jonny": 3,
@@ -95,7 +95,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": true
       }
     ],
