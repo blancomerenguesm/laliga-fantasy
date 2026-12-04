@@ -1,12 +1,12 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:36:35",
+  "actualizado_en": "04/12 22:38:31",
   "jugadores": {
     "Sivera": 2,
-    "Nahuel Tenaglia": 1,
+    "Nahuel Tenaglia": 3,
     "Ville Koski": 1,
     "Jonny": 1,
-    "Ángel Pérez": 1,
+    "Ángel Pérez": 0,
     "Antonio Blanco": 0,
     "Pablo Ibáñez": 0,
     "Denis Suárez": -1,
@@ -16,9 +16,9 @@
     "Mariano Díaz": 0,
     "Guevara": 0,
     "Youssef Enríquez": 0,
-    "Fortuño": 1,
+    "Fortuño": 3,
     "Omar El Hilali": 1,
-    "Riedel": 6,
+    "Riedel": 7,
     "Drkusic": 4,
     "Pere Milla": 4,
     "Alejandro Santiago": -1,
@@ -80,8 +80,13 @@
     ],
     "nahuel tenaglia": [
       {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -105,6 +110,11 @@
       }
     ],
     "angel perez": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -153,6 +163,16 @@
     ],
     "fortuno": [
       {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -169,6 +189,11 @@
       {
         "concepto": "Goles",
         "puntos": "6",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       },
       {
