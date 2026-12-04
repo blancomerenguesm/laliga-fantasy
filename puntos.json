@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 23:12:28",
+  "actualizado_en": "04/12 23:14:27",
   "jugadores": {
     "Sivera": 4,
     "Nahuel Tenaglia": 6,
@@ -9,7 +9,7 @@
     "Ángel Pérez": 6,
     "Antonio Blanco": 1,
     "Pablo Ibáñez": 3,
-    "Denis Suárez": 4,
+    "Denis Suárez": 3,
     "Abde Rebbach": 2,
     "Toni Martínez": 9,
     "Lucas Boyé": 7,
@@ -274,7 +274,7 @@
       },
       {
         "concepto": "Balones al área",
-        "puntos": "2",
+        "puntos": "1",
         "dazn": false
       },
       {
