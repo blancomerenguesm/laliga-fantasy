@@ -1,9 +1,9 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:22:28",
+  "actualizado_en": "04/12 22:24:33",
   "jugadores": {
     "Sivera": 1,
-    "Nahuel Tenaglia": 1,
+    "Nahuel Tenaglia": 2,
     "Ville Koski": 1,
     "Jonny": 1,
     "Ángel Pérez": 0,
@@ -23,7 +23,7 @@
     "Javier Hernández": 1,
     "Moscardo": 0,
     "Edu Expósito": -1,
-    "Tyrhys Dolan": -2,
+    "Tyrhys Dolan": -3,
     "Roberto Fernández": 0,
     "Pol Lozano": 0
   },
@@ -68,7 +68,7 @@
     "nahuel tenaglia": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -188,6 +188,11 @@
       }
     ],
     "tyrhys dolan": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
