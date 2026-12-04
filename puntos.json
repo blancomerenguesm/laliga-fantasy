@@ -1,19 +1,19 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:42:44",
+  "actualizado_en": "04/12 22:44:32",
   "jugadores": {
-    "Sivera": 2,
-    "Nahuel Tenaglia": 3,
-    "Ville Koski": 1,
-    "Jonny": 1,
-    "Ángel Pérez": 0,
-    "Antonio Blanco": 0,
+    "Sivera": 0,
+    "Nahuel Tenaglia": 1,
+    "Ville Koski": -1,
+    "Jonny": -1,
+    "Ángel Pérez": -1,
+    "Antonio Blanco": -1,
     "Pablo Ibáñez": 0,
-    "Denis Suárez": -2,
+    "Denis Suárez": -3,
     "Abde Rebbach": -1,
-    "Toni Martínez": 1,
+    "Toni Martínez": 0,
     "Lucas Boyé": 4,
-    "Mariano Díaz": 0,
+    "Mariano Díaz": -1,
     "Guevara": 0,
     "Youssef Enríquez": 0,
     "Fortuño": 2,
@@ -22,11 +22,11 @@
     "Drkusic": 4,
     "Pere Milla": 4,
     "Alejandro Santiago": 0,
-    "Javier Hernández": 0,
+    "Javier Hernández": 4,
     "Moscardo": 0,
     "Edu Expósito": -1,
     "Tyrhys Dolan": -3,
-    "Roberto Fernández": 0,
+    "Roberto Fernández": 4,
     "Pol Lozano": 1,
     "Jofre Carreras": 0,
     "Marcos Fernández": 0
@@ -73,6 +73,11 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -90,6 +95,11 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -100,19 +110,17 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
       }
     ],
     "jonny": [
       {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
-    "angel perez": [
-      {
-        "concepto": "Tarjetas amarillas",
-        "puntos": "-1",
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -121,7 +129,39 @@
         "dazn": false
       }
     ],
+    "angel perez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "antonio blanco": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -134,6 +174,11 @@
       }
     ],
     "denis suarez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
@@ -152,12 +197,24 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "lucas boye": [
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "mariano diaz": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -250,6 +307,16 @@
     ],
     "javier hernandez": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
@@ -276,6 +343,13 @@
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "roberto fernandez": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ],
