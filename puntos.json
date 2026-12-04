@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:48:28",
+  "actualizado_en": "04/12 22:50:45",
   "jugadores": {
     "Sivera": 0,
     "Nahuel Tenaglia": 1,
@@ -14,7 +14,7 @@
     "Toni Martínez": 0,
     "Lucas Boyé": 4,
     "Mariano Díaz": -1,
-    "Guevara": 0,
+    "Guevara": -1,
     "Youssef Enríquez": 0,
     "Fortuño": 3,
     "Omar El Hilali": 2,
@@ -228,6 +228,13 @@
     "mariano diaz": [
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "guevara": [
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
