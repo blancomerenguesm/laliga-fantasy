@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:46:32",
+  "actualizado_en": "04/12 22:48:28",
   "jugadores": {
     "Sivera": 0,
     "Nahuel Tenaglia": 1,
@@ -9,7 +9,7 @@
     "Ángel Pérez": -1,
     "Antonio Blanco": -1,
     "Pablo Ibáñez": 0,
-    "Denis Suárez": -3,
+    "Denis Suárez": -2,
     "Abde Rebbach": -1,
     "Toni Martínez": 0,
     "Lucas Boyé": 4,
@@ -17,7 +17,7 @@
     "Guevara": 0,
     "Youssef Enríquez": 0,
     "Fortuño": 3,
-    "Omar El Hilali": 1,
+    "Omar El Hilali": 2,
     "Riedel": 7,
     "Drkusic": 4,
     "Pere Milla": 4,
@@ -29,7 +29,9 @@
     "Roberto Fernández": 4,
     "Pol Lozano": 1,
     "Jofre Carreras": 0,
-    "Marcos Fernández": 0
+    "Marcos Fernández": 0,
+    "Rafa Bauza": 0,
+    "Hartman": 0
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -59,7 +61,9 @@
     "Roberto Fernández": "Espanyol",
     "Pol Lozano": "Espanyol",
     "Jofre Carreras": "Espanyol",
-    "Marcos Fernández": "Espanyol"
+    "Marcos Fernández": "Espanyol",
+    "Rafa Bauza": "Espanyol",
+    "Hartman": "Espanyol"
   },
   "entrenadores": {
     "Alavés": 0,
@@ -185,6 +189,11 @@
         "dazn": false
       },
       {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
@@ -248,7 +257,7 @@
     "omar el hilali": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
