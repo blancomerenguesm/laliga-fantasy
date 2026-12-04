@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:40:49",
+  "actualizado_en": "04/12 22:42:44",
   "jugadores": {
     "Sivera": 2,
     "Nahuel Tenaglia": 3,
@@ -9,7 +9,7 @@
     "Ángel Pérez": 0,
     "Antonio Blanco": 0,
     "Pablo Ibáñez": 0,
-    "Denis Suárez": -1,
+    "Denis Suárez": -2,
     "Abde Rebbach": -1,
     "Toni Martínez": 1,
     "Lucas Boyé": 4,
@@ -21,7 +21,7 @@
     "Riedel": 7,
     "Drkusic": 4,
     "Pere Milla": 4,
-    "Alejandro Santiago": -1,
+    "Alejandro Santiago": 0,
     "Javier Hernández": 0,
     "Moscardo": 0,
     "Edu Expósito": -1,
@@ -62,8 +62,8 @@
     "Marcos Fernández": "Espanyol"
   },
   "entrenadores": {
-    "Alavés": 2,
-    "Espanyol": 2
+    "Alavés": 0,
+    "Espanyol": 5
   },
   "desgloses": {
     "sivera": [
@@ -136,7 +136,7 @@
     "denis suarez": [
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -237,6 +237,11 @@
       }
     ],
     "alejandro santiago": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
