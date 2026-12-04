@@ -1,10 +1,10 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:04:44",
+  "actualizado_en": "04/12 22:06:32",
   "jugadores": {
     "Sivera": 1,
     "Nahuel Tenaglia": 0,
-    "Ville Koski": 1,
+    "Ville Koski": 0,
     "Jonny": 0,
     "Ángel Pérez": 0,
     "Antonio Blanco": 0,
@@ -61,13 +61,6 @@
     "sivera": [
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
-    "ville koski": [
-      {
-        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
