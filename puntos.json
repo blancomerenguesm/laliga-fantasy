@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:21:02",
+  "actualizado_en": "04/12 22:22:28",
   "jugadores": {
     "Sivera": 1,
     "Nahuel Tenaglia": 1,
@@ -17,7 +17,7 @@
     "Fortuño": 1,
     "Omar El Hilali": 1,
     "Riedel": 6,
-    "Drkusic": 2,
+    "Drkusic": 3,
     "Pere Milla": 4,
     "Alejandro Santiago": -1,
     "Javier Hernández": 1,
@@ -146,6 +146,11 @@
       {
         "concepto": "Despejes",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
