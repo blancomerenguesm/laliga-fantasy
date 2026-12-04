@@ -1,12 +1,12 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:50:45",
+  "actualizado_en": "04/12 22:52:32",
   "jugadores": {
     "Sivera": 0,
     "Nahuel Tenaglia": 1,
     "Ville Koski": 0,
     "Jonny": 0,
-    "Ángel Pérez": -1,
+    "Ángel Pérez": 0,
     "Antonio Blanco": -1,
     "Pablo Ibáñez": 0,
     "Denis Suárez": -2,
@@ -16,6 +16,7 @@
     "Mariano Díaz": -1,
     "Guevara": -1,
     "Youssef Enríquez": 0,
+    "Miguel Rodríguez": 0,
     "Fortuño": 3,
     "Omar El Hilali": 2,
     "Riedel": 7,
@@ -48,6 +49,7 @@
     "Mariano Díaz": "Alavés",
     "Guevara": "Alavés",
     "Youssef Enríquez": "Alavés",
+    "Miguel Rodríguez": "Alavés",
     "Fortuño": "Espanyol",
     "Omar El Hilali": "Espanyol",
     "Riedel": "Espanyol",
@@ -139,6 +141,11 @@
       }
     ],
     "angel perez": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
