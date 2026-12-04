@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 23:04:44",
+  "actualizado_en": "04/12 23:06:34",
   "jugadores": {
     "Sivera": 1,
     "Nahuel Tenaglia": 3,
@@ -11,9 +11,9 @@
     "Pablo Ibáñez": 0,
     "Denis Suárez": 0,
     "Abde Rebbach": -1,
-    "Toni Martínez": 9,
+    "Toni Martínez": 4,
     "Lucas Boyé": 4,
-    "Mariano Díaz": 3,
+    "Mariano Díaz": -2,
     "Guevara": -1,
     "Youssef Enríquez": 0,
     "Miguel Rodríguez": -1,
@@ -28,11 +28,11 @@
     "Edu Expósito": -3,
     "Tyrhys Dolan": -3,
     "Roberto Fernández": 4,
-    "Pol Lozano": 0,
-    "Jofre Carreras": -1,
-    "Marcos Fernández": -1,
-    "Rafa Bauza": -1,
-    "Hartman": -3
+    "Pol Lozano": 1,
+    "Jofre Carreras": 0,
+    "Marcos Fernández": 0,
+    "Rafa Bauza": 0,
+    "Hartman": -1
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -226,7 +226,7 @@
     "toni martinez": [
       {
         "concepto": "Goles",
-        "puntos": "8",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -237,11 +237,6 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Tiros a puerta",
-        "puntos": "1",
         "dazn": false
       }
     ],
@@ -254,17 +249,12 @@
     ],
     "mariano diaz": [
       {
-        "concepto": "Asistencias de gol",
-        "puntos": "3",
-        "dazn": false
-      },
-      {
-        "concepto": "Asistencias sin gol",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
@@ -465,43 +455,12 @@
     ],
     "pol lozano": [
       {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
     ],
-    "jofre carreras": [
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
-    "marcos fernandez": [
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
-    "rafa bauza": [
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
     "hartman": [
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
