@@ -55,13 +55,13 @@
         {
           "n": "Youssef Enríquez",
           "t": "Alavés",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
           "n": "Leandro Cabrera",
           "t": "Espanyol",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -204,7 +204,7 @@
     },
     {
       "manager": "Roy",
-      "total": 0,
+      "total": 3,
       "players": [
         {
           "n": "Gulácsi",
@@ -233,7 +233,7 @@
         {
           "n": "Antonio Blanco",
           "t": "Alavés",
-          "p": 0,
+          "p": -1,
           "c": false
         },
         {
@@ -257,7 +257,7 @@
         {
           "n": "Roberto Fernández",
           "t": "Espanyol",
-          "p": 0,
+          "p": 4,
           "c": false
         },
         {
@@ -284,7 +284,7 @@
     },
     {
       "manager": "Humanes",
-      "total": 0,
+      "total": 1,
       "players": [
         {
           "n": "Ryan",
@@ -331,7 +331,7 @@
         {
           "n": "Pol Lozano",
           "t": "Espanyol",
-          "p": 0,
+          "p": 1,
           "c": false
         },
         {
@@ -524,24 +524,24 @@
     },
     {
       "manager": "Puebla",
-      "total": 1,
+      "total": 6,
       "players": [
         {
           "n": "Fortuño",
           "t": "Espanyol",
-          "p": 1,
+          "p": 3,
           "c": false
         },
         {
           "n": "Omar El Hilali",
           "t": "Espanyol",
-          "p": 0,
+          "p": 2,
           "c": false
         },
         {
           "n": "Nahuel Tenaglia",
           "t": "Alavés",
-          "p": 0,
+          "p": 1,
           "c": false
         },
         {
@@ -604,7 +604,7 @@
     },
     {
       "manager": "Poty",
-      "total": 1,
+      "total": 4,
       "players": [
         {
           "n": "Joan García",
@@ -657,7 +657,7 @@
         {
           "n": "Javier Hernández",
           "t": "Espanyol",
-          "p": 1,
+          "p": 4,
           "c": false
         },
         {
