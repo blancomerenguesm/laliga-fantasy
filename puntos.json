@@ -1,35 +1,35 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 23:10:48",
+  "actualizado_en": "04/12 23:12:28",
   "jugadores": {
-    "Sivera": 3,
-    "Nahuel Tenaglia": 5,
-    "Ville Koski": 2,
-    "Jonny": 2,
-    "Ángel Pérez": 3,
+    "Sivera": 4,
+    "Nahuel Tenaglia": 6,
+    "Ville Koski": 3,
+    "Jonny": 3,
+    "Ángel Pérez": 6,
     "Antonio Blanco": 1,
-    "Pablo Ibáñez": 2,
-    "Denis Suárez": 2,
-    "Abde Rebbach": 1,
-    "Toni Martínez": 6,
-    "Lucas Boyé": 5,
+    "Pablo Ibáñez": 3,
+    "Denis Suárez": 4,
+    "Abde Rebbach": 2,
+    "Toni Martínez": 9,
+    "Lucas Boyé": 7,
     "Mariano Díaz": 1,
-    "Guevara": 0,
-    "Youssef Enríquez": 1,
+    "Guevara": 1,
+    "Youssef Enríquez": 2,
     "Miguel Rodríguez": 0,
-    "Fortuño": 3,
-    "Omar El Hilali": -1,
-    "Riedel": 7,
-    "Drkusic": 5,
-    "Pere Milla": 6,
-    "Alejandro Santiago": 2,
-    "Javier Hernández": 5,
-    "Moscardo": 1,
-    "Edu Expósito": -1,
+    "Fortuño": 6,
+    "Omar El Hilali": 1,
+    "Riedel": 10,
+    "Drkusic": 6,
+    "Pere Milla": 9,
+    "Alejandro Santiago": 4,
+    "Javier Hernández": 9,
+    "Moscardo": 3,
+    "Edu Expósito": 1,
     "Tyrhys Dolan": -1,
-    "Roberto Fernández": 6,
-    "Pol Lozano": 2,
-    "Jofre Carreras": 1,
+    "Roberto Fernández": 9,
+    "Pol Lozano": 3,
+    "Jofre Carreras": 2,
     "Marcos Fernández": 1,
     "Rafa Bauza": 1,
     "Hartman": 0
@@ -92,6 +92,11 @@
         "concepto": "Balones recuperados",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "nahuel tenaglia": [
@@ -124,6 +129,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "ville koski": [
@@ -141,6 +151,11 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "jonny": [
@@ -163,6 +178,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "angel perez": [
@@ -205,6 +225,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "antonio blanco": [
@@ -234,6 +259,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "denis suarez": [
@@ -261,6 +291,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "abde rebbach": [
@@ -273,6 +308,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "toni martinez": [
@@ -295,6 +335,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "lucas boye": [
@@ -307,6 +352,11 @@
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "mariano diaz": [
@@ -341,6 +391,11 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "youssef enriquez": [
@@ -348,6 +403,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "miguel rodriguez": [
@@ -392,6 +452,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "omar el hilali": [
@@ -414,6 +479,11 @@
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "riedel": [
@@ -446,6 +516,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "drkusic": [
@@ -468,6 +543,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "pere milla": [
@@ -485,6 +565,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "alejandro santiago": [
@@ -502,6 +587,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "javier hernandez": [
@@ -534,6 +624,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "moscardo": [
@@ -541,6 +636,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "edu exposito": [
@@ -568,6 +668,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "tyrhys dolan": [
@@ -597,6 +702,11 @@
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "pol lozano": [
@@ -609,6 +719,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "jofre carreras": [
@@ -616,6 +731,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "marcos fernandez": [
