@@ -53,14 +53,14 @@
           "c": false
         },
         {
-          "n": "Omar El Hilali",
-          "t": "Espanyol",
+          "n": "Youssef Enríquez",
+          "t": "Alavés",
           "p": "",
           "c": false
         },
         {
-          "n": "Hancko",
-          "t": "Atleti",
+          "n": "Leandro Cabrera",
+          "t": "Espanyol",
           "p": "",
           "c": false
         },
@@ -71,14 +71,14 @@
           "c": false
         },
         {
-          "n": "Marc Roca",
-          "t": "Betis",
+          "n": "Marc Pubill",
+          "t": "Atleti",
           "p": "",
           "c": false
         },
         {
-          "n": "Canales",
-          "t": "Racing",
+          "n": "Isco",
+          "t": "Betis",
           "p": "",
           "c": false
         },
@@ -89,14 +89,14 @@
           "c": true
         },
         {
-          "n": "Tchouameni",
-          "t": "Real Madrid",
+          "n": "Denis Suárez",
+          "t": "Alavés",
           "p": "",
           "c": false
         },
         {
-          "n": "De Jong",
-          "t": "Barcelona",
+          "n": "Adrián Niño",
+          "t": "Málaga",
           "p": "",
           "c": false
         },
@@ -107,15 +107,15 @@
           "c": false
         },
         {
-          "n": "Giuliano Simeone",
-          "t": "Atleti",
+          "n": "Vinícius Júnior",
+          "t": "Real Madrid",
           "p": "",
           "c": false
         }
       ],
       "coach": {
-        "n": "Sarabia",
-        "t": "Espanyol",
+        "n": "Arrasate",
+        "t": "Osasuna",
         "p": ""
       },
       "historicPoints": 993,
