@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:38:31",
+  "actualizado_en": "04/12 22:40:49",
   "jugadores": {
     "Sivera": 2,
     "Nahuel Tenaglia": 3,
@@ -16,7 +16,7 @@
     "Mariano Díaz": 0,
     "Guevara": 0,
     "Youssef Enríquez": 0,
-    "Fortuño": 3,
+    "Fortuño": 2,
     "Omar El Hilali": 1,
     "Riedel": 7,
     "Drkusic": 4,
@@ -175,6 +175,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
