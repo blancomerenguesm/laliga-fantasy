@@ -1,9 +1,9 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 23:01:12",
+  "actualizado_en": "04/12 23:02:41",
   "jugadores": {
     "Sivera": 1,
-    "Nahuel Tenaglia": 1,
+    "Nahuel Tenaglia": 3,
     "Ville Koski": 0,
     "Jonny": 0,
     "Ángel Pérez": 0,
@@ -17,15 +17,15 @@
     "Guevara": -1,
     "Youssef Enríquez": 0,
     "Miguel Rodríguez": 0,
-    "Fortuño": 3,
-    "Omar El Hilali": 2,
+    "Fortuño": 1,
+    "Omar El Hilali": -3,
     "Riedel": 5,
     "Drkusic": 2,
     "Pere Milla": 4,
     "Alejandro Santiago": 0,
     "Javier Hernández": 3,
     "Moscardo": 0,
-    "Edu Expósito": 0,
+    "Edu Expósito": -1,
     "Tyrhys Dolan": -3,
     "Roberto Fernández": 4,
     "Pol Lozano": 1,
@@ -68,8 +68,8 @@
     "Hartman": "Espanyol"
   },
   "entrenadores": {
-    "Alavés": 2,
-    "Espanyol": 2
+    "Alavés": 5,
+    "Espanyol": 0
   },
   "desgloses": {
     "sivera": [
@@ -93,6 +93,11 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Penaltis provados",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -268,6 +273,11 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "2",
         "dazn": false
@@ -282,6 +292,16 @@
       {
         "concepto": "Despejes",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas rojas",
+        "puntos": "-3",
+        "dazn": false
+      },
+      {
+        "concepto": "Penaltis cometidos",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -381,6 +401,11 @@
       }
     ],
     "edu exposito": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
