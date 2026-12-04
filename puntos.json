@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:18:29",
+  "actualizado_en": "04/12 22:21:02",
   "jugadores": {
     "Sivera": 1,
     "Nahuel Tenaglia": 1,
@@ -11,7 +11,7 @@
     "Pablo Ibáñez": 0,
     "Denis Suárez": -1,
     "Abde Rebbach": -1,
-    "Toni Martínez": 0,
+    "Toni Martínez": 1,
     "Lucas Boyé": 4,
     "Mariano Díaz": 0,
     "Fortuño": 1,
@@ -104,6 +104,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "toni martinez": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
