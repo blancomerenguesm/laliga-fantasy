@@ -1,10 +1,146 @@
 {
   "jornada": "15",
-  "actualizado_en": "01/12 16:50:46",
-  "jugadores": {},
-  "jugadores_equipos": {},
-  "entrenadores": {},
-  "desgloses": {},
+  "actualizado_en": "04/12 22:01:31",
+  "jugadores": {
+    "Sivera": 1,
+    "Nahuel Tenaglia": 0,
+    "Ville Koski": 1,
+    "Jonny": 0,
+    "Ángel Pérez": 0,
+    "Antonio Blanco": 0,
+    "Pablo Ibáñez": 0,
+    "Denis Suárez": -1,
+    "Abde Rebbach": -1,
+    "Toni Martínez": 0,
+    "Lucas Boyé": 4,
+    "Mariano Díaz": 0,
+    "Fortuño": 1,
+    "Omar El Hilali": 0,
+    "Riedel": 6,
+    "Drkusic": 2,
+    "Pere Milla": 4,
+    "Alejandro Santiago": 0,
+    "Javier Hernández": 1,
+    "Moscardo": 0,
+    "Edu Expósito": 0,
+    "Tyrhys Dolan": -2,
+    "Roberto Fernández": 0,
+    "Pol Lozano": 0
+  },
+  "jugadores_equipos": {
+    "Sivera": "Alavés",
+    "Nahuel Tenaglia": "Alavés",
+    "Ville Koski": "Alavés",
+    "Jonny": "Alavés",
+    "Ángel Pérez": "Alavés",
+    "Antonio Blanco": "Alavés",
+    "Pablo Ibáñez": "Alavés",
+    "Denis Suárez": "Alavés",
+    "Abde Rebbach": "Alavés",
+    "Toni Martínez": "Alavés",
+    "Lucas Boyé": "Alavés",
+    "Mariano Díaz": "Alavés",
+    "Fortuño": "Espanyol",
+    "Omar El Hilali": "Espanyol",
+    "Riedel": "Espanyol",
+    "Drkusic": "Espanyol",
+    "Pere Milla": "Espanyol",
+    "Alejandro Santiago": "Espanyol",
+    "Javier Hernández": "Espanyol",
+    "Moscardo": "Espanyol",
+    "Edu Expósito": "Espanyol",
+    "Tyrhys Dolan": "Espanyol",
+    "Roberto Fernández": "Espanyol",
+    "Pol Lozano": "Espanyol"
+  },
+  "entrenadores": {
+    "Alavés": 2,
+    "Espanyol": 2
+  },
+  "desgloses": {
+    "sivera": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ville koski": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "denis suarez": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "abde rebbach": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "lucas boye": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "fortuno": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "riedel": [
+      {
+        "concepto": "Goles",
+        "puntos": "6",
+        "dazn": false
+      }
+    ],
+    "drkusic": [
+      {
+        "concepto": "Despejes",
+        "puntos": "2",
+        "dazn": false
+      }
+    ],
+    "pere milla": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "javier hernandez": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "tyrhys dolan": [
+      {
+        "concepto": "Penaltis cometidos",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ]
+  },
   "partidos": [
     {
       "local": "Athletic",
