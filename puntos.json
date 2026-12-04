@@ -1,23 +1,25 @@
 {
   "jornada": "15",
-  "actualizado_en": "04/12 22:31:01",
+  "actualizado_en": "04/12 22:32:29",
   "jugadores": {
     "Sivera": 2,
     "Nahuel Tenaglia": 2,
     "Ville Koski": 1,
     "Jonny": 1,
-    "Ángel Pérez": 0,
-    "Antonio Blanco": 1,
+    "Ángel Pérez": 1,
+    "Antonio Blanco": 0,
     "Pablo Ibáñez": 0,
     "Denis Suárez": -1,
     "Abde Rebbach": -1,
     "Toni Martínez": 1,
     "Lucas Boyé": 4,
     "Mariano Díaz": 0,
+    "Guevara": 0,
+    "Youssef Enríquez": 0,
     "Fortuño": 1,
     "Omar El Hilali": 1,
     "Riedel": 6,
-    "Drkusic": 3,
+    "Drkusic": 4,
     "Pere Milla": 4,
     "Alejandro Santiago": -1,
     "Javier Hernández": 0,
@@ -25,7 +27,7 @@
     "Edu Expósito": -1,
     "Tyrhys Dolan": -3,
     "Roberto Fernández": 0,
-    "Pol Lozano": 0
+    "Pol Lozano": 1
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -40,6 +42,8 @@
     "Toni Martínez": "Alavés",
     "Lucas Boyé": "Alavés",
     "Mariano Díaz": "Alavés",
+    "Guevara": "Alavés",
+    "Youssef Enríquez": "Alavés",
     "Fortuño": "Espanyol",
     "Omar El Hilali": "Espanyol",
     "Riedel": "Espanyol",
@@ -91,10 +95,22 @@
         "dazn": false
       }
     ],
+    "angel perez": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "antonio blanco": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -150,7 +166,7 @@
     "drkusic": [
       {
         "concepto": "Despejes",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -206,6 +222,13 @@
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "pol lozano": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ]
