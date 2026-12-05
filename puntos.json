@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 19:18:31",
+  "actualizado_en": "05/12 19:20:55",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -108,7 +108,7 @@
     "Oluwaseyi": 1,
     "Mikautadze": 1,
     "Alex Remiro": 1,
-    "Jon Aramburu": -1,
+    "Jon Aramburu": 0,
     "Jon Martín": 0,
     "Zubeldia": 0,
     "Sergio Gómez": 3,
@@ -2317,6 +2317,11 @@
       }
     ],
     "jon aramburu": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
