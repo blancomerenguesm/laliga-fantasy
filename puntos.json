@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 15:06:36",
+  "actualizado_en": "05/12 15:08:28",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -33,28 +33,28 @@
     "Marcos Fernández": 1,
     "Rafa Bauza": 1,
     "Hartman": 0,
-    "Agirrezabala": 2,
-    "Pablo Ramón": 0,
-    "Pedro Felipe": 0,
-    "Belocian": 1,
-    "Jorge Salinas": 0,
-    "Prati": 0,
-    "Canales": 6,
-    "Íñigo Vicente": 0,
-    "Iván Martín": 0,
-    "Iker Luque": 3,
-    "Zabiri": 0,
+    "Agirrezabala": 0,
+    "Pablo Ramón": -2,
+    "Pedro Felipe": -2,
+    "Belocian": -1,
+    "Jorge Salinas": -2,
+    "Prati": -1,
+    "Canales": 5,
+    "Íñigo Vicente": -1,
+    "Iván Martín": -1,
+    "Iker Luque": 2,
+    "Zabiri": -1,
     "Leo Román": 2,
     "Adriá Altimira": 0,
     "Loureiro": 0,
     "José Giménez": 1,
-    "Quagliata": 10,
+    "Quagliata": 9,
     "Mario Soriano": 0,
     "Mella": 0,
     "Marc Casadó": 3,
     "Amatucci": 2,
     "Nsongo": 1,
-    "Aubameyang": 0
+    "Aubameyang": 5
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -817,8 +817,27 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "pablo ramon": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "pedro felipe": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -826,6 +845,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -836,7 +860,19 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "prati": [
+      {
+        "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
@@ -848,12 +884,22 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
     ],
     "inigo vicente": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -865,10 +911,29 @@
         "dazn": false
       }
     ],
+    "ivan martin": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "iker luque": [
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "zabiri": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -923,6 +988,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "mella": [
@@ -954,6 +1024,18 @@
     "nsongo": [
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "aubameyang": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
