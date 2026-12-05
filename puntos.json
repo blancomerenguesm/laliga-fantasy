@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 19:44:34",
+  "actualizado_en": "05/12 19:46:31",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -100,7 +100,7 @@
     "Alex Freeman": 0,
     "Santiago Mouriño": 0,
     "Logan Costa": 0,
-    "Carlos Romero": -1,
+    "Carlos Romero": 5,
     "Buchanan": 0,
     "Carlos Macia": 0,
     "Pape Gueye": 0,
@@ -2282,6 +2282,11 @@
       }
     ],
     "carlos romero": [
+      {
+        "concepto": "Goles",
+        "puntos": "6",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
