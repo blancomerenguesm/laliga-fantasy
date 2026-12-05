@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:56:40",
+  "actualizado_en": "05/12 22:58:35",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -33,7 +33,7 @@
     "Marcos Fernández": 1,
     "Rafa Bauza": 1,
     "Hartman": 0,
-    "Joan García": 2,
+    "Joan García": 3,
     "Kounde": 0,
     "Cubarsí": 1,
     "Eric García": 1,
@@ -49,8 +49,8 @@
     "Dani Olmo": 0,
     "Gerard Martín": 1,
     "Brian Fariñas": 0,
-    "Radu": -3,
-    "Javi Rueda": -5,
+    "Radu": -2,
+    "Javi Rueda": -4,
     "Javi Rodríguez": -4,
     "Álvaro Núñez": -1,
     "Sebastián Cáceres": -3,
@@ -62,7 +62,7 @@
     "Driouech": 0,
     "Javi Galán": -4,
     "Hugo Álvarez": -2,
-    "Swedberg": 0,
+    "Swedberg": 5,
     "Hugo Burcio": -2,
     "Iago Aspas": 0,
     "Emil Audero": 7,
@@ -1027,7 +1027,7 @@
     "joan garcia": [
       {
         "concepto": "Paradas",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -1191,7 +1191,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -1209,6 +1209,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -1328,6 +1333,11 @@
       }
     ],
     "swedberg": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
