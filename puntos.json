@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 14:34:38",
+  "actualizado_en": "05/12 14:36:29",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -40,13 +40,13 @@
     "Jorge Salinas": 0,
     "Prati": 0,
     "Canales": 5,
-    "Íñigo Vicente": -1,
+    "Íñigo Vicente": 0,
     "Iván Martín": 0,
     "Iker Luque": 3,
     "Zabiri": 0,
     "Leo Román": 0,
     "Adriá Altimira": 0,
-    "Loureiro": 0,
+    "Loureiro": -1,
     "José Giménez": 0,
     "Quagliata": 2,
     "Mario Soriano": 0,
@@ -826,6 +826,11 @@
     ],
     "inigo vicente": [
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -835,6 +840,13 @@
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      }
+    ],
+    "loureiro": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
