@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 17:31:04",
+  "actualizado_en": "05/12 17:32:37",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -39,7 +39,7 @@
     "Adrià Pedrosa": 0,
     "Isi Palazón": 0,
     "Pedro Díaz": 0,
-    "Jorge de Frutos": 6,
+    "Jorge de Frutos": 7,
     "Bouaré": 1,
     "Álvaro García": 0,
     "Unai López": 2,
@@ -47,7 +47,7 @@
     "Ryan": 0,
     "Nacho Pérez": 0,
     "Adrián de la Fuente": 0,
-    "Aïssa Mandi": 2,
+    "Aïssa Mandi": 1,
     "Marc Santos": 0,
     "Víctor García": -1,
     "Requena": 1,
@@ -929,6 +929,11 @@
         "dazn": false
       },
       {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
@@ -992,7 +997,7 @@
     "aissa mandi": [
       {
         "concepto": "Despejes",
-        "puntos": "2",
+        "puntos": "1",
         "dazn": false
       }
     ],
