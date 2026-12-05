@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:34:34",
+  "actualizado_en": "05/12 22:36:38",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -37,7 +37,7 @@
     "Kounde": 0,
     "Cubarsí": 1,
     "Eric García": 0,
-    "Joao Cancelo": 2,
+    "Joao Cancelo": 3,
     "Gavi": 6,
     "Rodri Hernández": 2,
     "Fermín López": 0,
@@ -1046,6 +1046,11 @@
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
