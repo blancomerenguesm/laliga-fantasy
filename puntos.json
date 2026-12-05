@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 16:40:45",
+  "actualizado_en": "05/12 16:42:33",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -39,7 +39,7 @@
     "Adrià Pedrosa": 0,
     "Isi Palazón": 0,
     "Pedro Díaz": 0,
-    "Jorge de Frutos": 1,
+    "Jorge de Frutos": 5,
     "Bouaré": 0,
     "Álvaro García": 0,
     "Unai López": 0,
@@ -877,6 +877,11 @@
       }
     ],
     "jorge de frutos": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
