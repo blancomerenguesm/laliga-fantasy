@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 14:46:33",
+  "actualizado_en": "05/12 14:48:31",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -53,7 +53,7 @@
     "Mella": 0,
     "Marc Casadó": 3,
     "Amatucci": 1,
-    "Nsongo": 0,
+    "Nsongo": 1,
     "Aubameyang": 0
   },
   "jugadores_equipos": {
@@ -945,6 +945,13 @@
       }
     ],
     "amatucci": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "nsongo": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
