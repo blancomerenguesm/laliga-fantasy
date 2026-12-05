@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 19:08:37",
+  "actualizado_en": "05/12 19:10:52",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -100,12 +100,12 @@
     "Alex Freeman": 0,
     "Santiago Mouriño": 0,
     "Logan Costa": 0,
-    "Carlos Romero": 0,
+    "Carlos Romero": -1,
     "Buchanan": 0,
     "Carlos Macia": 0,
     "Pape Gueye": 0,
-    "Alberto Moleiro": 0,
-    "Oluwaseyi": 0,
+    "Alberto Moleiro": 1,
+    "Oluwaseyi": 1,
     "Mikautadze": 1,
     "Alex Remiro": 1,
     "Jon Aramburu": -1,
@@ -2275,6 +2275,27 @@
         "puntos": "-1",
         "dazn": false
       },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "carlos romero": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "alberto moleiro": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "oluwaseyi": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
