@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 19:42:34",
+  "actualizado_en": "05/12 19:44:34",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -244,8 +244,8 @@
     "Levante": 0,
     "Racing": 0,
     "Deportivo": 5,
-    "Villarreal": 2,
-    "Real Sociedad": 2
+    "Villarreal": 5,
+    "Real Sociedad": 0
   },
   "desgloses": {
     "sivera": [
