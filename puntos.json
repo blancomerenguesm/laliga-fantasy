@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 14:40:45",
+  "actualizado_en": "05/12 14:42:28",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -33,7 +33,7 @@
     "Marcos Fernández": 1,
     "Rafa Bauza": 1,
     "Hartman": 0,
-    "Agirrezabala": 0,
+    "Agirrezabala": 2,
     "Pablo Ramón": 0,
     "Pedro Felipe": 0,
     "Belocian": 1,
@@ -47,8 +47,8 @@
     "Leo Román": 2,
     "Adriá Altimira": 0,
     "Loureiro": -1,
-    "José Giménez": 0,
-    "Quagliata": 9,
+    "José Giménez": 1,
+    "Quagliata": 10,
     "Mario Soriano": 0,
     "Mella": 0,
     "Marc Casadó": 0,
@@ -810,6 +810,18 @@
         "dazn": false
       }
     ],
+    "agirrezabala": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "belocian": [
       {
         "concepto": "Despejes",
@@ -874,6 +886,13 @@
         "dazn": false
       }
     ],
+    "jose gimenez": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "quagliata": [
       {
         "concepto": "Goles",
@@ -882,7 +901,7 @@
       },
       {
         "concepto": "Asistencias sin gol",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
