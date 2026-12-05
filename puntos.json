@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 16:48:30",
+  "actualizado_en": "05/12 16:50:47",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -34,7 +34,7 @@
     "Rafa Bauza": 1,
     "Hartman": 0,
     "Emil Audero": 0,
-    "Ratiu": 3,
+    "Ratiu": 2,
     "Lejeune": 0,
     "Adrià Pedrosa": 0,
     "Isi Palazón": 0,
@@ -50,7 +50,7 @@
     "Aïssa Mandi": 0,
     "Marc Santos": 0,
     "Víctor García": 0,
-    "Requena": 1,
+    "Requena": 0,
     "Olasagasti": 0,
     "Thiago Fernández": 0,
     "Iván Romero": 0,
@@ -881,6 +881,11 @@
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "jorge de frutos": [
@@ -891,13 +896,6 @@
       },
       {
         "concepto": "Asistencias sin gol",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
-    "requena": [
-      {
-        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
