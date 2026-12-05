@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 14:42:28",
+  "actualizado_en": "05/12 14:44:31",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -37,7 +37,7 @@
     "Pablo Ramón": 0,
     "Pedro Felipe": 0,
     "Belocian": 1,
-    "Jorge Salinas": -1,
+    "Jorge Salinas": 0,
     "Prati": 0,
     "Canales": 6,
     "Íñigo Vicente": 0,
@@ -50,8 +50,8 @@
     "José Giménez": 1,
     "Quagliata": 10,
     "Mario Soriano": 0,
-    "Mella": 0,
-    "Marc Casadó": 0,
+    "Mella": -1,
+    "Marc Casadó": 3,
     "Amatucci": 1,
     "Nsongo": 0,
     "Aubameyang": 0
@@ -831,6 +831,11 @@
     ],
     "jorge salinas": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -912,6 +917,20 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "mella": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "marc casado": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
         "dazn": false
       }
     ],
