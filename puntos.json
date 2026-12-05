@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:52:34",
+  "actualizado_en": "05/12 22:54:32",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -40,7 +40,7 @@
     "Joao Cancelo": 2,
     "Gavi": 6,
     "Rodri Hernández": 2,
-    "Fermín López": 4,
+    "Fermín López": 3,
     "Adeyemi": 5,
     "Gabriel Jesús": 0,
     "Gordon": 5,
@@ -1105,6 +1105,11 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
