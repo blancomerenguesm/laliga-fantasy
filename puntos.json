@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 19:48:33",
+  "actualizado_en": "05/12 19:50:48",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -117,7 +117,10 @@
     "Sucic": 0,
     "Gorrotxategi": 0,
     "Oyarzabal": 0,
-    "Guedes": 0
+    "Guedes": 0,
+    "Héctor Fort": 0,
+    "Zakharyan": 0,
+    "Mamadou Sarr": 0
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -235,7 +238,10 @@
     "Sucic": "Real Sociedad",
     "Gorrotxategi": "Real Sociedad",
     "Oyarzabal": "Real Sociedad",
-    "Guedes": "Real Sociedad"
+    "Guedes": "Real Sociedad",
+    "Héctor Fort": "Real Sociedad",
+    "Zakharyan": "Real Sociedad",
+    "Mamadou Sarr": "Real Sociedad"
   },
   "entrenadores": {
     "Alavés": 2,
