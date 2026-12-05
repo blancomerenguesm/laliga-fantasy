@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:36:38",
+  "actualizado_en": "05/12 22:38:33",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -40,12 +40,12 @@
     "Joao Cancelo": 3,
     "Gavi": 6,
     "Rodri Hernández": 2,
-    "Fermín López": 0,
+    "Fermín López": 4,
     "Adeyemi": 1,
     "Gabriel Jesús": 0,
     "Gordon": 5,
     "Pedri": 0,
-    "Raphinha": 0,
+    "Raphinha": 4,
     "Radu": 0,
     "Javi Rueda": -2,
     "Javi Rodríguez": -2,
@@ -57,10 +57,10 @@
     "Ilaix Moriba": 0,
     "Pablo Durán": -1,
     "Driouech": 0,
-    "Javi Galán": -1,
-    "Hugo Álvarez": 0,
-    "Swedberg": 1,
-    "Hugo Burcio": 0,
+    "Javi Galán": -3,
+    "Hugo Álvarez": -1,
+    "Swedberg": 0,
+    "Hugo Burcio": -1,
     "Emil Audero": 7,
     "Ratiu": 9,
     "Lejeune": 10,
@@ -1083,6 +1083,18 @@
         "dazn": false
       }
     ],
+    "fermin lopez": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "adeyemi": [
       {
         "concepto": "Asistencias sin gol",
@@ -1109,6 +1121,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "raphinha": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ],
@@ -1214,7 +1233,19 @@
     ],
     "javi galan": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "hugo alvarez": [
+      {
+        "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
@@ -1223,6 +1254,18 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "hugo burcio": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
