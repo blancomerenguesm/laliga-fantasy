@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 14:38:29",
+  "actualizado_en": "05/12 14:40:45",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -37,18 +37,18 @@
     "Pablo Ramón": 0,
     "Pedro Felipe": 0,
     "Belocian": 1,
-    "Jorge Salinas": 0,
+    "Jorge Salinas": -1,
     "Prati": 0,
-    "Canales": 5,
+    "Canales": 6,
     "Íñigo Vicente": 0,
     "Iván Martín": 0,
     "Iker Luque": 3,
     "Zabiri": 0,
-    "Leo Román": 0,
+    "Leo Román": 2,
     "Adriá Altimira": 0,
     "Loureiro": -1,
     "José Giménez": 0,
-    "Quagliata": 2,
+    "Quagliata": 9,
     "Mario Soriano": 0,
     "Mella": 0,
     "Marc Casadó": 0,
@@ -817,10 +817,22 @@
         "dazn": false
       }
     ],
+    "jorge salinas": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "canales": [
       {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -843,6 +855,18 @@
         "dazn": false
       }
     ],
+    "leo roman": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "loureiro": [
       {
         "concepto": "Posesiones perdidas",
@@ -852,12 +876,22 @@
     ],
     "quagliata": [
       {
+        "concepto": "Goles",
+        "puntos": "6",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
       },
       {
         "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
