@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 15:16:29",
+  "actualizado_en": "05/12 15:18:32",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -44,6 +44,9 @@
     "Iván Martín": -1,
     "Iker Luque": 2,
     "Zabiri": -1,
+    "Villalibre": 0,
+    "André Almeida": 0,
+    "Hugo Pérez Sañudo": 0,
     "Leo Román": 2,
     "Adriá Altimira": 0,
     "Loureiro": 0,
@@ -99,6 +102,9 @@
     "Iván Martín": "Racing",
     "Iker Luque": "Racing",
     "Zabiri": "Racing",
+    "Villalibre": "Racing",
+    "André Almeida": "Racing",
+    "Hugo Pérez Sañudo": "Racing",
     "Leo Román": "Deportivo",
     "Adriá Altimira": "Deportivo",
     "Loureiro": "Deportivo",
