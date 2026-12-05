@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:26:36",
+  "actualizado_en": "05/12 22:28:42",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -50,11 +50,11 @@
     "Javi Rueda": -2,
     "Javi Rodríguez": -2,
     "Álvaro Núñez": -1,
-    "Sebastián Cáceres": 1,
+    "Sebastián Cáceres": -1,
     "Marcos Alonso": -1,
     "Sergio Carreira": -1,
     "Antañón": -1,
-    "Ilaix Moriba": 1,
+    "Ilaix Moriba": 0,
     "Pablo Durán": -1,
     "Driouech": 0,
     "Javi Galán": 0,
@@ -1131,6 +1131,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
       }
     ],
     "marcos alonso": [
@@ -1163,6 +1168,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
