@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:54:32",
+  "actualizado_en": "05/12 22:56:40",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -40,7 +40,7 @@
     "Joao Cancelo": 2,
     "Gavi": 6,
     "Rodri Hernández": 2,
-    "Fermín López": 3,
+    "Fermín López": 2,
     "Adeyemi": 5,
     "Gabriel Jesús": 0,
     "Gordon": 5,
@@ -57,11 +57,11 @@
     "Marcos Alonso": -1,
     "Sergio Carreira": -3,
     "Antañón": -1,
-    "Ilaix Moriba": -1,
+    "Ilaix Moriba": -2,
     "Pablo Durán": -1,
     "Driouech": 0,
     "Javi Galán": -4,
-    "Hugo Álvarez": -1,
+    "Hugo Álvarez": -2,
     "Swedberg": 0,
     "Hugo Burcio": -2,
     "Iago Aspas": 0,
@@ -1111,6 +1111,11 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "adeyemi": [
@@ -1279,6 +1284,11 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "pablo duran": [
@@ -1308,6 +1318,11 @@
     "hugo alvarez": [
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
