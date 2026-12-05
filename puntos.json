@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 21:32:32",
+  "actualizado_en": "05/12 21:34:33",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -41,7 +41,7 @@
     "Gavi": 0,
     "Rodri Hernández": 0,
     "Fermín López": 0,
-    "Adeyemi": 0,
+    "Adeyemi": 1,
     "Gabriel Jesús": 0,
     "Gordon": 0,
     "Radu": 0,
@@ -1001,6 +1001,13 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "adeyemi": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
