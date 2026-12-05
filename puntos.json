@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 18:56:37",
+  "actualizado_en": "05/12 18:58:30",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -99,7 +99,7 @@
     "Gulácsi": 0,
     "Alex Freeman": 0,
     "Santiago Mouriño": 0,
-    "Logan Costa": -1,
+    "Logan Costa": 0,
     "Carlos Romero": 0,
     "Buchanan": 0,
     "Carlos Macia": 0,
@@ -2273,6 +2273,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
