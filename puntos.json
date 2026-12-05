@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 17:26:33",
+  "actualizado_en": "05/12 17:28:30",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -35,7 +35,7 @@
     "Hartman": 0,
     "Emil Audero": 2,
     "Ratiu": 2,
-    "Lejeune": 1,
+    "Lejeune": 2,
     "Adrià Pedrosa": 0,
     "Isi Palazón": 0,
     "Pedro Díaz": 0,
@@ -904,6 +904,11 @@
       {
         "concepto": "Despejes",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
