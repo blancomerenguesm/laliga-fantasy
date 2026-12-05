@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 21:12:37",
+  "actualizado_en": "05/12 21:14:34",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -41,7 +41,7 @@
     "Gavi": 0,
     "Rodri Hernández": 0,
     "Fermín López": 0,
-    "Adeyemi": 2,
+    "Adeyemi": 0,
     "Gabriel Jesús": 0,
     "Gordon": 0,
     "Radu": 0,
@@ -49,7 +49,7 @@
     "Javi Rodríguez": 0,
     "Álvaro Núñez": 0,
     "Sebastián Cáceres": 0,
-    "Marcos Alonso": -3,
+    "Marcos Alonso": 0,
     "Sergio Carreira": 0,
     "Antañón": 0,
     "Ilaix Moriba": 0,
@@ -1001,25 +1001,6 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
-        "dazn": false
-      }
-    ],
-    "adeyemi": [
-      {
-        "concepto": "Penaltis provados",
-        "puntos": "2",
-        "dazn": false
-      }
-    ],
-    "marcos alonso": [
-      {
-        "concepto": "Tarjetas amarillas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Penaltis cometidos",
-        "puntos": "-2",
         "dazn": false
       }
     ],
