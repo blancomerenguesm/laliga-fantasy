@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 21:38:33",
+  "actualizado_en": "05/12 21:40:50",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -44,10 +44,10 @@
     "Adeyemi": 2,
     "Gabriel Jesús": 0,
     "Gordon": 0,
-    "Radu": 0,
+    "Radu": 1,
     "Javi Rueda": 0,
     "Javi Rodríguez": 0,
-    "Álvaro Núñez": 0,
+    "Álvaro Núñez": -1,
     "Sebastián Cáceres": 0,
     "Marcos Alonso": 0,
     "Sergio Carreira": 0,
@@ -1013,6 +1013,20 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "radu": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "alvaro nunez": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
