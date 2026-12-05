@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 15:46:33",
+  "actualizado_en": "05/12 15:48:39",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -48,6 +48,7 @@
     "André Almeida": 0,
     "Hugo Pérez Sañudo": 0,
     "Aarón Martín": 0,
+    "Juan Carlos Arana": 0,
     "Leo Román": 2,
     "Adriá Altimira": 0,
     "Loureiro": 0,
@@ -61,7 +62,9 @@
     "Aubameyang": 5,
     "Luismi Cruz": 0,
     "Villares": 0,
-    "Yeremay": 0
+    "Yeremay": 0,
+    "Ximo Navarro": 0,
+    "Riki Rodríguez": 0
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -110,6 +113,7 @@
     "André Almeida": "Racing",
     "Hugo Pérez Sañudo": "Racing",
     "Aarón Martín": "Racing",
+    "Juan Carlos Arana": "Racing",
     "Leo Román": "Deportivo",
     "Adriá Altimira": "Deportivo",
     "Loureiro": "Deportivo",
@@ -123,7 +127,9 @@
     "Aubameyang": "Deportivo",
     "Luismi Cruz": "Deportivo",
     "Villares": "Deportivo",
-    "Yeremay": "Deportivo"
+    "Yeremay": "Deportivo",
+    "Ximo Navarro": "Deportivo",
+    "Riki Rodríguez": "Deportivo"
   },
   "entrenadores": {
     "Alavés": 2,
