@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:32:47",
+  "actualizado_en": "05/12 22:34:34",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -33,15 +33,15 @@
     "Marcos Fernández": 1,
     "Rafa Bauza": 1,
     "Hartman": 0,
-    "Joan García": 0,
+    "Joan García": 1,
     "Kounde": 0,
-    "Cubarsí": 0,
+    "Cubarsí": 1,
     "Eric García": 0,
     "Joao Cancelo": 2,
     "Gavi": 6,
     "Rodri Hernández": 2,
     "Fermín López": 0,
-    "Adeyemi": 2,
+    "Adeyemi": 1,
     "Gabriel Jesús": 0,
     "Gordon": 5,
     "Pedri": 0,
@@ -57,9 +57,9 @@
     "Ilaix Moriba": 0,
     "Pablo Durán": -1,
     "Driouech": 0,
-    "Javi Galán": 0,
+    "Javi Galán": -1,
     "Hugo Álvarez": 0,
-    "Swedberg": 0,
+    "Swedberg": 1,
     "Hugo Burcio": 0,
     "Emil Audero": 7,
     "Ratiu": 9,
@@ -1016,6 +1016,20 @@
         "dazn": false
       }
     ],
+    "joan garcia": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "cubarsi": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "eric garcia": [
       {
         "concepto": "Despejes",
@@ -1073,6 +1087,11 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -1185,6 +1204,20 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "javi galan": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "swedberg": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       }
     ],
