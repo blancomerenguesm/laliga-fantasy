@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 21:48:40",
+  "actualizado_en": "05/12 21:50:51",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -38,7 +38,7 @@
     "Cubarsí": 0,
     "Eric García": 0,
     "Joao Cancelo": -1,
-    "Gavi": 0,
+    "Gavi": 6,
     "Rodri Hernández": 0,
     "Fermín López": 0,
     "Adeyemi": 2,
@@ -48,7 +48,7 @@
     "Javi Rueda": 0,
     "Javi Rodríguez": 0,
     "Álvaro Núñez": -1,
-    "Sebastián Cáceres": 0,
+    "Sebastián Cáceres": 1,
     "Marcos Alonso": 0,
     "Sergio Carreira": 1,
     "Antañón": 0,
@@ -1011,6 +1011,18 @@
         "dazn": false
       }
     ],
+    "gavi": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "adeyemi": [
       {
         "concepto": "Asistencias sin gol",
@@ -1039,6 +1051,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "sebastian caceres": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
