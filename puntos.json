@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 17:02:40",
+  "actualizado_en": "05/12 17:04:34",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -33,14 +33,14 @@
     "Marcos Fernández": 1,
     "Rafa Bauza": 1,
     "Hartman": 0,
-    "Emil Audero": 0,
+    "Emil Audero": 2,
     "Ratiu": 2,
     "Lejeune": 2,
     "Adrià Pedrosa": 0,
     "Isi Palazón": 0,
     "Pedro Díaz": 0,
-    "Jorge de Frutos": 5,
-    "Bouaré": 0,
+    "Jorge de Frutos": 6,
+    "Bouaré": 1,
     "Álvaro García": 0,
     "Unai López": 1,
     "Pathé Ciss": 2,
@@ -48,9 +48,9 @@
     "Nacho Pérez": 1,
     "Adrián de la Fuente": 0,
     "Aïssa Mandi": 1,
-    "Marc Santos": 0,
+    "Marc Santos": -1,
     "Víctor García": -1,
-    "Requena": 0,
+    "Requena": 1,
     "Olasagasti": 1,
     "Thiago Fernández": 1,
     "Iván Romero": 0,
@@ -876,6 +876,18 @@
         "dazn": false
       }
     ],
+    "emil audero": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "ratiu": [
       {
         "concepto": "Asistencias de gol",
@@ -903,6 +915,18 @@
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "bouare": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
@@ -940,10 +964,24 @@
         "dazn": false
       }
     ],
+    "marc santos": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "victor garcia": [
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "requena": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
