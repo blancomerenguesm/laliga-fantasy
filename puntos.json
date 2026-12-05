@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 14:22:30",
+  "actualizado_en": "05/12 14:24:30",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -48,7 +48,7 @@
     "Adriá Altimira": 0,
     "Loureiro": 0,
     "José Giménez": 0,
-    "Quagliata": 1,
+    "Quagliata": 2,
     "Mario Soriano": 0,
     "Mella": 0,
     "Marc Casadó": 0,
@@ -818,6 +818,11 @@
       }
     ],
     "quagliata": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones al área",
         "puntos": "1",
