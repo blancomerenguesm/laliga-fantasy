@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 19:41:02",
+  "actualizado_en": "05/12 19:42:34",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -106,11 +106,11 @@
     "Pape Gueye": 0,
     "Alberto Moleiro": 1,
     "Oluwaseyi": 1,
-    "Mikautadze": 1,
+    "Mikautadze": 2,
     "Alex Remiro": 1,
-    "Jon Aramburu": 0,
+    "Jon Aramburu": 1,
     "Jon Martín": 0,
-    "Zubeldia": 0,
+    "Zubeldia": -1,
     "Sergio Gómez": 3,
     "Pablo Marín": 0,
     "Beñat Turrientes": 0,
@@ -2307,6 +2307,11 @@
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "alex remiro": [
@@ -2318,12 +2323,24 @@
     ],
     "jon aramburu": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       },
       {
         "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "zubeldia": [
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
