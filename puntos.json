@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:31:00",
+  "actualizado_en": "05/12 22:32:47",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -43,7 +43,7 @@
     "Fermín López": 0,
     "Adeyemi": 2,
     "Gabriel Jesús": 0,
-    "Gordon": 4,
+    "Gordon": 5,
     "Pedri": 0,
     "Raphinha": 0,
     "Radu": 0,
@@ -1080,6 +1080,11 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
