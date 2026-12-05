@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:50:51",
+  "actualizado_en": "05/12 22:52:34",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -41,29 +41,29 @@
     "Gavi": 6,
     "Rodri Hernández": 2,
     "Fermín López": 4,
-    "Adeyemi": 1,
+    "Adeyemi": 5,
     "Gabriel Jesús": 0,
     "Gordon": 5,
     "Pedri": 1,
-    "Raphinha": 4,
+    "Raphinha": 9,
     "Dani Olmo": 0,
-    "Gerard Martín": 0,
+    "Gerard Martín": 1,
     "Brian Fariñas": 0,
-    "Radu": -1,
-    "Javi Rueda": -3,
-    "Javi Rodríguez": -2,
+    "Radu": -3,
+    "Javi Rueda": -5,
+    "Javi Rodríguez": -4,
     "Álvaro Núñez": -1,
-    "Sebastián Cáceres": -1,
+    "Sebastián Cáceres": -3,
     "Marcos Alonso": -1,
-    "Sergio Carreira": -1,
+    "Sergio Carreira": -3,
     "Antañón": -1,
-    "Ilaix Moriba": 0,
+    "Ilaix Moriba": -1,
     "Pablo Durán": -1,
     "Driouech": 0,
     "Javi Galán": -4,
     "Hugo Álvarez": -1,
     "Swedberg": 0,
-    "Hugo Burcio": -1,
+    "Hugo Burcio": -2,
     "Iago Aspas": 0,
     "Emil Audero": 7,
     "Ratiu": 9,
@@ -1110,8 +1110,13 @@
     ],
     "adeyemi": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -1147,7 +1152,19 @@
     "raphinha": [
       {
         "concepto": "Goles",
-        "puntos": "4",
+        "puntos": "8",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "gerard martin": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -1159,7 +1176,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -1176,7 +1193,7 @@
     "javi rueda": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -1198,7 +1215,7 @@
     "javi rodriguez": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       }
     ],
@@ -1217,7 +1234,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       }
     ],
@@ -1236,7 +1253,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       }
     ],
@@ -1255,7 +1272,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -1303,6 +1320,11 @@
       }
     ],
     "hugo burcio": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
