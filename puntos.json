@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 21:46:44",
+  "actualizado_en": "05/12 21:48:40",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -44,7 +44,7 @@
     "Adeyemi": 2,
     "Gabriel Jesús": 0,
     "Gordon": 0,
-    "Radu": 1,
+    "Radu": 0,
     "Javi Rueda": 0,
     "Javi Rodríguez": 0,
     "Álvaro Núñez": -1,
@@ -302,8 +302,8 @@
   "entrenadores": {
     "Alavés": 2,
     "Espanyol": 2,
-    "Barcelona": 2,
-    "Celta": 2,
+    "Barcelona": 5,
+    "Celta": 0,
     "Rayo": 5,
     "Levante": 0,
     "Racing": 0,
@@ -1027,6 +1027,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
