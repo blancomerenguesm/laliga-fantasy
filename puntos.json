@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 16:42:33",
+  "actualizado_en": "05/12 16:44:35",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -34,7 +34,7 @@
     "Rafa Bauza": 1,
     "Hartman": 0,
     "Emil Audero": 0,
-    "Ratiu": 0,
+    "Ratiu": 3,
     "Lejeune": 0,
     "Adrià Pedrosa": 0,
     "Isi Palazón": 0,
@@ -873,6 +873,13 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "ratiu": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
         "dazn": false
       }
     ],
