@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 15:04:32",
+  "actualizado_en": "05/12 15:06:36",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -114,8 +114,8 @@
   "entrenadores": {
     "Alavés": 2,
     "Espanyol": 2,
-    "Racing": 2,
-    "Deportivo": 2
+    "Racing": 0,
+    "Deportivo": 5
   },
   "desgloses": {
     "sivera": [
