@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 18:44:31",
+  "actualizado_en": "05/12 18:46:31",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -111,7 +111,7 @@
     "Jon Aramburu": 0,
     "Jon Martín": 0,
     "Zubeldia": 0,
-    "Sergio Gómez": 1,
+    "Sergio Gómez": 2,
     "Pablo Marín": 0,
     "Beñat Turrientes": 0,
     "Sucic": 0,
@@ -2270,6 +2270,11 @@
       }
     ],
     "sergio gomez": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones al área",
         "puntos": "1",
