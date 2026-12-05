@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:48:41",
+  "actualizado_en": "05/12 22:50:51",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -37,14 +37,14 @@
     "Kounde": 0,
     "Cubarsí": 1,
     "Eric García": 1,
-    "Joao Cancelo": 3,
+    "Joao Cancelo": 2,
     "Gavi": 6,
     "Rodri Hernández": 2,
     "Fermín López": 4,
     "Adeyemi": 1,
     "Gabriel Jesús": 0,
     "Gordon": 5,
-    "Pedri": 0,
+    "Pedri": 1,
     "Raphinha": 4,
     "Dani Olmo": 0,
     "Gerard Martín": 0,
@@ -1068,7 +1068,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -1131,6 +1131,13 @@
         "puntos": "4",
         "dazn": false
       },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "pedri": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
