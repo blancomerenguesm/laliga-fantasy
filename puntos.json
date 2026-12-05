@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 21:36:33",
+  "actualizado_en": "05/12 21:38:33",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -41,7 +41,7 @@
     "Gavi": 0,
     "Rodri Hernández": 0,
     "Fermín López": 0,
-    "Adeyemi": 1,
+    "Adeyemi": 2,
     "Gabriel Jesús": 0,
     "Gordon": 0,
     "Radu": 0,
@@ -1005,6 +1005,11 @@
       }
     ],
     "adeyemi": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
