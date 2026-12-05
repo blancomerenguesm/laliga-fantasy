@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 16:50:47",
+  "actualizado_en": "05/12 16:52:32",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -35,7 +35,7 @@
     "Hartman": 0,
     "Emil Audero": 0,
     "Ratiu": 2,
-    "Lejeune": 0,
+    "Lejeune": 1,
     "Adrià Pedrosa": 0,
     "Isi Palazón": 0,
     "Pedro Díaz": 0,
@@ -47,9 +47,9 @@
     "Ryan": 0,
     "Nacho Pérez": 0,
     "Adrián de la Fuente": 0,
-    "Aïssa Mandi": 0,
+    "Aïssa Mandi": 1,
     "Marc Santos": 0,
-    "Víctor García": 0,
+    "Víctor García": -1,
     "Requena": 0,
     "Olasagasti": 0,
     "Thiago Fernández": 0,
@@ -888,6 +888,13 @@
         "dazn": false
       }
     ],
+    "lejeune": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "jorge de frutos": [
       {
         "concepto": "Goles",
@@ -897,6 +904,20 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "aissa mandi": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "victor garcia": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
