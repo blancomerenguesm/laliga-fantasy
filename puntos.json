@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:44:37",
+  "actualizado_en": "05/12 22:46:44",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -49,7 +49,7 @@
     "Dani Olmo": 0,
     "Gerard Martín": 0,
     "Radu": -1,
-    "Javi Rueda": -2,
+    "Javi Rueda": -3,
     "Javi Rodríguez": -2,
     "Álvaro Núñez": -1,
     "Sebastián Cáceres": -1,
@@ -1168,6 +1168,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
