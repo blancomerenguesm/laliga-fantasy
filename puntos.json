@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 22:14:33",
+  "actualizado_en": "05/12 22:16:43",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -39,7 +39,7 @@
     "Eric García": 0,
     "Joao Cancelo": -1,
     "Gavi": 6,
-    "Rodri Hernández": 1,
+    "Rodri Hernández": 2,
     "Fermín López": 0,
     "Adeyemi": 2,
     "Gabriel Jesús": 0,
@@ -52,7 +52,7 @@
     "Marcos Alonso": -1,
     "Sergio Carreira": 1,
     "Antañón": 0,
-    "Ilaix Moriba": 0,
+    "Ilaix Moriba": 1,
     "Pablo Durán": 0,
     "Driouech": 0,
     "Javi Galán": 0,
@@ -1046,6 +1046,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "adeyemi": [
@@ -1096,6 +1101,13 @@
     "sergio carreira": [
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ilaix moriba": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
