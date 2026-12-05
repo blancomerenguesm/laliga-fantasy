@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 14:14:28",
+  "actualizado_en": "05/12 14:16:33",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -36,7 +36,7 @@
     "Agirrezabala": 0,
     "Pablo Ramón": 0,
     "Pedro Felipe": 0,
-    "Belocian": 0,
+    "Belocian": 1,
     "Jorge Salinas": 0,
     "Prati": 0,
     "Canales": 0,
@@ -807,6 +807,13 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "belocian": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ]
