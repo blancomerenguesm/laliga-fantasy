@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 14:16:33",
+  "actualizado_en": "05/12 14:18:36",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -48,11 +48,11 @@
     "Adriá Altimira": 0,
     "Loureiro": 0,
     "José Giménez": 0,
-    "Quagliata": 0,
+    "Quagliata": 1,
     "Mario Soriano": 0,
     "Mella": 0,
     "Marc Casadó": 0,
-    "Amatucci": 0,
+    "Amatucci": 1,
     "Nsongo": 0,
     "Aubameyang": 0
   },
@@ -813,6 +813,20 @@
     "belocian": [
       {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "quagliata": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "amatucci": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
