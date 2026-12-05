@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 20:16:38",
+  "actualizado_en": "05/12 20:18:37",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -125,7 +125,8 @@
     "Zakharyan": 0,
     "Héctor Fort": 0,
     "Mamadou Sarr": 0,
-    "Oskarsson": 0
+    "Oskarsson": 0,
+    "Dani Díaz": 0
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -251,7 +252,8 @@
     "Zakharyan": "Real Sociedad",
     "Héctor Fort": "Real Sociedad",
     "Mamadou Sarr": "Real Sociedad",
-    "Oskarsson": "Real Sociedad"
+    "Oskarsson": "Real Sociedad",
+    "Dani Díaz": "Real Sociedad"
   },
   "entrenadores": {
     "Alavés": 2,
