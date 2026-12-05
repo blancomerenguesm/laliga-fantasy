@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 14:01:06",
+  "actualizado_en": "05/12 14:02:37",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -32,7 +32,29 @@
     "Jofre Carreras": 2,
     "Marcos Fernández": 1,
     "Rafa Bauza": 1,
-    "Hartman": 0
+    "Hartman": 0,
+    "Agirrezabala": 0,
+    "Pablo Ramón": 0,
+    "Pedro Felipe": 0,
+    "Belocian": 0,
+    "Jorge Salinas": 0,
+    "Prati": 0,
+    "Canales": 0,
+    "Íñigo Vicente": 0,
+    "Iván Martín": 0,
+    "Iker Luque": 0,
+    "Zabiri": 0,
+    "Leo Román": 0,
+    "Adriá Altimira": 0,
+    "Loureiro": 0,
+    "José Giménez": 0,
+    "Quagliata": 0,
+    "Mario Soriano": 0,
+    "Mella": 0,
+    "Marc Casadó": 0,
+    "Amatucci": 0,
+    "Nsongo": 0,
+    "Aubameyang": 0
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -65,11 +87,35 @@
     "Jofre Carreras": "Espanyol",
     "Marcos Fernández": "Espanyol",
     "Rafa Bauza": "Espanyol",
-    "Hartman": "Espanyol"
+    "Hartman": "Espanyol",
+    "Agirrezabala": "Racing",
+    "Pablo Ramón": "Racing",
+    "Pedro Felipe": "Racing",
+    "Belocian": "Racing",
+    "Jorge Salinas": "Racing",
+    "Prati": "Racing",
+    "Canales": "Racing",
+    "Íñigo Vicente": "Racing",
+    "Iván Martín": "Racing",
+    "Iker Luque": "Racing",
+    "Zabiri": "Racing",
+    "Leo Román": "Deportivo",
+    "Adriá Altimira": "Deportivo",
+    "Loureiro": "Deportivo",
+    "José Giménez": "Deportivo",
+    "Quagliata": "Deportivo",
+    "Mario Soriano": "Deportivo",
+    "Mella": "Deportivo",
+    "Marc Casadó": "Deportivo",
+    "Amatucci": "Deportivo",
+    "Nsongo": "Deportivo",
+    "Aubameyang": "Deportivo"
   },
   "entrenadores": {
     "Alavés": 2,
-    "Espanyol": 2
+    "Espanyol": 2,
+    "Racing": 2,
+    "Deportivo": 2
   },
   "desgloses": {
     "sivera": [
