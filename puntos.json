@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 15:34:29",
+  "actualizado_en": "05/12 15:36:30",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -57,7 +57,9 @@
     "Marc Casadó": 3,
     "Amatucci": 2,
     "Nsongo": 1,
-    "Aubameyang": 5
+    "Aubameyang": 5,
+    "Villares": 0,
+    "Luismi Cruz": 0
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -115,7 +117,9 @@
     "Marc Casadó": "Deportivo",
     "Amatucci": "Deportivo",
     "Nsongo": "Deportivo",
-    "Aubameyang": "Deportivo"
+    "Aubameyang": "Deportivo",
+    "Villares": "Deportivo",
+    "Luismi Cruz": "Deportivo"
   },
   "entrenadores": {
     "Alavés": 2,
