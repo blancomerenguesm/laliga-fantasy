@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 20:12:34",
+  "actualizado_en": "05/12 20:14:36",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -109,6 +109,8 @@
     "Mikautadze": 1,
     "Gerard Moreno": 0,
     "Comesaña": 0,
+    "Ayoze Pérez": 0,
+    "Sergi Cardona": 0,
     "Alex Remiro": 1,
     "Jon Aramburu": 1,
     "Jon Martín": -1,
@@ -233,6 +235,8 @@
     "Mikautadze": "Villarreal",
     "Gerard Moreno": "Villarreal",
     "Comesaña": "Villarreal",
+    "Ayoze Pérez": "Villarreal",
+    "Sergi Cardona": "Villarreal",
     "Alex Remiro": "Real Sociedad",
     "Jon Aramburu": "Real Sociedad",
     "Jon Martín": "Real Sociedad",
