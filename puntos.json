@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 17:04:34",
+  "actualizado_en": "05/12 17:06:35",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -35,7 +35,7 @@
     "Hartman": 0,
     "Emil Audero": 2,
     "Ratiu": 2,
-    "Lejeune": 2,
+    "Lejeune": 1,
     "Adrià Pedrosa": 0,
     "Isi Palazón": 0,
     "Pedro Díaz": 0,
@@ -51,7 +51,7 @@
     "Marc Santos": -1,
     "Víctor García": -1,
     "Requena": 1,
-    "Olasagasti": 1,
+    "Olasagasti": 0,
     "Thiago Fernández": 1,
     "Iván Romero": 0,
     "Brugui": 0,
@@ -905,6 +905,11 @@
         "concepto": "Despejes",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "jorge de frutos": [
@@ -989,6 +994,11 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
