@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 14:44:31",
+  "actualizado_en": "05/12 14:46:33",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -46,11 +46,11 @@
     "Zabiri": 0,
     "Leo Román": 2,
     "Adriá Altimira": 0,
-    "Loureiro": -1,
+    "Loureiro": 0,
     "José Giménez": 1,
     "Quagliata": 10,
     "Mario Soriano": 0,
-    "Mella": -1,
+    "Mella": 0,
     "Marc Casadó": 3,
     "Amatucci": 1,
     "Nsongo": 0,
@@ -886,6 +886,11 @@
     ],
     "loureiro": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -921,6 +926,11 @@
       }
     ],
     "mella": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
