@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 16:52:32",
+  "actualizado_en": "05/12 16:54:33",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -42,8 +42,8 @@
     "Jorge de Frutos": 5,
     "Bouaré": 0,
     "Álvaro García": 0,
-    "Unai López": 0,
-    "Pathé Ciss": 0,
+    "Unai López": 1,
+    "Pathé Ciss": 1,
     "Ryan": 0,
     "Nacho Pérez": 0,
     "Adrián de la Fuente": 0,
@@ -903,6 +903,20 @@
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "unai lopez": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "pathe ciss": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
