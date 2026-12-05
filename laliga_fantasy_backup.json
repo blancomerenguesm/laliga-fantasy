@@ -44,7 +44,7 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 5,
+      "total": 7,
       "players": [
         {
           "n": "M. Dituro",
@@ -103,7 +103,7 @@
         {
           "n": "Ivan Romero",
           "t": "Levante",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -124,7 +124,7 @@
     },
     {
       "manager": "Álex",
-      "total": 14,
+      "total": 27,
       "players": [
         {
           "n": "Oblak",
@@ -147,13 +147,13 @@
         {
           "n": "Carlos Romero",
           "t": "Villarreal",
-          "p": "",
+          "p": -1,
           "c": false
         },
         {
           "n": "Iván Martín",
           "t": "Racing",
-          "p": -1,
+          "p": 1,
           "c": false
         },
         {
@@ -171,13 +171,13 @@
         {
           "n": "Buchanan",
           "t": "Villarreal",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
           "n": "Aubameyang",
           "t": "Deportivo",
-          "p": 5,
+          "p": 12,
           "c": false
         },
         {
@@ -196,7 +196,7 @@
       "coach": {
         "n": "Benat",
         "t": "Rayo",
-        "p": ""
+        "p": 5
       },
       "historicPoints": 938,
       "debt": 8.666666666666668,
@@ -204,12 +204,12 @@
     },
     {
       "manager": "Roy",
-      "total": 8,
+      "total": 12,
       "players": [
         {
           "n": "Gulácsi",
           "t": "Villarreal",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -221,7 +221,7 @@
         {
           "n": "Jorge Salinas",
           "t": "Racing",
-          "p": -2,
+          "p": 2,
           "c": false
         },
         {
@@ -284,12 +284,12 @@
     },
     {
       "manager": "Humanes",
-      "total": 28,
+      "total": 53,
       "players": [
         {
           "n": "Ryan",
           "t": "Levante",
-          "p": "",
+          "p": 5,
           "c": false
         },
         {
@@ -307,19 +307,19 @@
         {
           "n": "Pedrosa",
           "t": "Rayo",
-          "p": "",
+          "p": 4,
           "c": false
         },
         {
           "n": "Quagliata",
           "t": "Deportivo",
-          "p": 9,
+          "p": 17,
           "c": false
         },
         {
           "n": "Pedro Felipe",
           "t": "Racing",
-          "p": -2,
+          "p": 3,
           "c": false
         },
         {
@@ -337,7 +337,7 @@
         {
           "n": "Olasagasti",
           "t": "Levante",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
@@ -355,7 +355,7 @@
       ],
       "coach": {
         "n": "Pellegrini",
-        "t": "Athletic",
+        "t": "Betis",
         "p": ""
       },
       "historicPoints": 900,
@@ -364,12 +364,12 @@
     },
     {
       "manager": "Farma",
-      "total": 9,
+      "total": 30,
       "players": [
         {
           "n": "Audero",
           "t": "Rayo",
-          "p": "",
+          "p": 7,
           "c": false
         },
         {
@@ -387,7 +387,7 @@
         {
           "n": "Lejeune",
           "t": "Rayo",
-          "p": "",
+          "p": 10,
           "c": false
         },
         {
@@ -423,7 +423,7 @@
         {
           "n": "Íñigo Vicente",
           "t": "Racing",
-          "p": -1,
+          "p": 3,
           "c": false
         },
         {
@@ -444,7 +444,7 @@
     },
     {
       "manager": "Javi",
-      "total": 0,
+      "total": 14,
       "players": [
         {
           "n": "Herrera",
@@ -461,7 +461,7 @@
         {
           "n": "Pablo Ramón",
           "t": "Racing",
-          "p": -2,
+          "p": 1,
           "c": false
         },
         {
@@ -485,7 +485,7 @@
         {
           "n": "Pedro Díaz",
           "t": "Rayo",
-          "p": "",
+          "p": 5,
           "c": false
         },
         {
@@ -497,7 +497,7 @@
         {
           "n": "Mikautadze",
           "t": "Villarreal",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -509,14 +509,14 @@
         {
           "n": "Iker Luque",
           "t": "Racing",
-          "p": 2,
+          "p": 5,
           "c": false
         }
       ],
       "coach": {
         "n": "Íñigo ",
         "t": "Villarreal",
-        "p": ""
+        "p": 2
       },
       "historicPoints": 843,
       "debt": 7.666666666666667,
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 11,
+      "total": 23,
       "players": [
         {
           "n": "Fortuño",
@@ -565,7 +565,7 @@
         {
           "n": "Thiago Fernández",
           "t": "Levante",
-          "p": "",
+          "p": 6,
           "c": false
         },
         {
@@ -589,7 +589,7 @@
         {
           "n": "Zabiri",
           "t": "Racing",
-          "p": -1,
+          "p": 2,
           "c": true
         }
       ],
@@ -604,7 +604,7 @@
     },
     {
       "manager": "Poty",
-      "total": 8,
+      "total": 22,
       "players": [
         {
           "n": "Joan García",
@@ -627,13 +627,13 @@
         {
           "n": "Belocian",
           "t": "Racing",
-          "p": -1,
+          "p": 5,
           "c": false
         },
         {
           "n": "Pape Gueye",
           "t": "Villarreal",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -651,7 +651,7 @@
         {
           "n": "Pathé Ciss",
           "t": "Rayo",
-          "p": "",
+          "p": 8,
           "c": false
         },
         {
@@ -684,12 +684,12 @@
     },
     {
       "manager": "Alberto",
-      "total": 4,
+      "total": 11,
       "players": [
         {
           "n": "Leo Román",
           "t": "Deportivo",
-          "p": 2,
+          "p": 7,
           "c": false
         },
         {
@@ -707,7 +707,7 @@
         {
           "n": "Alex Freeman",
           "t": "Villarreal",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -756,7 +756,7 @@
       "coach": {
         "n": "Matarazzo",
         "t": "Real Sociedad",
-        "p": ""
+        "p": 2
       },
       "historicPoints": 727,
       "debt": 19,
