@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 21:52:33",
+  "actualizado_en": "05/12 21:54:43",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -36,10 +36,10 @@
     "Joan García": 0,
     "Kounde": 0,
     "Cubarsí": 0,
-    "Eric García": 0,
+    "Eric García": 1,
     "Joao Cancelo": -1,
     "Gavi": 6,
-    "Rodri Hernández": 0,
+    "Rodri Hernández": 1,
     "Fermín López": 0,
     "Adeyemi": 2,
     "Gabriel Jesús": 0,
@@ -1004,6 +1004,13 @@
         "dazn": false
       }
     ],
+    "eric garcia": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "joao cancelo": [
       {
         "concepto": "Posesiones perdidas",
@@ -1019,6 +1026,13 @@
       },
       {
         "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "rodri hernandez": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
