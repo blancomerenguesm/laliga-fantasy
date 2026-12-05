@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 18:36:31",
+  "actualizado_en": "05/12 18:38:39",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -111,7 +111,7 @@
     "Jon Aramburu": 0,
     "Jon Martín": 0,
     "Zubeldia": 0,
-    "Sergio Gómez": 0,
+    "Sergio Gómez": 1,
     "Pablo Marín": 0,
     "Beñat Turrientes": 0,
     "Sucic": 0,
@@ -2267,6 +2267,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "sergio gomez": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
       }
     ]
   },
