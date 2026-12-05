@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 18:46:31",
+  "actualizado_en": "05/12 18:48:33",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -111,7 +111,7 @@
     "Jon Aramburu": 0,
     "Jon Martín": 0,
     "Zubeldia": 0,
-    "Sergio Gómez": 2,
+    "Sergio Gómez": 3,
     "Pablo Marín": 0,
     "Beñat Turrientes": 0,
     "Sucic": 0,
@@ -2277,6 +2277,11 @@
       },
       {
         "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
