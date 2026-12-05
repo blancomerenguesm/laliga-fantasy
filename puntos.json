@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 18:52:35",
+  "actualizado_en": "05/12 18:54:35",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -99,15 +99,15 @@
     "Gulácsi": 0,
     "Alex Freeman": 0,
     "Santiago Mouriño": 0,
-    "Logan Costa": 0,
+    "Logan Costa": -1,
     "Carlos Romero": 0,
     "Buchanan": 0,
     "Carlos Macia": 0,
     "Pape Gueye": 0,
     "Alberto Moleiro": 0,
     "Oluwaseyi": 0,
-    "Mikautadze": 0,
-    "Alex Remiro": 0,
+    "Mikautadze": 1,
+    "Alex Remiro": 1,
     "Jon Aramburu": 0,
     "Jon Martín": 0,
     "Zubeldia": 0,
@@ -2267,6 +2267,27 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "logan costa": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "mikautadze": [
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "alex remiro": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "sergio gomez": [
