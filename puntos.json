@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "05/12 18:31:03",
+  "actualizado_en": "05/12 18:32:40",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -33,37 +33,37 @@
     "Marcos Fernández": 1,
     "Rafa Bauza": 1,
     "Hartman": 0,
-    "Emil Audero": 2,
-    "Ratiu": 2,
-    "Lejeune": 2,
-    "Adrià Pedrosa": 0,
-    "Isi Palazón": 0,
-    "Pedro Díaz": 0,
-    "Jorge de Frutos": 7,
-    "Bouaré": 1,
-    "Álvaro García": 0,
-    "Unai López": 2,
-    "Pathé Ciss": 2,
+    "Emil Audero": 7,
+    "Ratiu": 9,
+    "Lejeune": 10,
+    "Adrià Pedrosa": 4,
+    "Isi Palazón": 7,
+    "Pedro Díaz": 5,
+    "Jorge de Frutos": 15,
+    "Bouaré": 5,
+    "Álvaro García": 13,
+    "Unai López": 8,
+    "Pathé Ciss": 8,
     "Randy Nteka": 0,
-    "Tsitaishvili": 0,
-    "Fran Pérez": 0,
-    "Óscar Valentín": 0,
-    "Alemao": 0,
-    "Ryan": 0,
-    "Nacho Pérez": 0,
-    "Adrián de la Fuente": 0,
-    "Aïssa Mandi": 1,
-    "Marc Santos": 0,
+    "Tsitaishvili": 2,
+    "Fran Pérez": 2,
+    "Óscar Valentín": 1,
+    "Alemao": 2,
+    "Ryan": 5,
+    "Nacho Pérez": 1,
+    "Adrián de la Fuente": 9,
+    "Aïssa Mandi": 2,
+    "Marc Santos": 3,
     "Víctor García": -1,
-    "Requena": 1,
-    "Olasagasti": 0,
-    "Thiago Fernández": 1,
-    "Iván Romero": 0,
-    "Brugui": 0,
-    "Etta Eyong": 0,
-    "Ratkov": 0,
-    "Paco Cortés": 0,
-    "Bardeli": 0,
+    "Requena": 2,
+    "Olasagasti": 3,
+    "Thiago Fernández": 6,
+    "Iván Romero": 2,
+    "Brugui": 2,
+    "Etta Eyong": 8,
+    "Ratkov": 2,
+    "Paco Cortés": 1,
+    "Bardeli": 2,
     "Agirrezabala": 4,
     "Pablo Ramón": 1,
     "Pedro Felipe": 3,
@@ -95,7 +95,29 @@
     "Villares": 2,
     "Yeremay": 0,
     "Ximo Navarro": 1,
-    "Riki Rodríguez": 2
+    "Riki Rodríguez": 2,
+    "Gulácsi": 0,
+    "Alex Freeman": 0,
+    "Santiago Mouriño": 0,
+    "Logan Costa": 0,
+    "Carlos Romero": 0,
+    "Buchanan": 0,
+    "Carlos Macia": 0,
+    "Pape Gueye": 0,
+    "Alberto Moleiro": 0,
+    "Oluwaseyi": 0,
+    "Mikautadze": 0,
+    "Alex Remiro": 0,
+    "Jon Aramburu": 0,
+    "Jon Martín": 0,
+    "Zubeldia": 0,
+    "Sergio Gómez": 0,
+    "Pablo Marín": 0,
+    "Beñat Turrientes": 0,
+    "Sucic": 0,
+    "Gorrotxategi": 0,
+    "Oyarzabal": 0,
+    "Guedes": 0
   },
   "jugadores_equipos": {
     "Sivera": "Alavés",
@@ -191,7 +213,29 @@
     "Villares": "Deportivo",
     "Yeremay": "Deportivo",
     "Ximo Navarro": "Deportivo",
-    "Riki Rodríguez": "Deportivo"
+    "Riki Rodríguez": "Deportivo",
+    "Gulácsi": "Villarreal",
+    "Alex Freeman": "Villarreal",
+    "Santiago Mouriño": "Villarreal",
+    "Logan Costa": "Villarreal",
+    "Carlos Romero": "Villarreal",
+    "Buchanan": "Villarreal",
+    "Carlos Macia": "Villarreal",
+    "Pape Gueye": "Villarreal",
+    "Alberto Moleiro": "Villarreal",
+    "Oluwaseyi": "Villarreal",
+    "Mikautadze": "Villarreal",
+    "Alex Remiro": "Real Sociedad",
+    "Jon Aramburu": "Real Sociedad",
+    "Jon Martín": "Real Sociedad",
+    "Zubeldia": "Real Sociedad",
+    "Sergio Gómez": "Real Sociedad",
+    "Pablo Marín": "Real Sociedad",
+    "Beñat Turrientes": "Real Sociedad",
+    "Sucic": "Real Sociedad",
+    "Gorrotxategi": "Real Sociedad",
+    "Oyarzabal": "Real Sociedad",
+    "Guedes": "Real Sociedad"
   },
   "entrenadores": {
     "Alavés": 2,
@@ -199,7 +243,9 @@
     "Rayo": 5,
     "Levante": 0,
     "Racing": 0,
-    "Deportivo": 5
+    "Deportivo": 5,
+    "Villarreal": 2,
+    "Real Sociedad": 2
   },
   "desgloses": {
     "sivera": [
@@ -896,31 +942,49 @@
     ],
     "emil audero": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
-    "ratiu": [
-      {
-        "concepto": "Asistencias de gol",
-        "puntos": "3",
+        "puntos": "2",
         "dazn": false
       },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
-    "lejeune": [
+    "ratiu": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
         "puntos": "2",
         "dazn": false
       },
@@ -931,11 +995,114 @@
       },
       {
         "concepto": "Posesiones perdidas",
+        "puntos": "-3",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "lejeune": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "adria pedrosa": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "isi palazon": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones al área",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "pedro diaz": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "jorge de frutos": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "4",
@@ -955,40 +1122,256 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "bouare": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "alvaro garcia": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
+      }
+    ],
+    "unai lopez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones al área",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "pathe ciss": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "randy nteka": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "tsitaishvili": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "fran perez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "oscar valentin": [
+      {
+        "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
       }
     ],
-    "unai lopez": [
+    "alemao": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "ryan": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Paradas",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "nacho perez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "adrian de la fuente": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
       {
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
       },
       {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
-    "pathe ciss": [
-      {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       },
       {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
-      }
-    ],
-    "nacho perez": [
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -998,28 +1381,61 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
-      }
-    ],
-    "adrian de la fuente": [
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
       },
       {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "aissa mandi": [
       {
-        "concepto": "Despejes",
-        "puntos": "1",
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "marc santos": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -1029,9 +1445,24 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "victor garcia": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
@@ -1040,6 +1471,16 @@
     ],
     "requena": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -1047,21 +1488,143 @@
     ],
     "olasagasti": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "thiago fernandez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "ivan romero": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
-    "thiago fernandez": [
+    "brugui": [
       {
-        "concepto": "Regates",
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "etta eyong": [
+      {
+        "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "ratkov": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "paco cortes": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "bardeli": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "agirrezabala": [
