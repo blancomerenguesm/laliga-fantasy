@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 19:16:41",
+  "actualizado_en": "06/12 19:18:47",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -109,9 +109,9 @@
     "Maffeo": 1,
     "Arnau Martínez": 1,
     "César Tárrega": 2,
-    "Copete": 1,
+    "Copete": 2,
     "Gayà": 1,
-    "Javier Guerra": 1,
+    "Javier Guerra": 2,
     "Ugrinic": 0,
     "Pepelu": 0,
     "Umar Sadiq": 0,
@@ -2481,7 +2481,7 @@
     "copete": [
       {
         "concepto": "Despejes",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -2500,6 +2500,11 @@
     "javier guerra": [
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
