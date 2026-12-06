@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 18:54:38",
+  "actualizado_en": "06/12 18:56:37",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -95,7 +95,7 @@
     "Hugo Burcio": -1,
     "Iago Aspas": 2,
     "David Soria": 0,
-    "Boselli": 0,
+    "Boselli": -1,
     "Andrés García": 0,
     "Zaid Romero": 0,
     "Johan Mojica": 0,
@@ -2396,6 +2396,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "boselli": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "cesar tarrega": [
