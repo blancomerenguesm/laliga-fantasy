@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 18:50:58",
+  "actualizado_en": "06/12 18:52:35",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -108,14 +108,14 @@
     "Dimitrievski": 0,
     "Maffeo": 0,
     "Arnau Martínez": 0,
-    "César Tárrega": 0,
+    "César Tárrega": 1,
     "Copete": 1,
     "Gayà": 0,
     "Javier Guerra": 1,
     "Ugrinic": 0,
     "Pepelu": 0,
     "Umar Sadiq": 0,
-    "Danjuma": 0,
+    "Danjuma": 1,
     "Sergio Herrera": 10,
     "Rosier": 8,
     "Catena": 10,
@@ -2398,6 +2398,13 @@
         "dazn": true
       }
     ],
+    "cesar tarrega": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "copete": [
       {
         "concepto": "Despejes",
@@ -2406,6 +2413,13 @@
       }
     ],
     "javier guerra": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "danjuma": [
       {
         "concepto": "Regates",
         "puntos": "1",
