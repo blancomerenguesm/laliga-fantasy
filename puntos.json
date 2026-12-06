@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 20:04:38",
+  "actualizado_en": "06/12 20:06:42",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -116,6 +116,7 @@
     "Pepelu": -1,
     "Umar Sadiq": 0,
     "Danjuma": 1,
+    "Mayol": 0,
     "Sergio Herrera": 10,
     "Rosier": 8,
     "Catena": 10,
@@ -358,6 +359,7 @@
     "Pepelu": "Valencia",
     "Umar Sadiq": "Valencia",
     "Danjuma": "Valencia",
+    "Mayol": "Valencia",
     "Sergio Herrera": "Osasuna",
     "Rosier": "Osasuna",
     "Catena": "Osasuna",
