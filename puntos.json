@@ -1,8 +1,8 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 16:34:39",
+  "actualizado_en": "06/12 16:36:41",
   "jugadores": {
-    "Unai Simón": 0,
+    "Unai Simón": 1,
     "Hugo Rincón": 0,
     "Aitor Paredes": 0,
     "Laporte": 0,
@@ -444,6 +444,13 @@
     "Real Sociedad": 0
   },
   "desgloses": {
+    "unai simon": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "sivera": [
       {
         "concepto": "Minutos Jugados",
