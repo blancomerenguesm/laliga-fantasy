@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 17:20:52",
+  "actualizado_en": "06/12 17:22:36",
   "jugadores": {
     "Unai Simón": 2,
     "Hugo Rincón": 1,
@@ -13,6 +13,7 @@
     "Gerenabarrena": -1,
     "Williams": 0,
     "Nico Williams": -1,
+    "Beñat Prados": 0,
     "Courtois": -1,
     "Rüdiger": 0,
     "Huijsen": 0,
@@ -226,6 +227,7 @@
     "Gerenabarrena": "Athletic",
     "Williams": "Athletic",
     "Nico Williams": "Athletic",
+    "Beñat Prados": "Athletic",
     "Courtois": "Club Real Madrid",
     "Rüdiger": "Club Real Madrid",
     "Huijsen": "Club Real Madrid",
