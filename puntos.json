@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 17:06:35",
+  "actualizado_en": "06/12 17:08:34",
   "jugadores": {
     "Unai Simón": 2,
     "Hugo Rincón": 1,
@@ -13,7 +13,7 @@
     "Gerenabarrena": -1,
     "Williams": 0,
     "Nico Williams": -1,
-    "Courtois": 0,
+    "Courtois": -1,
     "Rüdiger": 0,
     "Huijsen": 0,
     "Cucurella": 1,
@@ -480,6 +480,13 @@
     "nico williams": [
       {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "courtois": [
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
