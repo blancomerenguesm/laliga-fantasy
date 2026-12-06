@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 19:50:57",
+  "actualizado_en": "06/12 19:52:41",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -98,14 +98,14 @@
     "Boselli": -2,
     "Andrés García": 0,
     "Zaid Romero": 1,
-    "Johan Mojica": 1,
+    "Johan Mojica": 0,
     "Gudelj": 0,
     "Ramón Terrats": -1,
     "Orel Mangala": 0,
     "Mario Martín": 0,
     "Enes Ünal": -1,
     "Satriano": 0,
-    "Dimitrievski": -1,
+    "Dimitrievski": 0,
     "Maffeo": 1,
     "Arnau Martínez": 1,
     "César Tárrega": 2,
@@ -2451,6 +2451,11 @@
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "gudelj": [
@@ -2504,6 +2509,11 @@
     "dimitrievski": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
