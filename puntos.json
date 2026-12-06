@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 14:36:41",
+  "actualizado_en": "06/12 14:38:41",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -73,13 +73,13 @@
     "Rubén García": 0,
     "Jon Moncayola": 0,
     "Aimar Oroz": 7,
-    "Lucas Torró": 1,
+    "Lucas Torró": 0,
     "Raúl Moro": 4,
     "Budimir": 0,
     "Matías Dituro": 0,
     "Buba Sangaré": 0,
     "Víctor Chust": 1,
-    "Roy Revivo": 1,
+    "Roy Revivo": 0,
     "Gonzalo Villar": 0,
     "Lucas Cepeda": 0,
     "Federico Redondo": 0,
@@ -1737,6 +1737,11 @@
     ],
     "lucas torro": [
       {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -1765,6 +1770,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
