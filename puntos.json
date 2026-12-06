@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 21:41:03",
+  "actualizado_en": "06/12 21:42:42",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -47,7 +47,7 @@
     "Marc Bartra": -2,
     "Natan": -2,
     "Fran García": -2,
-    "Fornals": 0,
+    "Fornals": 1,
     "Nelson Deossa": -1,
     "Isco": 0,
     "Marc Roca": -1,
@@ -1237,6 +1237,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       },
       {
