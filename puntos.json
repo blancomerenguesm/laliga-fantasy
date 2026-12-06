@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 21:42:42",
+  "actualizado_en": "06/12 21:44:40",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -36,20 +36,20 @@
     "Marc Pubill": 6,
     "Hancko": 0,
     "Daniel Martínez": 2,
-    "Giuliano Simeone": 4,
+    "Giuliano Simeone": 5,
     "Kang-In Lee": 3,
-    "Johnny Cardoso": 0,
+    "Johnny Cardoso": 1,
     "Pablo Barrios": 1,
     "Álex Baena": -1,
     "Jonathan David": 4,
     "Álvaro Valles": -2,
-    "Héctor Bellerín": -1,
+    "Héctor Bellerín": 2,
     "Marc Bartra": -2,
     "Natan": -2,
     "Fran García": -2,
     "Fornals": 1,
     "Nelson Deossa": -1,
-    "Isco": 0,
+    "Isco": 5,
     "Marc Roca": -1,
     "Abde Ezzalzouli": -1,
     "Cucho Hernández": -1,
@@ -1157,6 +1157,11 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
