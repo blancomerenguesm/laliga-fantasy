@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:16:39",
+  "actualizado_en": "06/12 22:18:40",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -31,7 +31,7 @@
     "Mbappé": 1,
     "Dumfries": 2,
     "Carlos Espí": 2,
-    "Oblak": -1,
+    "Oblak": 0,
     "Marcos Llorente": -2,
     "Marc Pubill": 6,
     "Hancko": -2,
@@ -47,7 +47,7 @@
     "Marc Bartra": -2,
     "Natan": -2,
     "Fran García": -3,
-    "Fornals": 1,
+    "Fornals": 5,
     "Nelson Deossa": 4,
     "Isco": 6,
     "Marc Roca": 0,
@@ -1137,6 +1137,11 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "marcos llorente": [
@@ -1345,6 +1350,16 @@
       }
     ],
     "fornals": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
