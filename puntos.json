@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:45:23",
+  "actualizado_en": "06/12 22:46:41",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -45,7 +45,7 @@
     "Koke": 1,
     "Julián Álvarez": 4,
     "Mendoza": 0,
-    "Grimaldo": 0,
+    "Grimaldo": 6,
     "Álvaro Valles": -3,
     "Héctor Bellerín": 1,
     "Marc Bartra": -6,
@@ -562,8 +562,8 @@
   "entrenadores": {
     "Athletic": 2,
     "Club Real Madrid": 2,
-    "Atleti": 2,
-    "Betis": 2,
+    "Atleti": 5,
+    "Betis": 0,
     "Alavés": 2,
     "Espanyol": 2,
     "Barcelona": 5,
@@ -1376,6 +1376,13 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "grimaldo": [
+      {
+        "concepto": "Goles",
+        "puntos": "6",
         "dazn": false
       }
     ],
