@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 14:40:54",
+  "actualizado_en": "06/12 14:42:40",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -71,7 +71,7 @@
     "Boyomo": 0,
     "Diego Rico": 1,
     "Rubén García": 0,
-    "Jon Moncayola": 0,
+    "Jon Moncayola": 1,
     "Aimar Oroz": 7,
     "Lucas Torró": 0,
     "Raúl Moro": 4,
@@ -1719,6 +1719,13 @@
     "diego rico": [
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "jon moncayola": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
