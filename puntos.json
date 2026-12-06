@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:24:49",
+  "actualizado_en": "06/12 22:26:39",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -47,9 +47,9 @@
     "Mendoza": 0,
     "Álvaro Valles": -2,
     "Héctor Bellerín": 1,
-    "Marc Bartra": -2,
+    "Marc Bartra": -3,
     "Natan": -2,
-    "Fran García": -3,
+    "Fran García": -2,
     "Fornals": 8,
     "Nelson Deossa": 10,
     "Isco": 7,
@@ -1336,6 +1336,11 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "natan": [
@@ -1349,6 +1354,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
