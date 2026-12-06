@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 14:06:41",
+  "actualizado_en": "06/12 14:08:43",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -72,9 +72,9 @@
     "Diego Rico": 0,
     "Rubén García": 0,
     "Jon Moncayola": 0,
-    "Aimar Oroz": 0,
+    "Aimar Oroz": 6,
     "Lucas Torró": 0,
-    "Raúl Moro": 0,
+    "Raúl Moro": 4,
     "Budimir": 0,
     "Matías Dituro": 0,
     "Buba Sangaré": 0,
@@ -368,8 +368,8 @@
     "Espanyol": 2,
     "Barcelona": 5,
     "Celta": 0,
-    "Osasuna": 2,
-    "Elche": 2,
+    "Osasuna": 5,
+    "Elche": 0,
     "Rayo": 5,
     "Levante": 0,
     "Racing": 0,
@@ -1707,6 +1707,30 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "aimar oroz": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "raul moro": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "emil audero": [
