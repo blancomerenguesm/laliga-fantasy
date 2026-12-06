@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:46:41",
+  "actualizado_en": "06/12 22:48:47",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -49,7 +49,7 @@
     "Álvaro Valles": -3,
     "Héctor Bellerín": 1,
     "Marc Bartra": -6,
-    "Natan": -3,
+    "Natan": -2,
     "Fran García": -4,
     "Fornals": 7,
     "Nelson Deossa": 9,
@@ -1466,6 +1466,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-4",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
