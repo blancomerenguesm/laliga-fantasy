@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 19:38:38",
+  "actualizado_en": "06/12 19:40:59",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -111,7 +111,7 @@
     "César Tárrega": 2,
     "Copete": 2,
     "Gayà": 0,
-    "Javier Guerra": 3,
+    "Javier Guerra": 4,
     "Ugrinic": 0,
     "Pepelu": 0,
     "Umar Sadiq": 0,
@@ -2510,7 +2510,7 @@
     "javier guerra": [
       {
         "concepto": "Balones al área",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
