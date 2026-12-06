@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 16:56:36",
+  "actualizado_en": "06/12 16:58:35",
   "jugadores": {
     "Unai Simón": 2,
     "Hugo Rincón": 1,
@@ -9,7 +9,7 @@
     "Yuri Berchiche": 0,
     "Álex Berenguer": 0,
     "Peio Canales": 0,
-    "Sancet": 0,
+    "Sancet": -1,
     "Gerenabarrena": 0,
     "Williams": 0,
     "Nico Williams": -1,
@@ -460,6 +460,13 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "sancet": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
