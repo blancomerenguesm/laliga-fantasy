@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:58:47",
+  "actualizado_en": "06/12 23:01:25",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -1658,6 +1658,11 @@
       },
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
