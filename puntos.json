@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 14:08:43",
+  "actualizado_en": "06/12 14:11:00",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -72,7 +72,7 @@
     "Diego Rico": 0,
     "Rubén García": 0,
     "Jon Moncayola": 0,
-    "Aimar Oroz": 6,
+    "Aimar Oroz": 7,
     "Lucas Torró": 0,
     "Raúl Moro": 4,
     "Budimir": 0,
@@ -1717,7 +1717,7 @@
       },
       {
         "concepto": "Regates",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
