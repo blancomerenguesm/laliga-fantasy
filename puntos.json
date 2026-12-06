@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 16:41:00",
+  "actualizado_en": "06/12 16:42:41",
   "jugadores": {
     "Unai Simón": 1,
     "Hugo Rincón": 0,
@@ -18,7 +18,7 @@
     "Huijsen": 0,
     "Cucurella": 0,
     "Fede Valverde": 0,
-    "Camavinga": 0,
+    "Camavinga": -1,
     "Arda Güler": 0,
     "Bellingham": 0,
     "Tchouaméni": 0,
@@ -448,6 +448,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "camavinga": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
