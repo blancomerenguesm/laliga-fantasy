@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:48:47",
+  "actualizado_en": "06/12 22:51:02",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -46,6 +46,7 @@
     "Julián Álvarez": 4,
     "Mendoza": 0,
     "Grimaldo": 6,
+    "Arnau Ortiz": 0,
     "Álvaro Valles": -3,
     "Héctor Bellerín": 1,
     "Marc Bartra": -6,
@@ -325,6 +326,7 @@
     "Julián Álvarez": "Atleti",
     "Mendoza": "Atleti",
     "Grimaldo": "Atleti",
+    "Arnau Ortiz": "Atleti",
     "Álvaro Valles": "Betis",
     "Héctor Bellerín": "Betis",
     "Marc Bartra": "Betis",
@@ -562,8 +564,8 @@
   "entrenadores": {
     "Athletic": 2,
     "Club Real Madrid": 2,
-    "Atleti": 5,
-    "Betis": 0,
+    "Atleti": 2,
+    "Betis": 2,
     "Alavés": 2,
     "Espanyol": 2,
     "Barcelona": 5,
