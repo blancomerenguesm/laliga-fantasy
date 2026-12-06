@@ -1,8 +1,8 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 16:44:40",
+  "actualizado_en": "06/12 16:46:44",
   "jugadores": {
-    "Unai Simón": 1,
+    "Unai Simón": 2,
     "Hugo Rincón": 1,
     "Aitor Paredes": 0,
     "Laporte": 0,
@@ -12,7 +12,7 @@
     "Sancet": 0,
     "Gerenabarrena": 0,
     "Williams": 0,
-    "Nico Williams": 0,
+    "Nico Williams": -1,
     "Courtois": 0,
     "Rüdiger": 0,
     "Huijsen": 0,
@@ -446,6 +446,11 @@
   "desgloses": {
     "unai simon": [
       {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -455,6 +460,13 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "nico williams": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
