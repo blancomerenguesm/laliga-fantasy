@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 19:48:36",
+  "actualizado_en": "06/12 19:50:57",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -95,12 +95,12 @@
     "Hugo Burcio": -1,
     "Iago Aspas": 2,
     "David Soria": 1,
-    "Boselli": 0,
+    "Boselli": -2,
     "Andrés García": 0,
     "Zaid Romero": 1,
     "Johan Mojica": 1,
     "Gudelj": 0,
-    "Ramón Terrats": 0,
+    "Ramón Terrats": -1,
     "Orel Mangala": 0,
     "Mario Martín": 0,
     "Enes Ünal": -1,
@@ -109,7 +109,7 @@
     "Maffeo": 1,
     "Arnau Martínez": 1,
     "César Tárrega": 2,
-    "Copete": 2,
+    "Copete": 3,
     "Gayà": 0,
     "Javier Guerra": 4,
     "Ugrinic": 0,
@@ -2412,8 +2412,13 @@
         "dazn": false
       },
       {
-        "concepto": "Posesiones perdidas",
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -2461,6 +2466,11 @@
       }
     ],
     "ramon terrats": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -2527,7 +2537,7 @@
     "copete": [
       {
         "concepto": "Despejes",
-        "puntos": "3",
+        "puntos": "4",
         "dazn": false
       },
       {
