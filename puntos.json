@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 21:50:57",
+  "actualizado_en": "06/12 21:52:41",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -33,7 +33,7 @@
     "Carlos Espí": 2,
     "Oblak": 1,
     "Marcos Llorente": 0,
-    "Marc Pubill": 7,
+    "Marc Pubill": 8,
     "Hancko": 0,
     "Daniel Martínez": 2,
     "Giuliano Simeone": 5,
@@ -51,7 +51,7 @@
     "Nelson Deossa": -1,
     "Isco": 5,
     "Marc Roca": -1,
-    "Abde Ezzalzouli": -1,
+    "Abde Ezzalzouli": 0,
     "Cucho Hernández": -1,
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -1144,6 +1144,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "daniel martinez": [
@@ -1307,6 +1312,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
