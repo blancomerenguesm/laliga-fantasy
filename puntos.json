@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 15:16:39",
+  "actualizado_en": "06/12 15:18:40",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -88,6 +88,8 @@
     "Germán Valera": -1,
     "Martim Neto": 0,
     "Fernando Niño": 0,
+    "Lemar": 0,
+    "Diangana": 0,
     "Emil Audero": 7,
     "Ratiu": 9,
     "Lejeune": 10,
@@ -270,6 +272,8 @@
     "Germán Valera": "Elche",
     "Martim Neto": "Elche",
     "Fernando Niño": "Elche",
+    "Lemar": "Elche",
+    "Diangana": "Elche",
     "Emil Audero": "Rayo",
     "Ratiu": "Rayo",
     "Lejeune": "Rayo",
