@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 14:46:38",
+  "actualizado_en": "06/12 14:48:36",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -83,8 +83,8 @@
     "Gonzalo Villar": 0,
     "Lucas Cepeda": 0,
     "Federico Redondo": 0,
-    "Javi Morcillo": -1,
-    "Germán Valera": 0,
+    "Javi Morcillo": 0,
+    "Germán Valera": -1,
     "Martim Neto": 0,
     "Fernando Niño": 0,
     "Emil Audero": 7,
@@ -1802,6 +1802,18 @@
     "javi morcillo": [
       {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "german valera": [
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
