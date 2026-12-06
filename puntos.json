@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 21:28:44",
+  "actualizado_en": "06/12 21:31:11",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -31,16 +31,16 @@
     "Mbappé": 1,
     "Dumfries": 2,
     "Carlos Espí": 2,
-    "Oblak": 0,
+    "Oblak": 1,
     "Marcos Llorente": 0,
     "Marc Pubill": 6,
     "Hancko": 0,
-    "Daniel Martínez": 0,
+    "Daniel Martínez": 2,
     "Giuliano Simeone": 0,
     "Kang-In Lee": 3,
     "Johnny Cardoso": 0,
     "Pablo Barrios": 1,
-    "Álex Baena": 0,
+    "Álex Baena": -1,
     "Jonathan David": 0,
     "Álvaro Valles": 0,
     "Héctor Bellerín": 1,
@@ -1127,10 +1127,29 @@
         "dazn": true
       }
     ],
+    "oblak": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "marc pubill": [
       {
         "concepto": "Goles",
         "puntos": "6",
+        "dazn": false
+      }
+    ],
+    "daniel martinez": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -1145,6 +1164,13 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "alex baena": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
