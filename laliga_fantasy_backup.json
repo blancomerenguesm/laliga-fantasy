@@ -124,7 +124,7 @@
     },
     {
       "manager": "Álex",
-      "total": 44,
+      "total": 45,
       "players": [
         {
           "n": "Oblak",
@@ -141,7 +141,7 @@
         {
           "n": "Arnau Martínez",
           "t": "Valencia",
-          "p": 0,
+          "p": 1,
           "c": false
         },
         {
@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 46,
+      "total": 48,
       "players": [
         {
           "n": "Audero",
@@ -399,7 +399,7 @@
         {
           "n": "Javier Guerra",
           "t": "Valencia",
-          "p": 1,
+          "p": 4,
           "c": false
         },
         {
@@ -417,7 +417,7 @@
         {
           "n": "Pepelu",
           "t": "Valencia",
-          "p": 0,
+          "p": -1,
           "c": false
         },
         {
@@ -444,7 +444,7 @@
     },
     {
       "manager": "Javi",
-      "total": 54,
+      "total": 53,
       "players": [
         {
           "n": "Herrera",
@@ -455,7 +455,7 @@
         {
           "n": "Boselli",
           "t": "Getafe",
-          "p": 0,
+          "p": -2,
           "c": false
         },
         {
@@ -467,7 +467,7 @@
         {
           "n": "Maffeo",
           "t": "Valencia",
-          "p": 0,
+          "p": 1,
           "c": false
         },
         {
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 44,
+      "total": 45,
       "players": [
         {
           "n": "Fortuño",
@@ -547,7 +547,7 @@
         {
           "n": "César Tárrega",
           "t": "Valencia",
-          "p": 1,
+          "p": 2,
           "c": false
         },
         {
@@ -684,7 +684,7 @@
     },
     {
       "manager": "Alberto",
-      "total": 33,
+      "total": 32,
       "players": [
         {
           "n": "Leo Román",
@@ -737,7 +737,7 @@
         {
           "n": "Ramón Terrats",
           "t": "Getafe",
-          "p": 0,
+          "p": -1,
           "c": false
         },
         {
@@ -749,7 +749,7 @@
         {
           "n": "Tete Morente",
           "t": "Elche",
-          "p": "",
+          "p": 0,
           "c": false
         }
       ],
