@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:18:40",
+  "actualizado_en": "06/12 22:21:02",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -31,17 +31,20 @@
     "Mbappé": 1,
     "Dumfries": 2,
     "Carlos Espí": 2,
-    "Oblak": 0,
-    "Marcos Llorente": -2,
+    "Oblak": -2,
+    "Marcos Llorente": -4,
     "Marc Pubill": 6,
-    "Hancko": -2,
+    "Hancko": -4,
     "Daniel Martínez": 0,
     "Giuliano Simeone": 3,
     "Kang-In Lee": 1,
     "Johnny Cardoso": 0,
-    "Pablo Barrios": -1,
-    "Álex Baena": -2,
+    "Pablo Barrios": -2,
+    "Álex Baena": -3,
     "Jonathan David": 3,
+    "Koke": 0,
+    "Julián Álvarez": 0,
+    "Mendoza": 0,
     "Álvaro Valles": -2,
     "Héctor Bellerín": 1,
     "Marc Bartra": -2,
@@ -313,6 +316,9 @@
     "Pablo Barrios": "Atleti",
     "Álex Baena": "Atleti",
     "Jonathan David": "Atleti",
+    "Koke": "Atleti",
+    "Julián Álvarez": "Atleti",
+    "Mendoza": "Atleti",
     "Álvaro Valles": "Betis",
     "Héctor Bellerín": "Betis",
     "Marc Bartra": "Betis",
@@ -1135,7 +1141,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -1147,7 +1153,7 @@
     "marcos llorente": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       }
     ],
@@ -1176,7 +1182,7 @@
     "hancko": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       }
     ],
@@ -1256,7 +1262,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -1268,7 +1274,7 @@
     "alex baena": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
