@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 18:42:43",
+  "actualizado_en": "06/12 18:44:35",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -108,7 +108,7 @@
     "Dimitrievski": 0,
     "Maffeo": 0,
     "Arnau Martínez": 0,
-    "César Tárrega": 1,
+    "César Tárrega": 0,
     "Copete": 1,
     "Gayà": 0,
     "Javier Guerra": 1,
@@ -2396,13 +2396,6 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
-      }
-    ],
-    "cesar tarrega": [
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
       }
     ],
     "copete": [
