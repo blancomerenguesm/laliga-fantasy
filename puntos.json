@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 19:06:35",
+  "actualizado_en": "06/12 19:08:36",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -96,10 +96,10 @@
     "Iago Aspas": 2,
     "David Soria": 0,
     "Boselli": -1,
-    "Andrés García": 1,
+    "Andrés García": 0,
     "Zaid Romero": 1,
     "Johan Mojica": 0,
-    "Gudelj": 0,
+    "Gudelj": -1,
     "Ramón Terrats": 0,
     "Orel Mangala": 0,
     "Mario Martín": 0,
@@ -2410,12 +2410,24 @@
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "zaid romero": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "gudelj": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
