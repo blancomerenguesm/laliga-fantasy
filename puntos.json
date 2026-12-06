@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:21:02",
+  "actualizado_en": "06/12 22:22:45",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -33,15 +33,15 @@
     "Carlos Espí": 2,
     "Oblak": -2,
     "Marcos Llorente": -4,
-    "Marc Pubill": 6,
+    "Marc Pubill": 4,
     "Hancko": -4,
-    "Daniel Martínez": 0,
-    "Giuliano Simeone": 3,
-    "Kang-In Lee": 1,
-    "Johnny Cardoso": 0,
+    "Daniel Martínez": -2,
+    "Giuliano Simeone": 2,
+    "Kang-In Lee": 0,
+    "Johnny Cardoso": -1,
     "Pablo Barrios": -2,
     "Álex Baena": -3,
-    "Jonathan David": 3,
+    "Jonathan David": 2,
     "Koke": 0,
     "Julián Álvarez": 0,
     "Mendoza": 0,
@@ -50,12 +50,13 @@
     "Marc Bartra": -2,
     "Natan": -2,
     "Fran García": -3,
-    "Fornals": 5,
-    "Nelson Deossa": 4,
-    "Isco": 6,
+    "Fornals": 8,
+    "Nelson Deossa": 10,
+    "Isco": 7,
     "Marc Roca": 0,
     "Abde Ezzalzouli": 5,
-    "Cucho Hernández": 3,
+    "Cucho Hernández": 4,
+    "Dani Ceballos": 0,
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
     "Ville Koski": 3,
@@ -330,6 +331,7 @@
     "Marc Roca": "Betis",
     "Abde Ezzalzouli": "Betis",
     "Cucho Hernández": "Betis",
+    "Dani Ceballos": "Betis",
     "Sivera": "Alavés",
     "Nahuel Tenaglia": "Alavés",
     "Ville Koski": "Alavés",
@@ -1170,7 +1172,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -1194,7 +1196,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -1211,7 +1213,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -1233,7 +1235,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -1245,7 +1247,7 @@
     "johnny cardoso": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -1296,7 +1298,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -1358,7 +1360,7 @@
     "fornals": [
       {
         "concepto": "Asistencias de gol",
-        "puntos": "3",
+        "puntos": "6",
         "dazn": false
       },
       {
@@ -1384,6 +1386,11 @@
     ],
     "nelson deossa": [
       {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
@@ -1396,6 +1403,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -1418,6 +1430,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -1469,6 +1486,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
