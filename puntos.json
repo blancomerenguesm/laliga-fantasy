@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 19:10:52",
+  "actualizado_en": "06/12 19:12:35",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -94,7 +94,7 @@
     "Swedberg": 10,
     "Hugo Burcio": -1,
     "Iago Aspas": 2,
-    "David Soria": 0,
+    "David Soria": 1,
     "Boselli": -1,
     "Andrés García": 0,
     "Zaid Romero": 1,
@@ -106,10 +106,10 @@
     "Enes Ünal": 0,
     "Satriano": 0,
     "Dimitrievski": -1,
-    "Maffeo": 0,
+    "Maffeo": 1,
     "Arnau Martínez": 0,
-    "César Tárrega": 1,
-    "Copete": 2,
+    "César Tárrega": 2,
+    "Copete": 1,
     "Gayà": 0,
     "Javier Guerra": 1,
     "Ugrinic": 0,
@@ -2398,6 +2398,13 @@
         "dazn": true
       }
     ],
+    "david soria": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "boselli": [
       {
         "concepto": "Posesiones perdidas",
@@ -2438,10 +2445,17 @@
         "dazn": false
       }
     ],
-    "cesar tarrega": [
+    "maffeo": [
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "cesar tarrega": [
+      {
+        "concepto": "Despejes",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -2449,6 +2463,11 @@
       {
         "concepto": "Despejes",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
