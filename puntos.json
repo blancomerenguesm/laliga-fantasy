@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 21:46:39",
+  "actualizado_en": "06/12 21:48:43",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -33,7 +33,7 @@
     "Carlos Espí": 2,
     "Oblak": 1,
     "Marcos Llorente": 0,
-    "Marc Pubill": 6,
+    "Marc Pubill": 7,
     "Hancko": 0,
     "Daniel Martínez": 2,
     "Giuliano Simeone": 5,
@@ -1138,6 +1138,11 @@
       {
         "concepto": "Goles",
         "puntos": "6",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
