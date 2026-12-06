@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 14:32:34",
+  "actualizado_en": "06/12 14:34:48",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -67,7 +67,7 @@
     "Iago Aspas": 2,
     "Sergio Herrera": 0,
     "Rosier": 0,
-    "Catena": 0,
+    "Catena": 1,
     "Boyomo": 0,
     "Diego Rico": 1,
     "Rubén García": 0,
@@ -1707,6 +1707,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "catena": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "diego rico": [
