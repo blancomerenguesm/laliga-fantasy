@@ -225,8 +225,8 @@
           "c": false
         },
         {
-          "n": "Militao",
-          "t": "Real Madrid",
+          "n": "Yuri Berchiche",
+          "t": "Athletic",
           "p": 5,
           "c": false
         },
@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 45,
+      "total": 46,
       "players": [
         {
           "n": "Audero",
@@ -399,7 +399,7 @@
         {
           "n": "Javier Guerra",
           "t": "Valencia",
-          "p": 0,
+          "p": 1,
           "c": false
         },
         {
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 43,
+      "total": 44,
       "players": [
         {
           "n": "Fortuño",
@@ -547,7 +547,7 @@
         {
           "n": "César Tárrega",
           "t": "Valencia",
-          "p": 0,
+          "p": 1,
           "c": false
         },
         {
