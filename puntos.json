@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:51:02",
+  "actualizado_en": "06/12 22:52:40",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -58,9 +58,9 @@
     "Marc Roca": -1,
     "Abde Ezzalzouli": 4,
     "Cucho Hernández": 3,
-    "Dani Ceballos": -1,
+    "Dani Ceballos": 3,
     "Antony": 0,
-    "Parrott": 0,
+    "Parrott": 4,
     "Ángel Ortiz": 0,
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -1647,8 +1647,25 @@
     ],
     "dani ceballos": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "parrott": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ],
