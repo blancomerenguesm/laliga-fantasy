@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 16:50:55",
+  "actualizado_en": "06/12 16:52:34",
   "jugadores": {
     "Unai Simón": 2,
     "Hugo Rincón": 1,
@@ -16,12 +16,12 @@
     "Courtois": 0,
     "Rüdiger": 0,
     "Huijsen": 0,
-    "Cucurella": 0,
+    "Cucurella": 1,
     "Fede Valverde": 0,
     "Camavinga": -1,
     "Arda Güler": 1,
     "Bellingham": 0,
-    "Tchouaméni": -1,
+    "Tchouaméni": -3,
     "Vinícius Júnior": 0,
     "Diomande": 1,
     "Sivera": 5,
@@ -470,6 +470,13 @@
         "dazn": false
       }
     ],
+    "cucurella": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "camavinga": [
       {
         "concepto": "Tarjetas amarillas",
@@ -486,8 +493,8 @@
     ],
     "tchouameni": [
       {
-        "concepto": "Tarjetas amarillas",
-        "puntos": "-1",
+        "concepto": "Tarjetas rojas",
+        "puntos": "-3",
         "dazn": false
       }
     ],
