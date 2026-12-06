@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 21:22:38",
+  "actualizado_en": "06/12 21:24:48",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -43,11 +43,11 @@
     "Álex Baena": 0,
     "Jonathan David": 0,
     "Álvaro Valles": 0,
-    "Héctor Bellerín": 0,
+    "Héctor Bellerín": 1,
     "Marc Bartra": 0,
     "Natan": 0,
     "Fran García": 0,
-    "Fornals": 0,
+    "Fornals": 1,
     "Nelson Deossa": 0,
     "Isco": 1,
     "Marc Roca": 0,
@@ -1144,6 +1144,20 @@
     "pablo barrios": [
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "hector bellerin": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "fornals": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
