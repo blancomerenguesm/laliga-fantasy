@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:38:50",
+  "actualizado_en": "06/12 22:40:55",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -55,7 +55,7 @@
     "Nelson Deossa": 9,
     "Isco": 7,
     "Marc Roca": -1,
-    "Abde Ezzalzouli": 3,
+    "Abde Ezzalzouli": 4,
     "Cucho Hernández": 3,
     "Dani Ceballos": -1,
     "Antony": 0,
@@ -1573,6 +1573,11 @@
       },
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
