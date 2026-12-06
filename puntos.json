@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 14:26:39",
+  "actualizado_en": "06/12 14:28:45",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -69,11 +69,11 @@
     "Rosier": 0,
     "Catena": 0,
     "Boyomo": 0,
-    "Diego Rico": 0,
+    "Diego Rico": 1,
     "Rubén García": 0,
     "Jon Moncayola": 0,
     "Aimar Oroz": 7,
-    "Lucas Torró": 0,
+    "Lucas Torró": 1,
     "Raúl Moro": 4,
     "Budimir": 0,
     "Matías Dituro": 0,
@@ -1709,6 +1709,13 @@
         "dazn": true
       }
     ],
+    "diego rico": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "aimar oroz": [
       {
         "concepto": "Goles",
@@ -1718,6 +1725,13 @@
       {
         "concepto": "Regates",
         "puntos": "2",
+        "dazn": false
+      }
+    ],
+    "lucas torro": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
