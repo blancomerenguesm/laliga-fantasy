@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 19:46:48",
+  "actualizado_en": "06/12 19:48:36",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -103,7 +103,7 @@
     "Ramón Terrats": 0,
     "Orel Mangala": 0,
     "Mario Martín": 0,
-    "Enes Ünal": 0,
+    "Enes Ünal": -1,
     "Satriano": 0,
     "Dimitrievski": -1,
     "Maffeo": 1,
@@ -113,7 +113,7 @@
     "Gayà": 0,
     "Javier Guerra": 4,
     "Ugrinic": 0,
-    "Pepelu": 0,
+    "Pepelu": -1,
     "Umar Sadiq": 0,
     "Danjuma": 1,
     "Sergio Herrera": 10,
@@ -2460,6 +2460,25 @@
         "dazn": false
       }
     ],
+    "ramon terrats": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "enes unal": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "satriano": [
       {
         "concepto": "Regates",
@@ -2543,6 +2562,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "pepelu": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
