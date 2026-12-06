@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 13:48:42",
+  "actualizado_en": "06/12 13:50:48",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -39,8 +39,8 @@
     "Eric García": 9,
     "Joao Cancelo": 6,
     "Gavi": 10,
-    "Rodri Hernández": 9,
     "Fermín López": 8,
+    "Rodri Hernández": 9,
     "Adeyemi": 11,
     "Gabriel Jesús": 2,
     "Gordon": 11,
@@ -198,8 +198,8 @@
     "Eric García": "Barcelona",
     "Joao Cancelo": "Barcelona",
     "Gavi": "Barcelona",
-    "Rodri Hernández": "Barcelona",
     "Fermín López": "Barcelona",
+    "Rodri Hernández": "Barcelona",
     "Adeyemi": "Barcelona",
     "Gabriel Jesús": "Barcelona",
     "Gordon": "Barcelona",
@@ -1166,33 +1166,6 @@
         "dazn": true
       }
     ],
-    "rodri hernandez": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "3",
-        "dazn": true
-      }
-    ],
     "fermin lopez": [
       {
         "concepto": "Minutos Jugados",
@@ -1222,6 +1195,33 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "4",
+        "dazn": true
+      }
+    ],
+    "rodri hernandez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
         "dazn": true
       }
     ],
