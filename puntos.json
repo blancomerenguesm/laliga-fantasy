@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 14:42:40",
+  "actualizado_en": "06/12 14:44:41",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -65,7 +65,7 @@
     "Swedberg": 10,
     "Hugo Burcio": -1,
     "Iago Aspas": 2,
-    "Sergio Herrera": 0,
+    "Sergio Herrera": 1,
     "Rosier": 0,
     "Catena": 1,
     "Boyomo": 0,
@@ -84,7 +84,7 @@
     "Lucas Cepeda": 0,
     "Federico Redondo": 0,
     "Javi Morcillo": -1,
-    "Germán Valera": 0,
+    "Germán Valera": -1,
     "Martim Neto": 0,
     "Fernando Niño": 0,
     "Emil Audero": 7,
@@ -1709,6 +1709,13 @@
         "dazn": true
       }
     ],
+    "sergio herrera": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "catena": [
       {
         "concepto": "Despejes",
@@ -1788,6 +1795,13 @@
     "javi morcillo": [
       {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "german valera": [
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
