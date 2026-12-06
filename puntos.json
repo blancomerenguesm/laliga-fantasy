@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 19:04:36",
+  "actualizado_en": "06/12 19:06:35",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -109,7 +109,7 @@
     "Maffeo": 0,
     "Arnau Martínez": 0,
     "César Tárrega": 1,
-    "Copete": 1,
+    "Copete": 2,
     "Gayà": 0,
     "Javier Guerra": 1,
     "Ugrinic": 0,
@@ -2436,7 +2436,7 @@
     "copete": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
