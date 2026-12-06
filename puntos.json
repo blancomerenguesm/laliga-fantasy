@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 18:02:44",
+  "actualizado_en": "06/12 18:04:36",
   "jugadores": {
     "Unai Simón": 2,
     "Hugo Rincón": 1,
@@ -16,6 +16,7 @@
     "Beñat Prados": 0,
     "Robert Navarro": 0,
     "Jesús Areso": 0,
+    "Jesús Vizcay": 0,
     "Courtois": -1,
     "Rüdiger": 0,
     "Huijsen": 0,
@@ -234,6 +235,7 @@
     "Beñat Prados": "Athletic",
     "Robert Navarro": "Athletic",
     "Jesús Areso": "Athletic",
+    "Jesús Vizcay": "Athletic",
     "Courtois": "Club Real Madrid",
     "Rüdiger": "Club Real Madrid",
     "Huijsen": "Club Real Madrid",
