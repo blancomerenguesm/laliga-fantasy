@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 19:44:38",
+  "actualizado_en": "06/12 19:46:48",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -98,7 +98,7 @@
     "Boselli": 0,
     "Andrés García": 0,
     "Zaid Romero": 1,
-    "Johan Mojica": 0,
+    "Johan Mojica": 1,
     "Gudelj": 0,
     "Ramón Terrats": 0,
     "Orel Mangala": 0,
@@ -2437,6 +2437,13 @@
     "zaid romero": [
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "johan mojica": [
+      {
+        "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
       }
