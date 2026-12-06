@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 21:44:40",
+  "actualizado_en": "06/12 21:46:39",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -1172,6 +1172,13 @@
         "dazn": false
       }
     ],
+    "johnny cardoso": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "pablo barrios": [
       {
         "concepto": "Asistencias sin gol",
@@ -1206,6 +1213,11 @@
       }
     ],
     "hector bellerin": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "1",
@@ -1263,6 +1275,11 @@
       }
     ],
     "isco": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
