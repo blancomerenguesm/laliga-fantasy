@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 21:34:40",
+  "actualizado_en": "06/12 21:36:46",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -36,23 +36,23 @@
     "Marc Pubill": 6,
     "Hancko": 0,
     "Daniel Martínez": 2,
-    "Giuliano Simeone": 0,
+    "Giuliano Simeone": 4,
     "Kang-In Lee": 3,
     "Johnny Cardoso": 0,
     "Pablo Barrios": 1,
     "Álex Baena": -1,
     "Jonathan David": 0,
-    "Álvaro Valles": 0,
-    "Héctor Bellerín": 1,
-    "Marc Bartra": 0,
-    "Natan": 0,
-    "Fran García": 0,
-    "Fornals": 1,
-    "Nelson Deossa": 0,
-    "Isco": 1,
-    "Marc Roca": 0,
-    "Abde Ezzalzouli": 0,
-    "Cucho Hernández": 0,
+    "Álvaro Valles": -2,
+    "Héctor Bellerín": -1,
+    "Marc Bartra": -2,
+    "Natan": -2,
+    "Fran García": -2,
+    "Fornals": 0,
+    "Nelson Deossa": -1,
+    "Isco": 0,
+    "Marc Roca": -1,
+    "Abde Ezzalzouli": -1,
+    "Cucho Hernández": -1,
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
     "Ville Koski": 3,
@@ -1153,6 +1153,13 @@
         "dazn": false
       }
     ],
+    "giuliano simeone": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      }
+    ],
     "kang-in lee": [
       {
         "concepto": "Asistencias de gol",
@@ -1174,17 +1181,62 @@
         "dazn": false
       }
     ],
+    "alvaro valles": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "hector bellerin": [
       {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "marc bartra": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "natan": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "fran garcia": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
       }
     ],
     "fornals": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "nelson deossa": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -1192,6 +1244,32 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "marc roca": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "abde ezzalzouli": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "cucho hernandez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
