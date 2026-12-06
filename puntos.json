@@ -1,9 +1,9 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 16:42:41",
+  "actualizado_en": "06/12 16:44:40",
   "jugadores": {
     "Unai Simón": 1,
-    "Hugo Rincón": 0,
+    "Hugo Rincón": 1,
     "Aitor Paredes": 0,
     "Laporte": 0,
     "Yuri Berchiche": 0,
@@ -19,7 +19,7 @@
     "Cucurella": 0,
     "Fede Valverde": 0,
     "Camavinga": -1,
-    "Arda Güler": 0,
+    "Arda Güler": 1,
     "Bellingham": 0,
     "Tchouaméni": 0,
     "Vinícius Júnior": 0,
@@ -451,10 +451,24 @@
         "dazn": false
       }
     ],
+    "hugo rincon": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "camavinga": [
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "arda guler": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
         "dazn": false
       }
     ],
