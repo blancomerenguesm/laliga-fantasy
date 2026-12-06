@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 14:50:51",
+  "actualizado_en": "06/12 14:52:40",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -66,7 +66,7 @@
     "Hugo Burcio": -1,
     "Iago Aspas": 2,
     "Sergio Herrera": 1,
-    "Rosier": 1,
+    "Rosier": 2,
     "Catena": 1,
     "Boyomo": 0,
     "Diego Rico": 1,
@@ -78,7 +78,7 @@
     "Budimir": 0,
     "Matías Dituro": 0,
     "Buba Sangaré": 0,
-    "Víctor Chust": 1,
+    "Víctor Chust": 0,
     "Roy Revivo": 0,
     "Gonzalo Villar": 0,
     "Lucas Cepeda": 0,
@@ -1721,6 +1721,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "catena": [
@@ -1784,6 +1789,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
