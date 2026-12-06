@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 17:04:36",
+  "actualizado_en": "06/12 17:06:35",
   "jugadores": {
     "Unai Simón": 2,
     "Hugo Rincón": 1,
@@ -10,7 +10,7 @@
     "Álex Berenguer": 0,
     "Peio Canales": 0,
     "Sancet": -1,
-    "Gerenabarrena": 0,
+    "Gerenabarrena": -1,
     "Williams": 0,
     "Nico Williams": -1,
     "Courtois": 0,
@@ -23,7 +23,7 @@
     "Bellingham": 0,
     "Tchouaméni": -3,
     "Vinícius Júnior": 0,
-    "Diomande": 1,
+    "Diomande": 2,
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
     "Ville Koski": 3,
@@ -470,6 +470,13 @@
         "dazn": false
       }
     ],
+    "gerenabarrena": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "nico williams": [
       {
         "concepto": "Tarjetas amarillas",
@@ -508,6 +515,11 @@
     "diomande": [
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
