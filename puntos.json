@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 19:42:37",
+  "actualizado_en": "06/12 19:44:38",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -95,8 +95,8 @@
     "Hugo Burcio": -1,
     "Iago Aspas": 2,
     "David Soria": 1,
-    "Boselli": -1,
-    "Andrés García": -1,
+    "Boselli": 0,
+    "Andrés García": 0,
     "Zaid Romero": 1,
     "Johan Mojica": 0,
     "Gudelj": 0,
@@ -105,7 +105,7 @@
     "Mario Martín": 0,
     "Enes Ünal": 0,
     "Satriano": 0,
-    "Dimitrievski": 0,
+    "Dimitrievski": -1,
     "Maffeo": 1,
     "Arnau Martínez": 1,
     "César Tárrega": 2,
@@ -2407,6 +2407,11 @@
     ],
     "boselli": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -2415,6 +2420,11 @@
     "andres garcia": [
       {
         "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
@@ -2463,7 +2473,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
