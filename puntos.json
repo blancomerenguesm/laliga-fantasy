@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:26:39",
+  "actualizado_en": "06/12 22:28:44",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -34,7 +34,7 @@
     "Oblak": -2,
     "Marcos Llorente": -4,
     "Marc Pubill": 4,
-    "Hancko": -4,
+    "Hancko": -3,
     "Daniel Martínez": -2,
     "Giuliano Simeone": 2,
     "Kang-In Lee": 0,
@@ -54,7 +54,7 @@
     "Nelson Deossa": 10,
     "Isco": 7,
     "Marc Roca": 0,
-    "Abde Ezzalzouli": 5,
+    "Abde Ezzalzouli": 4,
     "Cucho Hernández": 4,
     "Dani Ceballos": 0,
     "Sivera": 5,
@@ -1183,6 +1183,11 @@
     ],
     "hancko": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-4",
         "dazn": false
@@ -1484,6 +1489,11 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
