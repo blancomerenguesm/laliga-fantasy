@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:14:45",
+  "actualizado_en": "06/12 22:16:39",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -36,23 +36,23 @@
     "Marc Pubill": 6,
     "Hancko": -2,
     "Daniel Martínez": 0,
-    "Giuliano Simeone": 4,
+    "Giuliano Simeone": 3,
     "Kang-In Lee": 1,
     "Johnny Cardoso": 0,
-    "Pablo Barrios": 0,
+    "Pablo Barrios": -1,
     "Álex Baena": -2,
     "Jonathan David": 3,
     "Álvaro Valles": -2,
     "Héctor Bellerín": 1,
     "Marc Bartra": -2,
     "Natan": -2,
-    "Fran García": -2,
+    "Fran García": -3,
     "Fornals": 1,
-    "Nelson Deossa": 3,
+    "Nelson Deossa": 4,
     "Isco": 6,
-    "Marc Roca": -1,
+    "Marc Roca": 0,
     "Abde Ezzalzouli": 5,
-    "Cucho Hernández": -1,
+    "Cucho Hernández": 3,
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
     "Ville Koski": 3,
@@ -546,8 +546,8 @@
   "entrenadores": {
     "Athletic": 2,
     "Club Real Madrid": 2,
-    "Atleti": 2,
-    "Betis": 2,
+    "Atleti": 0,
+    "Betis": 5,
     "Alavés": 2,
     "Espanyol": 2,
     "Barcelona": 5,
@@ -1207,6 +1207,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "kang-in lee": [
@@ -1246,6 +1251,11 @@
       },
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
@@ -1327,6 +1337,11 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "fornals": [
@@ -1361,6 +1376,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "isco": [
@@ -1390,6 +1410,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "abde ezzalzouli": [
@@ -1415,6 +1440,11 @@
       }
     ],
     "cucho hernandez": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
