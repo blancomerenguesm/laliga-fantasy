@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 21:08:42",
+  "actualizado_en": "06/12 21:11:00",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -33,11 +33,11 @@
     "Carlos Espí": 2,
     "Oblak": 0,
     "Marcos Llorente": 0,
-    "Marc Pubill": 0,
+    "Marc Pubill": 6,
     "Hancko": 0,
     "Daniel Martínez": 0,
     "Giuliano Simeone": 0,
-    "Kang-In Lee": 0,
+    "Kang-In Lee": 3,
     "Johnny Cardoso": 0,
     "Pablo Barrios": 0,
     "Álex Baena": 0,
@@ -1125,6 +1125,20 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "marc pubill": [
+      {
+        "concepto": "Goles",
+        "puntos": "6",
+        "dazn": false
+      }
+    ],
+    "kang-in lee": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
       }
     ],
     "sivera": [
