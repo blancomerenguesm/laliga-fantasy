@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 14:22:37",
+  "actualizado_en": "06/12 14:24:38",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -78,12 +78,12 @@
     "Budimir": 0,
     "Matías Dituro": 0,
     "Buba Sangaré": 0,
-    "Víctor Chust": 0,
+    "Víctor Chust": 1,
     "Roy Revivo": 0,
     "Gonzalo Villar": 0,
     "Lucas Cepeda": 0,
     "Federico Redondo": 0,
-    "Javi Morcillo": 0,
+    "Javi Morcillo": -1,
     "Germán Valera": 0,
     "Martim Neto": 0,
     "Fernando Niño": 0,
@@ -1730,6 +1730,20 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "victor chust": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "javi morcillo": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
