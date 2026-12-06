@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 21:18:38",
+  "actualizado_en": "06/12 21:20:57",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -39,7 +39,7 @@
     "Giuliano Simeone": 0,
     "Kang-In Lee": 3,
     "Johnny Cardoso": 0,
-    "Pablo Barrios": 0,
+    "Pablo Barrios": 1,
     "Álex Baena": 0,
     "Jonathan David": 0,
     "Álvaro Valles": 0,
@@ -49,7 +49,7 @@
     "Fran García": 0,
     "Fornals": 0,
     "Nelson Deossa": 0,
-    "Isco": 0,
+    "Isco": 1,
     "Marc Roca": 0,
     "Abde Ezzalzouli": 0,
     "Cucho Hernández": 0,
@@ -1138,6 +1138,20 @@
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      }
+    ],
+    "pablo barrios": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "isco": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       }
     ],
