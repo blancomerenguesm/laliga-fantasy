@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:31:13",
+  "actualizado_en": "06/12 22:32:43",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -32,31 +32,31 @@
     "Dumfries": 2,
     "Carlos Espí": 2,
     "Oblak": -2,
-    "Marcos Llorente": -4,
+    "Marcos Llorente": -3,
     "Marc Pubill": 4,
-    "Hancko": -3,
-    "Daniel Martínez": -2,
-    "Giuliano Simeone": 2,
+    "Hancko": -2,
+    "Daniel Martínez": -1,
+    "Giuliano Simeone": 5,
     "Kang-In Lee": 0,
     "Johnny Cardoso": -1,
     "Pablo Barrios": -2,
-    "Álex Baena": -3,
-    "Jonathan David": 2,
+    "Álex Baena": 2,
+    "Jonathan David": 6,
     "Koke": 0,
-    "Julián Álvarez": 0,
+    "Julián Álvarez": 4,
     "Mendoza": 0,
-    "Álvaro Valles": -2,
-    "Héctor Bellerín": 1,
+    "Álvaro Valles": -3,
+    "Héctor Bellerín": 0,
     "Marc Bartra": -3,
-    "Natan": -2,
-    "Fran García": -2,
-    "Fornals": 8,
-    "Nelson Deossa": 10,
+    "Natan": -4,
+    "Fran García": -4,
+    "Fornals": 7,
+    "Nelson Deossa": 9,
     "Isco": 7,
-    "Marc Roca": 0,
-    "Abde Ezzalzouli": 4,
-    "Cucho Hernández": 4,
-    "Dani Ceballos": 0,
+    "Marc Roca": -1,
+    "Abde Ezzalzouli": 3,
+    "Cucho Hernández": 3,
+    "Dani Ceballos": -1,
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
     "Ville Koski": 3,
@@ -1154,6 +1154,11 @@
     ],
     "marcos llorente": [
       {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-4",
         "dazn": false
@@ -1191,6 +1196,11 @@
         "concepto": "Goles en contra",
         "puntos": "-4",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "daniel martinez": [
@@ -1208,12 +1218,22 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "giuliano simeone": [
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -1280,17 +1300,32 @@
     ],
     "alex baena": [
       {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
       },
       {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
     "jonathan david": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
@@ -1307,10 +1342,27 @@
         "dazn": false
       }
     ],
+    "julian alvarez": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "alvaro valles": [
       {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       }
     ],
@@ -1322,12 +1374,12 @@
       },
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -1351,14 +1403,14 @@
     "natan": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       }
     ],
     "fran garcia": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -1385,7 +1437,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -1417,7 +1469,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -1461,7 +1513,7 @@
     "marc roca": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -1478,7 +1530,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -1505,12 +1557,19 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "dani ceballos": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
