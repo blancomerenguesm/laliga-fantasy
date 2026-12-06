@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 22:42:41",
+  "actualizado_en": "06/12 22:45:23",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -41,14 +41,14 @@
     "Johnny Cardoso": -1,
     "Pablo Barrios": -2,
     "Álex Baena": 2,
-    "Jonathan David": 6,
+    "Jonathan David": 8,
     "Koke": 1,
     "Julián Álvarez": 4,
     "Mendoza": 0,
     "Grimaldo": 0,
     "Álvaro Valles": -3,
     "Héctor Bellerín": 1,
-    "Marc Bartra": -3,
+    "Marc Bartra": -6,
     "Natan": -3,
     "Fran García": -4,
     "Fornals": 7,
@@ -1350,6 +1350,11 @@
         "dazn": false
       },
       {
+        "concepto": "Penaltis provados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -1415,13 +1420,33 @@
     ],
     "marc bartra": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Penaltis cometidos",
+        "puntos": "-2",
         "dazn": false
       }
     ],
