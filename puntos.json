@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 14:31:07",
+  "actualizado_en": "06/12 14:32:34",
   "jugadores": {
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
@@ -79,7 +79,7 @@
     "Matías Dituro": 0,
     "Buba Sangaré": 0,
     "Víctor Chust": 1,
-    "Roy Revivo": 0,
+    "Roy Revivo": 1,
     "Gonzalo Villar": 0,
     "Lucas Cepeda": 0,
     "Federico Redondo": 0,
@@ -1748,6 +1748,13 @@
       }
     ],
     "victor chust": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "roy revivo": [
       {
         "concepto": "Despejes",
         "puntos": "1",
