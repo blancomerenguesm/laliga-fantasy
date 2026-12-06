@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 21:36:46",
+  "actualizado_en": "06/12 21:38:43",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -41,7 +41,7 @@
     "Johnny Cardoso": 0,
     "Pablo Barrios": 1,
     "Álex Baena": -1,
-    "Jonathan David": 0,
+    "Jonathan David": 4,
     "Álvaro Valles": -2,
     "Héctor Bellerín": -1,
     "Marc Bartra": -2,
@@ -1178,6 +1178,18 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "jonathan david": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       }
     ],
