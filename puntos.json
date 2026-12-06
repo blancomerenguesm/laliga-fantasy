@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "06/12 16:48:39",
+  "actualizado_en": "06/12 16:50:55",
   "jugadores": {
     "Unai Simón": 2,
     "Hugo Rincón": 1,
@@ -21,9 +21,9 @@
     "Camavinga": -1,
     "Arda Güler": 1,
     "Bellingham": 0,
-    "Tchouaméni": 0,
+    "Tchouaméni": -1,
     "Vinícius Júnior": 0,
-    "Diomande": 0,
+    "Diomande": 1,
     "Sivera": 5,
     "Nahuel Tenaglia": 6,
     "Ville Koski": 3,
@@ -480,6 +480,20 @@
     "arda guler": [
       {
         "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "tchouameni": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "diomande": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
