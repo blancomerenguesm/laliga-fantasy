@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 21:32:40",
+  "actualizado_en": "07/12 21:34:40",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -250,12 +250,12 @@
     "Ximo Navarro": 1,
     "Riki Rodríguez": 2,
     "Vlachodimos": 0,
-    "Juan Iglesias": 0,
+    "Juan Iglesias": -1,
     "Andrés Castrín": 0,
     "Kike Salas": -2,
     "Gabriel Suazo": 0,
     "Agoumé": 0,
-    "Rubén Vargas": 4,
+    "Rubén Vargas": 3,
     "Fofana": 0,
     "Giorgi Kochorashvili": 1,
     "Félix Correia": 0,
@@ -622,8 +622,8 @@
     "Levante": 0,
     "Racing": 0,
     "Deportivo": 5,
-    "Sevilla": 2,
-    "Málaga": 2,
+    "Sevilla": 5,
+    "Málaga": 0,
     "Villarreal": 5,
     "Real Sociedad": 0
   },
@@ -6085,6 +6085,13 @@
         "dazn": true
       }
     ],
+    "juan iglesias": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "kike salas": [
       {
         "concepto": "Goles propia puerta",
@@ -6096,6 +6103,11 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
