@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:28:46",
+  "actualizado_en": "07/12 22:31:14",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -249,7 +249,7 @@
     "Yeremay": 0,
     "Ximo Navarro": 1,
     "Riki Rodríguez": 2,
-    "Vlachodimos": 2,
+    "Vlachodimos": 1,
     "Juan Iglesias": 2,
     "Andrés Castrín": 0,
     "Kike Salas": 0,
@@ -257,11 +257,11 @@
     "Agoumé": 1,
     "Rubén Vargas": 4,
     "Fofana": 4,
-    "Giorgi Kochorashvili": 2,
+    "Giorgi Kochorashvili": 3,
     "Félix Correia": 5,
     "Lucas Stassin": 4,
     "Isaac Romero": 0,
-    "Ejuke": 0,
+    "Ejuke": 1,
     "Alfonso Herrero": -1,
     "Carlos Puga": -3,
     "Diego Murillo": -1,
@@ -6095,11 +6095,6 @@
     ],
     "vlachodimos": [
       {
-        "concepto": "Paradas",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -6205,7 +6200,7 @@
     "giorgi kochorashvili": [
       {
         "concepto": "Balones al área",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -6249,6 +6244,13 @@
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ejuke": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
