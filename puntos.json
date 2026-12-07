@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 21:36:45",
+  "actualizado_en": "07/12 21:38:37",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -6168,6 +6168,27 @@
         "dazn": false
       }
     ],
+    "angel recio": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "david larrubia": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "cajuste": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "izan merino": [
       {
         "concepto": "Goles en contra",
@@ -6175,7 +6196,28 @@
         "dazn": false
       }
     ],
+    "pablo martinez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "joaquin munoz": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "chupe": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "adrian nino": [
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
