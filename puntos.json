@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:32:38",
+  "actualizado_en": "07/12 22:34:44",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -249,10 +249,10 @@
     "Yeremay": 0,
     "Ximo Navarro": 1,
     "Riki Rodríguez": 2,
-    "Vlachodimos": 1,
+    "Vlachodimos": 0,
     "Juan Iglesias": 2,
     "Andrés Castrín": 0,
-    "Kike Salas": 0,
+    "Kike Salas": 1,
     "Gabriel Suazo": 5,
     "Agoumé": 1,
     "Rubén Vargas": 9,
@@ -261,9 +261,9 @@
     "Félix Correia": 5,
     "Lucas Stassin": 4,
     "Isaac Romero": 0,
-    "Ejuke": 1,
+    "Ejuke": 5,
     "Alfonso Herrero": -3,
-    "Carlos Puga": -5,
+    "Carlos Puga": -4,
     "Diego Murillo": -3,
     "Ángel Recio": -2,
     "David Larrubia": -1,
@@ -6102,6 +6102,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "juan iglesias": [
@@ -6135,6 +6140,16 @@
       {
         "concepto": "Goles propia puerta",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -6269,6 +6284,16 @@
     ],
     "ejuke": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
@@ -6310,6 +6335,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
