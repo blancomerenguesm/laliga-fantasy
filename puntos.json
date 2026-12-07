@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 21:42:39",
+  "actualizado_en": "07/12 21:44:45",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -250,20 +250,20 @@
     "Ximo Navarro": 1,
     "Riki Rodríguez": 2,
     "Vlachodimos": 0,
-    "Juan Iglesias": 2,
+    "Juan Iglesias": 3,
     "Andrés Castrín": 0,
-    "Kike Salas": -2,
+    "Kike Salas": -1,
     "Gabriel Suazo": 6,
     "Agoumé": 0,
-    "Rubén Vargas": 3,
+    "Rubén Vargas": 2,
     "Fofana": 0,
-    "Giorgi Kochorashvili": 1,
+    "Giorgi Kochorashvili": 2,
     "Félix Correia": 0,
     "Lucas Stassin": 4,
     "Alfonso Herrero": -2,
     "Carlos Puga": -1,
     "Diego Murillo": -1,
-    "Ángel Recio": -3,
+    "Ángel Recio": -4,
     "David Larrubia": -1,
     "Cajuste": -1,
     "Izan Merino": -1,
@@ -6092,12 +6092,22 @@
         "dazn": false
       },
       {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "kike salas": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles propia puerta",
         "puntos": "-2",
@@ -6121,9 +6131,19 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "giorgi kochorashvili": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "1",
@@ -6177,6 +6197,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
