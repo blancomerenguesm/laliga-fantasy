@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 09:42:37",
+  "actualizado_en": "07/12 09:44:40",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -132,8 +132,8 @@
     "Johan Mojica": 0,
     "Gudelj": 0,
     "Ramón Terrats": 1,
-    "Orel Mangala": 0,
     "Mario Martín": 2,
+    "Orel Mangala": 0,
     "Enes Ünal": 0,
     "Satriano": 2,
     "Davinchi": 2,
@@ -156,12 +156,12 @@
     "Hugo Duro": 1,
     "Sergio Herrera": 10,
     "Rosier": 8,
-    "Catena": 10,
     "Boyomo": 6,
+    "Catena": 10,
     "Diego Rico": 8,
     "Rubén García": 5,
-    "Jon Moncayola": 7,
     "Aimar Oroz": 14,
+    "Jon Moncayola": 7,
     "Lucas Torró": 1,
     "Raúl Moro": 10,
     "Budimir": 10,
@@ -238,10 +238,10 @@
     "Loureiro": 4,
     "José Giménez": 4,
     "Quagliata": 17,
-    "Mario Soriano": 5,
     "Mella": 4,
-    "Marc Casadó": 7,
     "Amatucci": 7,
+    "Marc Casadó": 7,
+    "Mario Soriano": 5,
     "Nsongo": 4,
     "Aubameyang": 12,
     "Luismi Cruz": 2,
@@ -412,8 +412,8 @@
     "Johan Mojica": "Getafe",
     "Gudelj": "Getafe",
     "Ramón Terrats": "Getafe",
-    "Orel Mangala": "Getafe",
     "Mario Martín": "Getafe",
+    "Orel Mangala": "Getafe",
     "Enes Ünal": "Getafe",
     "Satriano": "Getafe",
     "Davinchi": "Getafe",
@@ -436,12 +436,12 @@
     "Hugo Duro": "Valencia",
     "Sergio Herrera": "Osasuna",
     "Rosier": "Osasuna",
-    "Catena": "Osasuna",
     "Boyomo": "Osasuna",
+    "Catena": "Osasuna",
     "Diego Rico": "Osasuna",
     "Rubén García": "Osasuna",
-    "Jon Moncayola": "Osasuna",
     "Aimar Oroz": "Osasuna",
+    "Jon Moncayola": "Osasuna",
     "Lucas Torró": "Osasuna",
     "Raúl Moro": "Osasuna",
     "Budimir": "Osasuna",
@@ -518,10 +518,10 @@
     "Loureiro": "Deportivo",
     "José Giménez": "Deportivo",
     "Quagliata": "Deportivo",
-    "Mario Soriano": "Deportivo",
     "Mella": "Deportivo",
-    "Marc Casadó": "Deportivo",
     "Amatucci": "Deportivo",
+    "Marc Casadó": "Deportivo",
+    "Mario Soriano": "Deportivo",
     "Nsongo": "Deportivo",
     "Aubameyang": "Deportivo",
     "Luismi Cruz": "Deportivo",
@@ -3532,23 +3532,6 @@
         "dazn": true
       }
     ],
-    "orel mangala": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
     "mario martin": [
       {
         "concepto": "Minutos Jugados",
@@ -3574,6 +3557,23 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "orel mangala": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "enes unal": [
@@ -4095,6 +4095,23 @@
         "dazn": true
       }
     ],
+    "boyomo": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
     "catena": [
       {
         "concepto": "Minutos Jugados",
@@ -4114,23 +4131,6 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "2",
-        "dazn": true
-      }
-    ],
-    "boyomo": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "3",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
         "dazn": true
       }
     ],
@@ -4188,28 +4188,6 @@
         "dazn": true
       }
     ],
-    "jon moncayola": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
     "aimar oroz": [
       {
         "concepto": "Minutos Jugados",
@@ -4240,6 +4218,28 @@
         "concepto": "Puntos DAZN",
         "puntos": "4",
         "dazn": true
+      }
+    ],
+    "jon moncayola": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "lucas torro": [
@@ -5842,23 +5842,6 @@
         "dazn": true
       }
     ],
-    "mario soriano": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "2",
-        "dazn": true
-      }
-    ],
     "mella": [
       {
         "concepto": "Minutos Jugados",
@@ -5886,23 +5869,6 @@
         "dazn": true
       }
     ],
-    "marc casado": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Asistencias de gol",
-        "puntos": "3",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "2",
-        "dazn": true
-      }
-    ],
     "amatucci": [
       {
         "concepto": "Minutos Jugados",
@@ -5927,6 +5893,40 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "marc casado": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "mario soriano": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
         "dazn": true
       }
     ],
