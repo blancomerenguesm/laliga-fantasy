@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:31:14",
+  "actualizado_en": "07/12 22:32:38",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -253,28 +253,30 @@
     "Juan Iglesias": 2,
     "Andrés Castrín": 0,
     "Kike Salas": 0,
-    "Gabriel Suazo": 6,
+    "Gabriel Suazo": 5,
     "Agoumé": 1,
-    "Rubén Vargas": 4,
+    "Rubén Vargas": 9,
     "Fofana": 4,
     "Giorgi Kochorashvili": 3,
     "Félix Correia": 5,
     "Lucas Stassin": 4,
     "Isaac Romero": 0,
     "Ejuke": 1,
-    "Alfonso Herrero": -1,
-    "Carlos Puga": -3,
-    "Diego Murillo": -1,
+    "Alfonso Herrero": -3,
+    "Carlos Puga": -5,
+    "Diego Murillo": -3,
     "Ángel Recio": -2,
-    "David Larrubia": 0,
-    "Cajuste": -2,
-    "Izan Merino": -1,
-    "Pablo Martínez": 0,
+    "David Larrubia": -1,
+    "Cajuste": -3,
+    "Izan Merino": -2,
+    "Pablo Martínez": -1,
     "Joaquín Muñoz": -1,
-    "Chupe": -2,
-    "Adrián Niño": 0,
+    "Chupe": -3,
+    "Adrián Niño": -1,
     "José Salinas": 0,
     "Ramón Enríquez": 0,
+    "Juan Cruz": 0,
+    "Dani Lorenzo": 0,
     "Gulácsi": 3,
     "Alex Freeman": 5,
     "Santiago Mouriño": 5,
@@ -581,6 +583,8 @@
     "Adrián Niño": "Málaga",
     "José Salinas": "Málaga",
     "Ramón Enríquez": "Málaga",
+    "Juan Cruz": "Málaga",
+    "Dani Lorenzo": "Málaga",
     "Gulácsi": "Villarreal",
     "Alex Freeman": "Villarreal",
     "Santiago Mouriño": "Villarreal",
@@ -6139,6 +6143,16 @@
         "concepto": "Goles",
         "puntos": "6",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-2",
+        "dazn": false
       }
     ],
     "agoume": [
@@ -6161,7 +6175,7 @@
     "ruben vargas": [
       {
         "concepto": "Goles",
-        "puntos": "4",
+        "puntos": "8",
         "dazn": false
       },
       {
@@ -6177,6 +6191,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -6263,7 +6282,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -6285,7 +6304,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -6307,7 +6326,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -6356,7 +6375,7 @@
     "david larrubia": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -6368,7 +6387,7 @@
     "cajuste": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -6380,7 +6399,7 @@
     "izan merino": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -6392,7 +6411,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -6426,7 +6445,7 @@
     "chupe": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -6438,7 +6457,7 @@
     "adrian nino": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
