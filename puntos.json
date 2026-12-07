@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 21:41:03",
+  "actualizado_en": "07/12 21:42:39",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -261,7 +261,7 @@
     "Félix Correia": 0,
     "Lucas Stassin": 4,
     "Alfonso Herrero": -2,
-    "Carlos Puga": -2,
+    "Carlos Puga": -1,
     "Diego Murillo": -1,
     "Ángel Recio": -3,
     "David Larrubia": -1,
@@ -6151,6 +6151,11 @@
     ],
     "carlos puga": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -6172,6 +6177,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
