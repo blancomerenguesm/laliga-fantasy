@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 21:50:55",
+  "actualizado_en": "07/12 21:52:46",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -254,14 +254,14 @@
     "Andrés Castrín": 0,
     "Kike Salas": -1,
     "Gabriel Suazo": 6,
-    "Agoumé": 1,
+    "Agoumé": 2,
     "Rubén Vargas": 2,
     "Fofana": 0,
     "Giorgi Kochorashvili": 2,
     "Félix Correia": 0,
     "Lucas Stassin": 4,
     "Alfonso Herrero": -2,
-    "Carlos Puga": -2,
+    "Carlos Puga": -3,
     "Diego Murillo": 0,
     "Ángel Recio": -3,
     "David Larrubia": -1,
@@ -6123,6 +6123,11 @@
     ],
     "agoume": [
       {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -6177,11 +6182,6 @@
       }
     ],
     "carlos puga": [
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
