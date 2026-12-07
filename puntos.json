@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 09:46:39",
+  "actualizado_en": "07/12 09:48:46",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -174,12 +174,12 @@
     "Buba Sangaré": -2,
     "Víctor Chust": 5,
     "Roy Revivo": 1,
+    "Germán Valera": 4,
     "Gonzalo Villar": 2,
     "Lucas Cepeda": 2,
     "Federico Redondo": 3,
-    "Javi Morcillo": 1,
-    "Germán Valera": 4,
     "Martim Neto": 2,
+    "Javi Morcillo": 1,
     "Fernando Niño": 2,
     "Lemar": 4,
     "Diangana": 3,
@@ -454,12 +454,12 @@
     "Buba Sangaré": "Elche",
     "Víctor Chust": "Elche",
     "Roy Revivo": "Elche",
+    "Germán Valera": "Elche",
     "Gonzalo Villar": "Elche",
     "Lucas Cepeda": "Elche",
     "Federico Redondo": "Elche",
-    "Javi Morcillo": "Elche",
-    "Germán Valera": "Elche",
     "Martim Neto": "Elche",
+    "Javi Morcillo": "Elche",
     "Fernando Niño": "Elche",
     "Lemar": "Elche",
     "Diangana": "Elche",
@@ -4486,6 +4486,38 @@
         "dazn": true
       }
     ],
+    "german valera": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
     "gonzalo villar": [
       {
         "concepto": "Minutos Jugados",
@@ -4542,6 +4574,23 @@
         "dazn": true
       }
     ],
+    "martim neto": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
     "javi morcillo": [
       {
         "concepto": "Minutos Jugados",
@@ -4561,55 +4610,6 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
-    "german valera": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Asistencias sin gol",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "2",
-        "dazn": true
-      }
-    ],
-    "martim neto": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
         "dazn": false
       },
       {
