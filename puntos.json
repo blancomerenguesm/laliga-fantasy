@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:42:45",
+  "actualizado_en": "07/12 22:44:51",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -251,7 +251,7 @@
     "Riki Rodríguez": 2,
     "Vlachodimos": 0,
     "Juan Iglesias": 2,
-    "Andrés Castrín": 1,
+    "Andrés Castrín": 2,
     "Kike Salas": 1,
     "Gabriel Suazo": 5,
     "Agoumé": 1,
@@ -262,7 +262,7 @@
     "Lucas Stassin": 4,
     "Isaac Romero": 0,
     "Ejuke": 5,
-    "Peque": 0,
+    "Peque": 4,
     "Robbie Ure": 0,
     "Alfonso Herrero": -3,
     "Carlos Puga": -4,
@@ -275,8 +275,8 @@
     "Joaquín Muñoz": -1,
     "Chupe": -3,
     "Adrián Niño": -1,
-    "José Salinas": 0,
-    "Ramón Enríquez": 0,
+    "José Salinas": -2,
+    "Ramón Enríquez": -1,
     "Juan Cruz": 0,
     "Dani Lorenzo": 0,
     "Juan Berrocal": 0,
@@ -6137,6 +6137,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "kike salas": [
@@ -6309,6 +6314,13 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "peque": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ],
@@ -6511,6 +6523,20 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "jose salinas": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "ramon enriquez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
