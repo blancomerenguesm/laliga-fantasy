@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 09:50:57",
+  "actualizado_en": "07/12 09:52:35",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -116,8 +116,8 @@
     "Sebastián Cáceres": -1,
     "Marcos Alonso": 0,
     "Sergio Carreira": -1,
-    "Antañón": 0,
     "Ilaix Moriba": 0,
+    "Antañón": 0,
     "Pablo Durán": 1,
     "Driouech": 2,
     "Javi Galán": -3,
@@ -204,15 +204,15 @@
     "Alemao": 2,
     "Ryan": 5,
     "Nacho Pérez": 1,
-    "Adrián de la Fuente": 9,
     "Aïssa Mandi": 2,
+    "Adrián de la Fuente": 9,
     "Marc Santos": 3,
     "Víctor García": -1,
-    "Requena": 2,
     "Olasagasti": 3,
+    "Requena": 2,
     "Thiago Fernández": 6,
-    "Iván Romero": 2,
     "Brugui": 2,
+    "Iván Romero": 2,
     "Etta Eyong": 8,
     "Ratkov": 2,
     "Paco Cortés": 1,
@@ -396,8 +396,8 @@
     "Sebastián Cáceres": "Celta",
     "Marcos Alonso": "Celta",
     "Sergio Carreira": "Celta",
-    "Antañón": "Celta",
     "Ilaix Moriba": "Celta",
+    "Antañón": "Celta",
     "Pablo Durán": "Celta",
     "Driouech": "Celta",
     "Javi Galán": "Celta",
@@ -484,15 +484,15 @@
     "Alemao": "Rayo",
     "Ryan": "Levante",
     "Nacho Pérez": "Levante",
-    "Adrián de la Fuente": "Levante",
     "Aïssa Mandi": "Levante",
+    "Adrián de la Fuente": "Levante",
     "Marc Santos": "Levante",
     "Víctor García": "Levante",
-    "Requena": "Levante",
     "Olasagasti": "Levante",
+    "Requena": "Levante",
     "Thiago Fernández": "Levante",
-    "Iván Romero": "Levante",
     "Brugui": "Levante",
+    "Iván Romero": "Levante",
     "Etta Eyong": "Levante",
     "Ratkov": "Levante",
     "Paco Cortés": "Levante",
@@ -3180,18 +3180,6 @@
         "dazn": false
       }
     ],
-    "antanon": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
     "ilaix moriba": [
       {
         "concepto": "Minutos Jugados",
@@ -3210,6 +3198,18 @@
       },
       {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "antanon": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
@@ -5116,6 +5116,33 @@
         "dazn": true
       }
     ],
+    "aissa mandi": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
     "adrian de la fuente": [
       {
         "concepto": "Minutos Jugados",
@@ -5155,33 +5182,6 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "4",
-        "dazn": true
-      }
-    ],
-    "aissa mandi": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
         "dazn": true
       }
     ],
@@ -5239,23 +5239,6 @@
         "dazn": false
       }
     ],
-    "requena": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
     "olasagasti": [
       {
         "concepto": "Minutos Jugados",
@@ -5288,6 +5271,23 @@
         "dazn": true
       }
     ],
+    "requena": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "thiago fernandez": [
       {
         "concepto": "Minutos Jugados",
@@ -5310,6 +5310,23 @@
         "dazn": true
       }
     ],
+    "brugui": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
     "ivan romero": [
       {
         "concepto": "Minutos Jugados",
@@ -5329,23 +5346,6 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "2",
-        "dazn": true
-      }
-    ],
-    "brugui": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
         "dazn": true
       }
     ],
