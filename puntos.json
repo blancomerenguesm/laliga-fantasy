@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 21:24:42",
+  "actualizado_en": "07/12 21:26:55",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -257,7 +257,7 @@
     "Agoumé": 0,
     "Rubén Vargas": 4,
     "Fofana": 0,
-    "Giorgi Kochorashvili": 0,
+    "Giorgi Kochorashvili": 1,
     "Félix Correia": 0,
     "Lucas Stassin": 4,
     "Alfonso Herrero": 0,
@@ -6096,6 +6096,13 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "giorgi kochorashvili": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
