@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:40:55",
+  "actualizado_en": "07/12 22:42:45",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -251,7 +251,7 @@
     "Riki Rodríguez": 2,
     "Vlachodimos": 0,
     "Juan Iglesias": 2,
-    "Andrés Castrín": 0,
+    "Andrés Castrín": 1,
     "Kike Salas": 1,
     "Gabriel Suazo": 5,
     "Agoumé": 1,
@@ -279,6 +279,7 @@
     "Ramón Enríquez": 0,
     "Juan Cruz": 0,
     "Dani Lorenzo": 0,
+    "Juan Berrocal": 0,
     "Gulácsi": 3,
     "Alex Freeman": 5,
     "Santiago Mouriño": 5,
@@ -589,6 +590,7 @@
     "Ramón Enríquez": "Málaga",
     "Juan Cruz": "Málaga",
     "Dani Lorenzo": "Málaga",
+    "Juan Berrocal": "Málaga",
     "Gulácsi": "Villarreal",
     "Alex Freeman": "Villarreal",
     "Santiago Mouriño": "Villarreal",
@@ -6127,6 +6129,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "andres castrin": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
