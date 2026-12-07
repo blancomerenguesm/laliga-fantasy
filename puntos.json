@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:22:39",
+  "actualizado_en": "07/12 22:24:44",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -261,7 +261,7 @@
     "Félix Correia": 5,
     "Lucas Stassin": 4,
     "Alfonso Herrero": -1,
-    "Carlos Puga": -2,
+    "Carlos Puga": -3,
     "Diego Murillo": -2,
     "Ángel Recio": -2,
     "David Larrubia": 0,
@@ -6263,6 +6263,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
