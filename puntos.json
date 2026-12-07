@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 10:22:43",
+  "actualizado_en": "07/12 10:24:35",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -98,9 +98,9 @@
     "Eric García": 9,
     "Cubarsí": 5,
     "Joao Cancelo": 6,
-    "Gavi": 10,
-    "Fermín López": 8,
     "Rodri Hernández": 9,
+    "Fermín López": 8,
+    "Gavi": 10,
     "Adeyemi": 11,
     "Gabriel Jesús": 2,
     "Gordon": 11,
@@ -378,9 +378,9 @@
     "Eric García": "Barcelona",
     "Cubarsí": "Barcelona",
     "Joao Cancelo": "Barcelona",
-    "Gavi": "Barcelona",
-    "Fermín López": "Barcelona",
     "Rodri Hernández": "Barcelona",
+    "Fermín López": "Barcelona",
+    "Gavi": "Barcelona",
     "Adeyemi": "Barcelona",
     "Gabriel Jesús": "Barcelona",
     "Gordon": "Barcelona",
@@ -2814,19 +2814,24 @@
         "dazn": true
       }
     ],
-    "gavi": [
+    "rodri hernandez": [
       {
         "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       },
       {
-        "concepto": "Goles",
-        "puntos": "5",
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       },
       {
-        "concepto": "Tiros a puerta",
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
@@ -2868,24 +2873,19 @@
         "dazn": true
       }
     ],
-    "rodri hernandez": [
+    "gavi": [
       {
         "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       },
       {
-        "concepto": "Goles en contra",
-        "puntos": "2",
+        "concepto": "Goles",
+        "puntos": "5",
         "dazn": false
       },
       {
-        "concepto": "Balones recuperados",
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       },
