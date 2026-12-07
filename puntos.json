@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 23:01:19",
+  "actualizado_en": "07/12 23:02:53",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -249,20 +249,20 @@
     "Yeremay": 0,
     "Ximo Navarro": 1,
     "Riki Rodríguez": 2,
-    "Vlachodimos": 2,
-    "Juan Iglesias": 4,
-    "Andrés Castrín": 5,
-    "Kike Salas": 7,
-    "Gabriel Suazo": 7,
-    "Agoumé": 3,
-    "Rubén Vargas": 11,
-    "Fofana": 6,
-    "Giorgi Kochorashvili": 5,
-    "Félix Correia": 7,
-    "Lucas Stassin": 6,
-    "Isaac Romero": 5,
-    "Ejuke": 9,
-    "Peque": 5,
+    "Vlachodimos": 4,
+    "Juan Iglesias": 7,
+    "Andrés Castrín": 7,
+    "Kike Salas": 11,
+    "Gabriel Suazo": 11,
+    "Agoumé": 5,
+    "Rubén Vargas": 15,
+    "Fofana": 9,
+    "Giorgi Kochorashvili": 8,
+    "Félix Correia": 11,
+    "Lucas Stassin": 9,
+    "Isaac Romero": 7,
+    "Ejuke": 13,
+    "Peque": 8,
     "Robbie Ure": 1,
     "Sangante": 1,
     "Alfonso Herrero": -3,
@@ -273,13 +273,13 @@
     "Cajuste": -1,
     "Izan Merino": 0,
     "Pablo Martínez": 0,
-    "Joaquín Muñoz": 0,
+    "Joaquín Muñoz": 1,
     "Chupe": -2,
-    "Adrián Niño": 0,
+    "Adrián Niño": 1,
     "José Salinas": -1,
     "Ramón Enríquez": 0,
     "Juan Cruz": 0,
-    "Dani Lorenzo": 0,
+    "Dani Lorenzo": 1,
     "Juan Berrocal": -1,
     "Gulácsi": 3,
     "Alex Freeman": 5,
@@ -6120,6 +6120,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "juan iglesias": [
@@ -6142,6 +6147,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "andres castrin": [
@@ -6159,6 +6169,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "kike salas": [
@@ -6196,6 +6211,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "gabriel suazo": [
@@ -6218,6 +6238,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "agoume": [
@@ -6240,6 +6265,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "ruben vargas": [
@@ -6277,6 +6307,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "fofana": [
@@ -6294,6 +6329,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "giorgi kochorashvili": [
@@ -6326,6 +6366,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "felix correia": [
@@ -6358,6 +6403,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "lucas stassin": [
@@ -6375,6 +6425,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "isaac romero": [
@@ -6387,6 +6442,11 @@
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "ejuke": [
@@ -6409,6 +6469,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "peque": [
@@ -6421,6 +6486,11 @@
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "robbie ure": [
