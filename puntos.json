@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:24:44",
+  "actualizado_en": "07/12 22:26:41",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -262,7 +262,7 @@
     "Lucas Stassin": 4,
     "Alfonso Herrero": -1,
     "Carlos Puga": -3,
-    "Diego Murillo": -2,
+    "Diego Murillo": -1,
     "Ángel Recio": -2,
     "David Larrubia": 0,
     "Cajuste": -2,
@@ -270,7 +270,7 @@
     "Pablo Martínez": -1,
     "Joaquín Muñoz": -1,
     "Chupe": -2,
-    "Adrián Niño": -1,
+    "Adrián Niño": 0,
     "José Salinas": 0,
     "Ramón Enríquez": 0,
     "Gulácsi": 3,
@@ -6279,7 +6279,7 @@
     "diego murillo": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -6401,6 +6401,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
