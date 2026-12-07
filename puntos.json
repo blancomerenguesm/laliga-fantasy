@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 21:12:40",
+  "actualizado_en": "07/12 21:14:44",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -255,11 +255,11 @@
     "Kike Salas": 0,
     "Gabriel Suazo": 0,
     "Agoumé": 0,
-    "Rubén Vargas": 0,
+    "Rubén Vargas": 4,
     "Fofana": 0,
     "Giorgi Kochorashvili": 0,
     "Félix Correia": 0,
-    "Lucas Stassin": 0,
+    "Lucas Stassin": 4,
     "Alfonso Herrero": 0,
     "Carlos Puga": 0,
     "Diego Murillo": 0,
@@ -6083,6 +6083,25 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "ruben vargas": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "lucas stassin": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "gulacsi": [
