@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:26:41",
+  "actualizado_en": "07/12 22:28:46",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -249,17 +249,19 @@
     "Yeremay": 0,
     "Ximo Navarro": 1,
     "Riki Rodríguez": 2,
-    "Vlachodimos": 0,
+    "Vlachodimos": 2,
     "Juan Iglesias": 2,
     "Andrés Castrín": 0,
     "Kike Salas": 0,
     "Gabriel Suazo": 6,
     "Agoumé": 1,
     "Rubén Vargas": 4,
-    "Fofana": 5,
+    "Fofana": 4,
     "Giorgi Kochorashvili": 2,
     "Félix Correia": 5,
     "Lucas Stassin": 4,
+    "Isaac Romero": 0,
+    "Ejuke": 0,
     "Alfonso Herrero": -1,
     "Carlos Puga": -3,
     "Diego Murillo": -1,
@@ -267,7 +269,7 @@
     "David Larrubia": 0,
     "Cajuste": -2,
     "Izan Merino": -1,
-    "Pablo Martínez": -1,
+    "Pablo Martínez": 0,
     "Joaquín Muñoz": -1,
     "Chupe": -2,
     "Adrián Niño": 0,
@@ -564,6 +566,8 @@
     "Giorgi Kochorashvili": "Sevilla",
     "Félix Correia": "Sevilla",
     "Lucas Stassin": "Sevilla",
+    "Isaac Romero": "Sevilla",
+    "Ejuke": "Sevilla",
     "Alfonso Herrero": "Málaga",
     "Carlos Puga": "Málaga",
     "Diego Murillo": "Málaga",
@@ -6089,6 +6093,18 @@
         "dazn": true
       }
     ],
+    "vlachodimos": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "juan iglesias": [
       {
         "concepto": "Asistencias de gol",
@@ -6178,6 +6194,11 @@
       {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -6363,7 +6384,22 @@
     ],
     "pablo martinez": [
       {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
