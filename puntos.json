@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 09:34:50",
+  "actualizado_en": "07/12 09:36:46",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -192,8 +192,8 @@
     "Adrià Pedrosa": 4,
     "Jorge de Frutos": 15,
     "Pedro Díaz": 5,
-    "Isi Palazón": 7,
     "Bouaré": 5,
+    "Isi Palazón": 7,
     "Álvaro García": 13,
     "Unai López": 8,
     "Pathé Ciss": 8,
@@ -472,8 +472,8 @@
     "Adrià Pedrosa": "Rayo",
     "Jorge de Frutos": "Rayo",
     "Pedro Díaz": "Rayo",
-    "Isi Palazón": "Rayo",
     "Bouaré": "Rayo",
+    "Isi Palazón": "Rayo",
     "Álvaro García": "Rayo",
     "Unai López": "Rayo",
     "Pathé Ciss": "Rayo",
@@ -4887,28 +4887,6 @@
         "dazn": true
       }
     ],
-    "isi palazon": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Asistencias sin gol",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones al área",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "2",
-        "dazn": true
-      }
-    ],
     "bouare": [
       {
         "concepto": "Minutos Jugados",
@@ -4928,6 +4906,28 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "isi palazon": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones al área",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
         "dazn": true
       }
     ],
