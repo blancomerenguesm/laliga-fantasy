@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:46:42",
+  "actualizado_en": "07/12 22:48:45",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -257,7 +257,7 @@
     "Agoumé": 1,
     "Rubén Vargas": 9,
     "Fofana": 4,
-    "Giorgi Kochorashvili": 3,
+    "Giorgi Kochorashvili": 4,
     "Félix Correia": 5,
     "Lucas Stassin": 4,
     "Isaac Romero": 0,
@@ -6254,7 +6254,7 @@
     "giorgi kochorashvili": [
       {
         "concepto": "Balones al área",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       },
       {
