@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 09:38:40",
+  "actualizado_en": "07/12 09:40:55",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -23,11 +23,11 @@
     "Cucurella": 6,
     "Fede Valverde": 5,
     "Camavinga": 3,
-    "Arda Güler": 5,
     "Bellingham": 4,
     "Tchouaméni": -1,
-    "Vinícius Júnior": 4,
+    "Arda Güler": 5,
     "Diomande": 6,
+    "Vinícius Júnior": 4,
     "Mbappé": 1,
     "Dumfries": 2,
     "Carlos Espí": 2,
@@ -266,12 +266,12 @@
     "Sergi Cardona": 1,
     "Alex Remiro": 4,
     "Jon Aramburu": 5,
-    "Jon Martín": 1,
     "Zubeldia": 0,
+    "Jon Martín": 1,
     "Sergio Gómez": 3,
     "Pablo Marín": 3,
-    "Beñat Turrientes": 1,
     "Sucic": 8,
+    "Beñat Turrientes": 1,
     "Gorrotxategi": 3,
     "Oyarzabal": 6,
     "Guedes": 0,
@@ -303,11 +303,11 @@
     "Cucurella": "Club Real Madrid",
     "Fede Valverde": "Club Real Madrid",
     "Camavinga": "Club Real Madrid",
-    "Arda Güler": "Club Real Madrid",
     "Bellingham": "Club Real Madrid",
     "Tchouaméni": "Club Real Madrid",
-    "Vinícius Júnior": "Club Real Madrid",
+    "Arda Güler": "Club Real Madrid",
     "Diomande": "Club Real Madrid",
+    "Vinícius Júnior": "Club Real Madrid",
     "Mbappé": "Club Real Madrid",
     "Dumfries": "Club Real Madrid",
     "Carlos Espí": "Club Real Madrid",
@@ -546,12 +546,12 @@
     "Sergi Cardona": "Villarreal",
     "Alex Remiro": "Real Sociedad",
     "Jon Aramburu": "Real Sociedad",
-    "Jon Martín": "Real Sociedad",
     "Zubeldia": "Real Sociedad",
+    "Jon Martín": "Real Sociedad",
     "Sergio Gómez": "Real Sociedad",
     "Pablo Marín": "Real Sociedad",
-    "Beñat Turrientes": "Real Sociedad",
     "Sucic": "Real Sociedad",
+    "Beñat Turrientes": "Real Sociedad",
     "Gorrotxategi": "Real Sociedad",
     "Oyarzabal": "Real Sociedad",
     "Guedes": "Real Sociedad",
@@ -994,33 +994,6 @@
         "dazn": true
       }
     ],
-    "arda guler": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones al área",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Regates",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "2",
-        "dazn": true
-      }
-    ],
     "bellingham": [
       {
         "concepto": "Minutos Jugados",
@@ -1060,10 +1033,15 @@
         "dazn": true
       }
     ],
-    "vinicius junior": [
+    "arda guler": [
       {
         "concepto": "Minutos Jugados",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -1072,8 +1050,13 @@
         "dazn": false
       },
       {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Puntos DAZN",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": true
       }
     ],
@@ -1101,6 +1084,23 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "vinicius junior": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
         "dazn": true
       }
     ],
@@ -6393,18 +6393,6 @@
         "dazn": true
       }
     ],
-    "jon martin": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
     "zubeldia": [
       {
         "concepto": "Minutos Jugados",
@@ -6423,6 +6411,18 @@
       },
       {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "jon martin": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
@@ -6476,18 +6476,6 @@
         "dazn": true
       }
     ],
-    "benat turrientes": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
     "sucic": [
       {
         "concepto": "Minutos Jugados",
@@ -6508,6 +6496,18 @@
         "concepto": "Puntos DAZN",
         "puntos": "2",
         "dazn": true
+      }
+    ],
+    "benat turrientes": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "gorrotxategi": [
