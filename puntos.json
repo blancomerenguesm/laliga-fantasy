@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:52:40",
+  "actualizado_en": "07/12 22:54:57",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -251,13 +251,13 @@
     "Riki Rodríguez": 2,
     "Vlachodimos": 0,
     "Juan Iglesias": 2,
-    "Andrés Castrín": 2,
+    "Andrés Castrín": 3,
     "Kike Salas": 5,
     "Gabriel Suazo": 5,
     "Agoumé": 1,
     "Rubén Vargas": 9,
     "Fofana": 4,
-    "Giorgi Kochorashvili": 4,
+    "Giorgi Kochorashvili": 3,
     "Félix Correia": 5,
     "Lucas Stassin": 4,
     "Isaac Romero": 4,
@@ -6137,7 +6137,7 @@
     "andres castrin": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -6265,6 +6265,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
