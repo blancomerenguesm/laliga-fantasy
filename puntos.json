@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 21:18:42",
+  "actualizado_en": "07/12 21:21:00",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -252,7 +252,7 @@
     "Vlachodimos": 0,
     "Juan Iglesias": 0,
     "Andrés Castrín": 0,
-    "Kike Salas": 0,
+    "Kike Salas": -2,
     "Gabriel Suazo": 0,
     "Agoumé": 0,
     "Rubén Vargas": 4,
@@ -6083,6 +6083,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "kike salas": [
+      {
+        "concepto": "Goles propia puerta",
+        "puntos": "-2",
+        "dazn": false
       }
     ],
     "ruben vargas": [
