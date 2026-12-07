@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:16:42",
+  "actualizado_en": "07/12 22:18:46",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -255,22 +255,24 @@
     "Kike Salas": 0,
     "Gabriel Suazo": 6,
     "Agoumé": 1,
-    "Rubén Vargas": 3,
+    "Rubén Vargas": 4,
     "Fofana": 5,
     "Giorgi Kochorashvili": 3,
-    "Félix Correia": 4,
+    "Félix Correia": 5,
     "Lucas Stassin": 4,
     "Alfonso Herrero": -1,
     "Carlos Puga": -2,
-    "Diego Murillo": 0,
+    "Diego Murillo": -2,
     "Ángel Recio": -2,
-    "David Larrubia": -1,
+    "David Larrubia": 0,
     "Cajuste": -2,
     "Izan Merino": -1,
     "Pablo Martínez": -1,
     "Joaquín Muñoz": -1,
     "Chupe": -2,
     "Adrián Niño": -1,
+    "Ramón Enríquez": 0,
+    "José Salinas": 0,
     "Gulácsi": 3,
     "Alex Freeman": 5,
     "Santiago Mouriño": 5,
@@ -573,6 +575,8 @@
     "Joaquín Muñoz": "Málaga",
     "Chupe": "Málaga",
     "Adrián Niño": "Málaga",
+    "Ramón Enríquez": "Málaga",
+    "José Salinas": "Málaga",
     "Gulácsi": "Villarreal",
     "Alex Freeman": "Villarreal",
     "Santiago Mouriño": "Villarreal",
@@ -6150,6 +6154,11 @@
         "dazn": false
       },
       {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
@@ -6197,6 +6206,11 @@
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
@@ -6264,8 +6278,18 @@
         "dazn": false
       },
       {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -6300,6 +6324,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
