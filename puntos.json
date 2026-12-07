@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 21:48:38",
+  "actualizado_en": "07/12 21:50:55",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -254,21 +254,21 @@
     "Andrés Castrín": 0,
     "Kike Salas": -1,
     "Gabriel Suazo": 6,
-    "Agoumé": 0,
+    "Agoumé": 1,
     "Rubén Vargas": 2,
     "Fofana": 0,
     "Giorgi Kochorashvili": 2,
     "Félix Correia": 0,
     "Lucas Stassin": 4,
     "Alfonso Herrero": -2,
-    "Carlos Puga": -1,
-    "Diego Murillo": -1,
-    "Ángel Recio": -4,
+    "Carlos Puga": -2,
+    "Diego Murillo": 0,
+    "Ángel Recio": -3,
     "David Larrubia": -1,
     "Cajuste": -1,
     "Izan Merino": -1,
     "Pablo Martínez": -1,
-    "Joaquín Muñoz": -1,
+    "Joaquín Muñoz": -2,
     "Chupe": -1,
     "Adrián Niño": -1,
     "Gulácsi": 3,
@@ -6121,6 +6121,13 @@
         "dazn": false
       }
     ],
+    "agoume": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "ruben vargas": [
       {
         "concepto": "Goles",
@@ -6179,12 +6186,17 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "diego murillo": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -6194,6 +6206,11 @@
       }
     ],
     "angel recio": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
@@ -6241,6 +6258,11 @@
     "joaquin munoz": [
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
