@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 22:48:45",
+  "actualizado_en": "07/12 22:51:08",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -252,7 +252,7 @@
     "Vlachodimos": 0,
     "Juan Iglesias": 2,
     "Andrés Castrín": 2,
-    "Kike Salas": 1,
+    "Kike Salas": 5,
     "Gabriel Suazo": 5,
     "Agoumé": 1,
     "Rubén Vargas": 9,
@@ -260,27 +260,27 @@
     "Giorgi Kochorashvili": 4,
     "Félix Correia": 5,
     "Lucas Stassin": 4,
-    "Isaac Romero": 0,
+    "Isaac Romero": 4,
     "Ejuke": 8,
     "Peque": 4,
     "Robbie Ure": 0,
     "Sangante": 0,
-    "Alfonso Herrero": -3,
+    "Alfonso Herrero": -5,
     "Carlos Puga": -4,
-    "Diego Murillo": -3,
+    "Diego Murillo": -5,
     "Ángel Recio": -2,
-    "David Larrubia": -2,
+    "David Larrubia": -3,
     "Cajuste": -3,
     "Izan Merino": -2,
-    "Pablo Martínez": -1,
+    "Pablo Martínez": -2,
     "Joaquín Muñoz": -1,
-    "Chupe": -3,
-    "Adrián Niño": -1,
+    "Chupe": -4,
+    "Adrián Niño": -2,
     "José Salinas": -2,
     "Ramón Enríquez": -1,
-    "Juan Cruz": 0,
-    "Dani Lorenzo": 0,
-    "Juan Berrocal": 0,
+    "Juan Cruz": -1,
+    "Dani Lorenzo": -1,
+    "Juan Berrocal": -2,
     "Gulácsi": 3,
     "Alex Freeman": 5,
     "Santiago Mouriño": 5,
@@ -6148,8 +6148,13 @@
     ],
     "kike salas": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -6302,6 +6307,13 @@
         "dazn": false
       }
     ],
+    "isaac romero": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      }
+    ],
     "ejuke": [
       {
         "concepto": "Asistencias de gol",
@@ -6334,7 +6346,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-4",
+        "puntos": "-6",
         "dazn": false
       },
       {
@@ -6383,7 +6395,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-4",
+        "puntos": "-6",
         "dazn": false
       },
       {
@@ -6432,7 +6444,7 @@
     "david larrubia": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-3",
         "dazn": false
       },
       {
@@ -6473,7 +6485,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-3",
         "dazn": false
       },
       {
@@ -6507,7 +6519,7 @@
     "chupe": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-3",
         "dazn": false
       },
       {
@@ -6519,7 +6531,7 @@
     "adrian nino": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-3",
         "dazn": false
       },
       {
@@ -6539,6 +6551,27 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "juan cruz": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "dani lorenzo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "juan berrocal": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
