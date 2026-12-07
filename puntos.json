@@ -1,6 +1,6 @@
 {
   "jornada": "15",
-  "actualizado_en": "07/12 21:21:00",
+  "actualizado_en": "07/12 21:22:42",
   "jugadores": {
     "Unai Simón": 9,
     "Hugo Rincón": 3,
@@ -262,7 +262,7 @@
     "Lucas Stassin": 4,
     "Alfonso Herrero": 0,
     "Carlos Puga": 0,
-    "Diego Murillo": 0,
+    "Diego Murillo": 1,
     "Ángel Recio": 0,
     "David Larrubia": 0,
     "Cajuste": 0,
@@ -6107,6 +6107,13 @@
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "diego murillo": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
