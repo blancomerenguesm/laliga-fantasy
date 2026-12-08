@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 66,
+      "total": 60,
       "players": [
         {
           "n": "Audero",
@@ -429,7 +429,7 @@
         {
           "n": "Peque",
           "t": "Sevilla",
-          "p": 6,
+          "p": 0,
           "c": false
         }
       ],
