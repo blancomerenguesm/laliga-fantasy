@@ -44,7 +44,7 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 75,
+      "total": 76,
       "players": [
         {
           "n": "Alex Remiro",
@@ -71,9 +71,9 @@
           "c": false
         },
         {
-          "n": "Urko",
+          "n": "González de Zárate",
           "t": "Espanyol",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
