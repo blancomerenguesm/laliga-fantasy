@@ -44,7 +44,7 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 26,
+      "total": 56,
       "players": [
         {
           "n": "M. Dituro",
@@ -67,19 +67,19 @@
         {
           "n": "Kike Salas",
           "t": "Sevilla",
-          "p": "",
+          "p": 11,
           "c": false
         },
         {
           "n": "Marc Pubill",
           "t": "Atleti",
-          "p": "",
+          "p": 6,
           "c": false
         },
         {
           "n": "Isco",
           "t": "Betis",
-          "p": "",
+          "p": 12,
           "c": false
         },
         {
@@ -97,7 +97,7 @@
         {
           "n": "Adrián Niño",
           "t": "Málaga",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -124,12 +124,12 @@
     },
     {
       "manager": "Álex",
-      "total": 45,
+      "total": 72,
       "players": [
         {
           "n": "Oblak",
           "t": "Atleti",
-          "p": "",
+          "p": -2,
           "c": false
         },
         {
@@ -141,7 +141,7 @@
         {
           "n": "Arnau Martínez",
           "t": "Valencia",
-          "p": 1,
+          "p": 7,
           "c": false
         },
         {
@@ -159,7 +159,7 @@
         {
           "n": "Johnny Cardoso",
           "t": "Atleti",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -183,7 +183,7 @@
         {
           "n": "Félix Correia",
           "t": "Sevilla",
-          "p": "",
+          "p": 11,
           "c": true
         },
         {
@@ -204,7 +204,7 @@
     },
     {
       "manager": "Roy",
-      "total": 55,
+      "total": 87,
       "players": [
         {
           "n": "Gulácsi",
@@ -215,7 +215,7 @@
         {
           "n": "Juan Iglesias",
           "t": "Sevilla",
-          "p": "",
+          "p": 7,
           "c": false
         },
         {
@@ -245,7 +245,7 @@
         {
           "n": "Agoumé",
           "t": "Sevilla",
-          "p": "",
+          "p": 5,
           "c": false
         },
         {
@@ -263,7 +263,7 @@
         {
           "n": "Vargas",
           "t": "Sevilla",
-          "p": "",
+          "p": 15,
           "c": false
         },
         {
@@ -276,7 +276,7 @@
       "coach": {
         "n": "Luis García",
         "t": "Sevilla",
-        "p": ""
+        "p": 5
       },
       "historicPoints": 978,
       "debt": 5,
@@ -284,7 +284,7 @@
     },
     {
       "manager": "Humanes",
-      "total": 55,
+      "total": 67,
       "players": [
         {
           "n": "Ryan",
@@ -295,13 +295,13 @@
         {
           "n": "Gaya",
           "t": "Valencia",
-          "p": 0,
+          "p": 9,
           "c": false
         },
         {
           "n": "Puga",
           "t": "Málaga",
-          "p": "",
+          "p": -2,
           "c": false
         },
         {
@@ -356,7 +356,7 @@
       "coach": {
         "n": "Pellegrini",
         "t": "Betis",
-        "p": ""
+        "p": 5
       },
       "historicPoints": 900,
       "debt": 9.5,
@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 48,
+      "total": 69,
       "players": [
         {
           "n": "Audero",
@@ -375,7 +375,7 @@
         {
           "n": "Marc Bartra",
           "t": "Betis",
-          "p": "",
+          "p": -4,
           "c": false
         },
         {
@@ -399,7 +399,7 @@
         {
           "n": "Javier Guerra",
           "t": "Valencia",
-          "p": 4,
+          "p": 20,
           "c": false
         },
         {
@@ -417,7 +417,7 @@
         {
           "n": "Pepelu",
           "t": "Valencia",
-          "p": -1,
+          "p": 11,
           "c": false
         },
         {
@@ -436,7 +436,7 @@
       "coach": {
         "n": "Mourinho",
         "t": "Real Madrid",
-        "p": 5
+        "p": 2
       },
       "historicPoints": 889,
       "debt": 10.166666666666666,
@@ -444,7 +444,7 @@
     },
     {
       "manager": "Javi",
-      "total": 53,
+      "total": 71,
       "players": [
         {
           "n": "Herrera",
@@ -455,7 +455,7 @@
         {
           "n": "Boselli",
           "t": "Getafe",
-          "p": -2,
+          "p": -3,
           "c": false
         },
         {
@@ -467,7 +467,7 @@
         {
           "n": "Maffeo",
           "t": "Valencia",
-          "p": 1,
+          "p": 6,
           "c": false
         },
         {
@@ -479,7 +479,7 @@
         {
           "n": "Pablo Martínez",
           "t": "Málaga",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -503,7 +503,7 @@
         {
           "n": "Julián Álvarez",
           "t": "Atleti",
-          "p": "",
+          "p": 7,
           "c": true
         },
         {
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 45,
+      "total": 54,
       "players": [
         {
           "n": "Fortuño",
@@ -547,7 +547,7 @@
         {
           "n": "César Tárrega",
           "t": "Valencia",
-          "p": 2,
+          "p": 11,
           "c": false
         },
         {
@@ -604,7 +604,7 @@
     },
     {
       "manager": "Poty",
-      "total": 88,
+      "total": 100,
       "players": [
         {
           "n": "Joan García",
@@ -639,13 +639,13 @@
         {
           "n": "Fofana",
           "t": "Sevilla",
-          "p": "",
+          "p": 9,
           "c": false
         },
         {
           "n": "Kang-In Lee",
           "t": "Atleti",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
@@ -676,7 +676,7 @@
       "coach": {
         "n": "Simeone",
         "t": "Atleti",
-        "p": ""
+        "p": 0
       },
       "historicPoints": 859,
       "debt": 10.5,
@@ -684,7 +684,7 @@
     },
     {
       "manager": "Alberto",
-      "total": 32,
+      "total": 45,
       "players": [
         {
           "n": "Leo Román",
@@ -701,7 +701,7 @@
         {
           "n": "Gabriel Suazo",
           "t": "Sevilla",
-          "p": "",
+          "p": 11,
           "c": false
         },
         {
@@ -737,7 +737,7 @@
         {
           "n": "Ramón Terrats",
           "t": "Getafe",
-          "p": -1,
+          "p": 1,
           "c": false
         },
         {
