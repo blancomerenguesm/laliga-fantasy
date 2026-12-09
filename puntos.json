@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 20:26:41",
+  "actualizado_en": "09/12 20:28:47",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -162,7 +162,7 @@
     "Marcos Fernández": 1,
     "Emil Audero": 4,
     "Ratiu": -1,
-    "Lejeune": -1,
+    "Lejeune": -2,
     "Adrià Pedrosa": 2,
     "Unai López": 1,
     "Jorge de Frutos": 0,
@@ -171,9 +171,9 @@
     "Pathé Ciss": 1,
     "Bouaré": -1,
     "Sergio Camello": 1,
-    "Unai Simón": 3,
-    "Jesús Areso": 1,
-    "Johaneko": 0,
+    "Unai Simón": 5,
+    "Jesús Areso": 0,
+    "Johaneko": -1,
     "Aitor Paredes": 2,
     "Laporte": 0,
     "Ruiz de Galarreta": 0,
@@ -3902,6 +3902,11 @@
         "dazn": false
       },
       {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
@@ -4000,6 +4005,16 @@
     ],
     "unai simon": [
       {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Puntos DAZN",
         "puntos": "3",
         "dazn": true
@@ -4007,9 +4022,21 @@
     ],
     "jesus areso": [
       {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "johaneko": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "aitor paredes": [
