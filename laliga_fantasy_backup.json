@@ -44,7 +44,7 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 76,
+      "total": 72,
       "players": [
         {
           "n": "Alex Remiro",
@@ -67,7 +67,7 @@
         {
           "n": "Lejeune",
           "t": "Rayo",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
@@ -79,7 +79,7 @@
         {
           "n": "Peio Canales",
           "t": "Athletic",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
@@ -124,7 +124,7 @@
     },
     {
       "manager": "Álex",
-      "total": 83,
+      "total": 77,
       "players": [
         {
           "n": "Radu",
@@ -159,7 +159,7 @@
         {
           "n": "Álvaro García",
           "t": "Rayo",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
@@ -189,7 +189,7 @@
         {
           "n": "Jorge de Frutos",
           "t": "Rayo",
-          "p": 2,
+          "p": "",
           "c": false
         }
       ],
@@ -204,7 +204,7 @@
     },
     {
       "manager": "Roy",
-      "total": 61,
+      "total": 57,
       "players": [
         {
           "n": "Alfonso Herrero",
@@ -215,7 +215,7 @@
         {
           "n": "Adrià Pedrosa",
           "t": "Rayo",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
@@ -231,7 +231,7 @@
           "c": false
         },
         {
-          "n": "Romero",
+          "n": "Cristian Romero",
           "t": "Atleti",
           "p": 12,
           "c": false
@@ -364,12 +364,12 @@
     },
     {
       "manager": "Farma",
-      "total": 60,
+      "total": 49,
       "players": [
         {
           "n": "Audero",
           "t": "Rayo",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
@@ -387,13 +387,13 @@
         {
           "n": "Yeray Álvarez",
           "t": "Athletic",
-          "p": 3,
+          "p": "",
           "c": false
         },
         {
           "n": "Sadick",
           "t": "Rayo",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
@@ -411,7 +411,7 @@
         {
           "n": "Gerenabarrena",
           "t": "Athletic",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 43,
+      "total": 32,
       "players": [
         {
           "n": "Agirrezabala",
@@ -535,13 +535,13 @@
         {
           "n": "Aitor Paredes",
           "t": "Athletic",
-          "p": 3,
+          "p": "",
           "c": false
         },
         {
           "n": "Yuri Berchiche",
           "t": "Athletic",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
@@ -559,7 +559,7 @@
         {
           "n": "Unai López",
           "t": "Rayo",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
@@ -604,7 +604,7 @@
     },
     {
       "manager": "Poty",
-      "total": 56,
+      "total": 53,
       "players": [
         {
           "n": "Matías Dituro",
@@ -639,7 +639,7 @@
         {
           "n": "Pathé Ciss",
           "t": "Rayo",
-          "p": 3,
+          "p": "",
           "c": false
         },
         {
