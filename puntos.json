@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:36:42",
+  "actualizado_en": "09/12 21:38:53",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -161,37 +161,37 @@
     "Roger Hinojo": 0,
     "Marcos Fernández": 1,
     "Emil Audero": 4,
-    "Ratiu": -3,
-    "Lejeune": -3,
-    "Adrià Pedrosa": 1,
-    "Unai López": 3,
-    "Jorge de Frutos": 0,
-    "Isi Palazón": -3,
-    "Álvaro García": 2,
-    "Pathé Ciss": 2,
-    "Bouaré": -2,
-    "Sergio Camello": 1,
-    "Fran Pérez": 0,
-    "Pedro Díaz": 1,
-    "Tsitaishvili": 0,
+    "Ratiu": -2,
+    "Lejeune": -1,
+    "Adrià Pedrosa": 3,
+    "Unai López": 5,
+    "Jorge de Frutos": 2,
+    "Isi Palazón": -1,
+    "Álvaro García": 4,
+    "Pathé Ciss": 4,
+    "Bouaré": 0,
+    "Sergio Camello": 3,
+    "Fran Pérez": 1,
+    "Pedro Díaz": 2,
+    "Tsitaishvili": 1,
     "Balliu": 3,
-    "Randy Nteka": 0,
-    "Unai Simón": 8,
-    "Jesús Areso": -1,
-    "Johaneko": -1,
-    "Aitor Paredes": 2,
-    "Laporte": 6,
-    "Álex Berenguer": 6,
-    "Sancet": 9,
-    "Robert Navarro": 1,
-    "Ruiz de Galarreta": 4,
-    "Gerenabarrena": 6,
-    "Williams": 4,
-    "Nico Williams": 0,
-    "Beñat Prados": 1,
-    "Rego": 4,
-    "Mikel Jauregizar": 0,
-    "Nico Serrano": 0,
+    "Randy Nteka": 1,
+    "Unai Simón": 14,
+    "Jesús Areso": 4,
+    "Johaneko": 4,
+    "Aitor Paredes": 7,
+    "Laporte": 11,
+    "Álex Berenguer": 13,
+    "Sancet": 10,
+    "Robert Navarro": 5,
+    "Ruiz de Galarreta": 8,
+    "Gerenabarrena": 10,
+    "Williams": 7,
+    "Nico Williams": 1,
+    "Beñat Prados": 2,
+    "Rego": 5,
+    "Mikel Jauregizar": 1,
+    "Nico Serrano": 5,
     "Álvaro Valles": 4,
     "Héctor Bellerín": 5,
     "Diego Llorente": 2,
@@ -3905,6 +3905,11 @@
     ],
     "ratiu": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
@@ -3932,6 +3937,11 @@
     ],
     "lejeune": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
@@ -3953,6 +3963,11 @@
       }
     ],
     "adria pedrosa": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
@@ -3986,6 +4001,11 @@
     ],
     "unai lopez": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
@@ -4018,6 +4038,11 @@
     ],
     "jorge de frutos": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -4045,6 +4070,11 @@
     ],
     "isi palazon": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -4056,6 +4086,11 @@
       }
     ],
     "alvaro garcia": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
@@ -4073,6 +4108,11 @@
       }
     ],
     "pathe ciss": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "2",
@@ -4101,12 +4141,22 @@
     ],
     "bouare": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
       }
     ],
     "sergio camello": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
@@ -4123,11 +4173,30 @@
         "dazn": true
       }
     ],
+    "fran perez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "pedro diaz": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "tsitaishvili": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "balliu": [
@@ -4142,10 +4211,27 @@
         "dazn": true
       }
     ],
+    "randy nteka": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "unai simon": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Paradas",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -4166,6 +4252,26 @@
     ],
     "jesus areso": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
@@ -4178,6 +4284,16 @@
     ],
     "johaneko": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -4185,8 +4301,18 @@
     ],
     "aitor paredes": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -4202,12 +4328,32 @@
     ],
     "laporte": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles",
         "puntos": "6",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       }
     ],
     "alex berenguer": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
@@ -4216,6 +4362,11 @@
       {
         "concepto": "Balones al área",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -4230,6 +4381,11 @@
       }
     ],
     "sancet": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "5",
@@ -4248,6 +4404,16 @@
     ],
     "robert navarro": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -4265,8 +4431,18 @@
     ],
     "ruiz de galarreta": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -4277,8 +4453,18 @@
     ],
     "gerenabarrena": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -4299,8 +4485,18 @@
     ],
     "williams": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -4309,7 +4505,19 @@
         "dazn": true
       }
     ],
+    "nico williams": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "benat prados": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
@@ -4317,6 +4525,35 @@
       }
     ],
     "rego": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "mikel jauregizar": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "nico serrano": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
