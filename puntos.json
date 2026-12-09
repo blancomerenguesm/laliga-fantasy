@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 20:34:40",
+  "actualizado_en": "09/12 20:36:48",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -162,7 +162,7 @@
     "Marcos Fernández": 1,
     "Emil Audero": 4,
     "Ratiu": -1,
-    "Lejeune": -2,
+    "Lejeune": -1,
     "Adrià Pedrosa": 3,
     "Unai López": 1,
     "Jorge de Frutos": 0,
@@ -3896,6 +3896,11 @@
       }
     ],
     "lejeune": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
