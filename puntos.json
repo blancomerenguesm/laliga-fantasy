@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 20:36:48",
+  "actualizado_en": "09/12 20:38:52",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -162,7 +162,7 @@
     "Marcos Fernández": 1,
     "Emil Audero": 4,
     "Ratiu": -1,
-    "Lejeune": -1,
+    "Lejeune": 0,
     "Adrià Pedrosa": 3,
     "Unai López": 1,
     "Jorge de Frutos": 0,
@@ -179,7 +179,7 @@
     "Ruiz de Galarreta": 0,
     "Álex Berenguer": 2,
     "Sancet": 9,
-    "Robert Navarro": 1,
+    "Robert Navarro": 0,
     "Gerenabarrena": 6,
     "Williams": 4,
     "Álvaro Valles": 4,
@@ -3907,11 +3907,6 @@
         "dazn": false
       },
       {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
@@ -4086,6 +4081,11 @@
       }
     ],
     "robert navarro": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Puntos DAZN",
         "puntos": "1",
