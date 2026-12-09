@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 20:18:50",
+  "actualizado_en": "09/12 20:21:08",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -164,7 +164,7 @@
     "Ratiu": 0,
     "Lejeune": 1,
     "Adrià Pedrosa": 4,
-    "Unai López": 3,
+    "Unai López": 2,
     "Jorge de Frutos": 1,
     "Isi Palazón": 0,
     "Álvaro García": 3,
@@ -3903,6 +3903,11 @@
       }
     ],
     "unai lopez": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Puntos DAZN",
         "puntos": "3",
