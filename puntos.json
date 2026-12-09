@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:18:43",
+  "actualizado_en": "09/12 21:21:02",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -161,23 +161,24 @@
     "Roger Hinojo": 0,
     "Marcos Fernández": 1,
     "Emil Audero": 4,
-    "Ratiu": 0,
-    "Lejeune": -1,
-    "Adrià Pedrosa": 4,
-    "Unai López": 4,
-    "Jorge de Frutos": 1,
-    "Isi Palazón": -1,
-    "Álvaro García": 3,
-    "Pathé Ciss": 4,
-    "Bouaré": -1,
-    "Sergio Camello": 1,
+    "Ratiu": -3,
+    "Lejeune": -3,
+    "Adrià Pedrosa": 2,
+    "Unai López": 3,
+    "Jorge de Frutos": 0,
+    "Isi Palazón": -2,
+    "Álvaro García": 2,
+    "Pathé Ciss": 3,
+    "Bouaré": -2,
+    "Sergio Camello": 0,
+    "Fran Pérez": 0,
     "Tsitaishvili": 0,
     "Unai Simón": 7,
     "Jesús Areso": -1,
     "Johaneko": -1,
     "Aitor Paredes": 2,
-    "Laporte": 0,
-    "Álex Berenguer": 3,
+    "Laporte": 6,
+    "Álex Berenguer": 6,
     "Sancet": 9,
     "Robert Navarro": 1,
     "Ruiz de Galarreta": 4,
@@ -484,6 +485,7 @@
     "Pathé Ciss": "Rayo",
     "Bouaré": "Rayo",
     "Sergio Camello": "Rayo",
+    "Fran Pérez": "Rayo",
     "Tsitaishvili": "Rayo",
     "Unai Simón": "Vallecano Athletic Club",
     "Jesús Areso": "Vallecano Athletic Club",
@@ -3901,7 +3903,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -3916,7 +3918,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -3928,7 +3930,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -3955,7 +3957,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -3982,7 +3984,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -4009,7 +4011,7 @@
     "jorge de frutos": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -4036,14 +4038,14 @@
     "isi palazon": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
     "alvaro garcia": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -4065,7 +4067,7 @@
       },
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -4082,14 +4084,14 @@
     "bouare": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
     "sergio camello": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -4151,7 +4153,19 @@
         "dazn": true
       }
     ],
+    "laporte": [
+      {
+        "concepto": "Goles",
+        "puntos": "6",
+        "dazn": false
+      }
+    ],
     "alex berenguer": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
       {
         "concepto": "Balones al área",
         "puntos": "2",
