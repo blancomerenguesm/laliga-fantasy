@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:52:50",
+  "actualizado_en": "09/12 21:54:43",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -186,7 +186,7 @@
     "Robert Navarro": 5,
     "Ruiz de Galarreta": 10,
     "Gerenabarrena": 12,
-    "Williams": 8,
+    "Williams": 9,
     "Nico Williams": 2,
     "Beñat Prados": 3,
     "Rego": 8,
@@ -4521,7 +4521,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": true
       }
     ],
