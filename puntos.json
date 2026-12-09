@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 20:52:46",
+  "actualizado_en": "09/12 20:55:01",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -163,11 +163,11 @@
     "Emil Audero": 4,
     "Ratiu": -1,
     "Lejeune": 0,
-    "Adrià Pedrosa": 3,
+    "Adrià Pedrosa": 2,
     "Unai López": 1,
     "Jorge de Frutos": 0,
     "Isi Palazón": -1,
-    "Álvaro García": 3,
+    "Álvaro García": 2,
     "Pathé Ciss": 1,
     "Bouaré": -1,
     "Sergio Camello": 1,
@@ -3929,6 +3929,11 @@
         "dazn": false
       },
       {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Puntos DAZN",
         "puntos": "3",
         "dazn": true
@@ -3971,6 +3976,11 @@
       }
     ],
     "alvaro garcia": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Puntos DAZN",
         "puntos": "3",
