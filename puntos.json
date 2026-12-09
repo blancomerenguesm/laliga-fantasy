@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:24:44",
+  "actualizado_en": "09/12 21:26:53",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -173,6 +173,8 @@
     "Sergio Camello": 1,
     "Fran Pérez": 0,
     "Tsitaishvili": 0,
+    "Balliu": 3,
+    "Randy Nteka": 0,
     "Unai Simón": 7,
     "Jesús Areso": -1,
     "Johaneko": -1,
@@ -188,6 +190,7 @@
     "Beñat Prados": 0,
     "Rego": 4,
     "Mikel Jauregizar": 0,
+    "Nico Serrano": 0,
     "Álvaro Valles": 4,
     "Héctor Bellerín": 5,
     "Diego Llorente": 2,
@@ -487,6 +490,8 @@
     "Sergio Camello": "Rayo",
     "Fran Pérez": "Rayo",
     "Tsitaishvili": "Rayo",
+    "Balliu": "Rayo",
+    "Randy Nteka": "Rayo",
     "Unai Simón": "Vallecano Athletic Club",
     "Jesús Areso": "Vallecano Athletic Club",
     "Johaneko": "Vallecano Athletic Club",
@@ -502,6 +507,7 @@
     "Beñat Prados": "Vallecano Athletic Club",
     "Rego": "Vallecano Athletic Club",
     "Mikel Jauregizar": "Vallecano Athletic Club",
+    "Nico Serrano": "Vallecano Athletic Club",
     "Álvaro Valles": "Betis",
     "Héctor Bellerín": "Betis",
     "Diego Llorente": "Betis",
@@ -4096,6 +4102,18 @@
       },
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "balliu": [
+      {
+        "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
       },
