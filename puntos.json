@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 20:16:45",
+  "actualizado_en": "09/12 20:18:50",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -178,7 +178,7 @@
     "Laporte": 0,
     "Ruiz de Galarreta": 0,
     "Álex Berenguer": 2,
-    "Sancet": 0,
+    "Sancet": 4,
     "Robert Navarro": 1,
     "Gerenabarrena": 6,
     "Williams": 1,
@@ -628,8 +628,8 @@
     "Sevilla": 2,
     "Málaga": 2,
     "Espanyol": 2,
-    "Rayo": 2,
-    "Vallecano Athletic Club": 2,
+    "Rayo": 0,
+    "Vallecano Athletic Club": 5,
     "Betis": 5,
     "Osasuna": 0,
     "Real Madrid": 5,
@@ -3963,6 +3963,18 @@
         "concepto": "Puntos DAZN",
         "puntos": "2",
         "dazn": true
+      }
+    ],
+    "sancet": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "robert navarro": [
