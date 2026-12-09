@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 20:55:01",
+  "actualizado_en": "09/12 20:56:47",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -163,15 +163,15 @@
     "Emil Audero": 4,
     "Ratiu": -1,
     "Lejeune": 0,
-    "Adrià Pedrosa": 2,
-    "Unai López": 1,
-    "Jorge de Frutos": 0,
+    "Adrià Pedrosa": 3,
+    "Unai López": 2,
+    "Jorge de Frutos": 1,
     "Isi Palazón": -1,
-    "Álvaro García": 2,
+    "Álvaro García": 3,
     "Pathé Ciss": 1,
     "Bouaré": -1,
     "Sergio Camello": 1,
-    "Unai Simón": 5,
+    "Unai Simón": 6,
     "Jesús Areso": 0,
     "Johaneko": -1,
     "Aitor Paredes": 1,
@@ -179,7 +179,7 @@
     "Ruiz de Galarreta": 0,
     "Álex Berenguer": 2,
     "Sancet": 9,
-    "Robert Navarro": 0,
+    "Robert Navarro": 1,
     "Gerenabarrena": 6,
     "Williams": 4,
     "Álvaro Valles": 4,
@@ -3919,6 +3919,11 @@
         "dazn": false
       },
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -3951,6 +3956,11 @@
         "dazn": false
       },
       {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Puntos DAZN",
         "puntos": "3",
         "dazn": true
@@ -3960,6 +3970,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -3979,6 +3994,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -4021,7 +4041,7 @@
     "unai simon": [
       {
         "concepto": "Paradas",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -4091,6 +4111,11 @@
       }
     ],
     "robert navarro": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
