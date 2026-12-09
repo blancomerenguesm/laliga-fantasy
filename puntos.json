@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 20:06:53",
+  "actualizado_en": "09/12 20:08:40",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -163,7 +163,7 @@
     "Emil Audero": 4,
     "Ratiu": 0,
     "Lejeune": 1,
-    "Adrià Pedrosa": 3,
+    "Adrià Pedrosa": 4,
     "Unai López": 3,
     "Jorge de Frutos": 1,
     "Isi Palazón": 0,
@@ -3891,6 +3891,11 @@
       }
     ],
     "adria pedrosa": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Puntos DAZN",
         "puntos": "3",
