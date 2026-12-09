@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:34:51",
+  "actualizado_en": "09/12 21:36:42",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -188,7 +188,7 @@
     "Gerenabarrena": 6,
     "Williams": 4,
     "Nico Williams": 0,
-    "Beñat Prados": 0,
+    "Beñat Prados": 1,
     "Rego": 4,
     "Mikel Jauregizar": 0,
     "Nico Serrano": 0,
@@ -4307,6 +4307,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "benat prados": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "rego": [
