@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:06:43",
+  "actualizado_en": "09/12 21:08:50",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -165,7 +165,7 @@
     "Lejeune": -1,
     "Adrià Pedrosa": 3,
     "Unai López": 3,
-    "Jorge de Frutos": 1,
+    "Jorge de Frutos": 2,
     "Isi Palazón": -1,
     "Álvaro García": 3,
     "Pathé Ciss": 2,
@@ -176,7 +176,7 @@
     "Johaneko": -1,
     "Aitor Paredes": 1,
     "Laporte": 0,
-    "Álex Berenguer": 1,
+    "Álex Berenguer": 2,
     "Sancet": 9,
     "Robert Navarro": 1,
     "Ruiz de Galarreta": 0,
@@ -4009,6 +4009,11 @@
         "dazn": false
       },
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
@@ -4123,6 +4128,11 @@
       }
     ],
     "alex berenguer": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
