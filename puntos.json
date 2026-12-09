@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 20:04:40",
+  "actualizado_en": "09/12 20:06:53",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -160,6 +160,28 @@
     "Pere Milla": 1,
     "Roger Hinojo": 0,
     "Marcos Fernández": 1,
+    "Emil Audero": 4,
+    "Ratiu": 0,
+    "Lejeune": 1,
+    "Adrià Pedrosa": 3,
+    "Unai López": 3,
+    "Jorge de Frutos": 1,
+    "Isi Palazón": 0,
+    "Álvaro García": 3,
+    "Pathé Ciss": 2,
+    "Bouaré": 0,
+    "Sergio Camello": 2,
+    "Unai Simón": 3,
+    "Jesús Areso": 1,
+    "Johaneko": 0,
+    "Aitor Paredes": 2,
+    "Laporte": 0,
+    "Ruiz de Galarreta": 0,
+    "Álex Berenguer": 2,
+    "Sancet": 0,
+    "Robert Navarro": 1,
+    "Gerenabarrena": 1,
+    "Williams": 1,
     "Álvaro Valles": 4,
     "Héctor Bellerín": 5,
     "Diego Llorente": 2,
@@ -446,6 +468,28 @@
     "Pere Milla": "Espanyol",
     "Roger Hinojo": "Espanyol",
     "Marcos Fernández": "Espanyol",
+    "Emil Audero": "Rayo",
+    "Ratiu": "Rayo",
+    "Lejeune": "Rayo",
+    "Adrià Pedrosa": "Rayo",
+    "Unai López": "Rayo",
+    "Jorge de Frutos": "Rayo",
+    "Isi Palazón": "Rayo",
+    "Álvaro García": "Rayo",
+    "Pathé Ciss": "Rayo",
+    "Bouaré": "Rayo",
+    "Sergio Camello": "Rayo",
+    "Unai Simón": "Vallecano Athletic Club",
+    "Jesús Areso": "Vallecano Athletic Club",
+    "Johaneko": "Vallecano Athletic Club",
+    "Aitor Paredes": "Vallecano Athletic Club",
+    "Laporte": "Vallecano Athletic Club",
+    "Ruiz de Galarreta": "Vallecano Athletic Club",
+    "Álex Berenguer": "Vallecano Athletic Club",
+    "Sancet": "Vallecano Athletic Club",
+    "Robert Navarro": "Vallecano Athletic Club",
+    "Gerenabarrena": "Vallecano Athletic Club",
+    "Williams": "Vallecano Athletic Club",
     "Álvaro Valles": "Betis",
     "Héctor Bellerín": "Betis",
     "Diego Llorente": "Betis",
@@ -584,6 +628,8 @@
     "Sevilla": 2,
     "Málaga": 2,
     "Espanyol": 2,
+    "Rayo": 2,
+    "Vallecano Athletic Club": 2,
     "Betis": 5,
     "Osasuna": 0,
     "Real Madrid": 5,
@@ -3823,6 +3869,116 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      }
+    ],
+    "emil audero": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "lejeune": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "adria pedrosa": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "unai lopez": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "jorge de frutos": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "alvaro garcia": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "pathe ciss": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "sergio camello": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "unai simon": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
+    "jesus areso": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "aitor paredes": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "alex berenguer": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "robert navarro": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "gerenabarrena": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "williams": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "alvaro valles": [
