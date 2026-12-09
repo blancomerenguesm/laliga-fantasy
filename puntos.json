@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 20:24:50",
+  "actualizado_en": "09/12 20:26:41",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -161,16 +161,16 @@
     "Roger Hinojo": 0,
     "Marcos Fernández": 1,
     "Emil Audero": 4,
-    "Ratiu": 0,
-    "Lejeune": 1,
-    "Adrià Pedrosa": 4,
-    "Unai López": 2,
-    "Jorge de Frutos": 1,
-    "Isi Palazón": 0,
+    "Ratiu": -1,
+    "Lejeune": -1,
+    "Adrià Pedrosa": 2,
+    "Unai López": 1,
+    "Jorge de Frutos": 0,
+    "Isi Palazón": -1,
     "Álvaro García": 3,
-    "Pathé Ciss": 2,
-    "Bouaré": 0,
-    "Sergio Camello": 2,
+    "Pathé Ciss": 1,
+    "Bouaré": -1,
+    "Sergio Camello": 1,
     "Unai Simón": 3,
     "Jesús Areso": 1,
     "Johaneko": 0,
@@ -178,10 +178,10 @@
     "Laporte": 0,
     "Ruiz de Galarreta": 0,
     "Álex Berenguer": 2,
-    "Sancet": 4,
+    "Sancet": 9,
     "Robert Navarro": 1,
     "Gerenabarrena": 5,
-    "Williams": 1,
+    "Williams": 4,
     "Álvaro Valles": 4,
     "Héctor Bellerín": 5,
     "Diego Llorente": 2,
@@ -3883,7 +3883,24 @@
         "dazn": true
       }
     ],
+    "ratiu": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "lejeune": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Puntos DAZN",
         "puntos": "1",
@@ -3891,6 +3908,11 @@
       }
     ],
     "adria pedrosa": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -3904,6 +3926,11 @@
     ],
     "unai lopez": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
@@ -3916,9 +3943,21 @@
     ],
     "jorge de frutos": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "isi palazon": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "alvaro garcia": [
@@ -3930,12 +3969,29 @@
     ],
     "pathe ciss": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Puntos DAZN",
         "puntos": "2",
         "dazn": true
       }
     ],
+    "bouare": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "sergio camello": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Puntos DAZN",
         "puntos": "2",
@@ -3972,6 +4028,11 @@
     ],
     "sancet": [
       {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
@@ -4007,6 +4068,11 @@
       }
     ],
     "williams": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
       {
         "concepto": "Puntos DAZN",
         "puntos": "1",
