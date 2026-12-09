@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 20:22:42",
+  "actualizado_en": "09/12 20:24:50",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -180,7 +180,7 @@
     "Álex Berenguer": 2,
     "Sancet": 4,
     "Robert Navarro": 1,
-    "Gerenabarrena": 6,
+    "Gerenabarrena": 5,
     "Williams": 1,
     "Álvaro Valles": 4,
     "Héctor Bellerín": 5,
@@ -3993,6 +3993,11 @@
       {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
