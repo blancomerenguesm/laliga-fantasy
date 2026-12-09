@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:14:41",
+  "actualizado_en": "09/12 21:16:47",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -164,7 +164,7 @@
     "Ratiu": 0,
     "Lejeune": -1,
     "Adrià Pedrosa": 3,
-    "Unai López": 3,
+    "Unai López": 4,
     "Jorge de Frutos": 1,
     "Isi Palazón": -1,
     "Álvaro García": 3,
@@ -174,7 +174,7 @@
     "Unai Simón": 7,
     "Jesús Areso": -1,
     "Johaneko": -1,
-    "Aitor Paredes": 1,
+    "Aitor Paredes": 2,
     "Laporte": 0,
     "Álex Berenguer": 2,
     "Sancet": 9,
@@ -3992,6 +3992,11 @@
         "dazn": false
       },
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Puntos DAZN",
         "puntos": "3",
         "dazn": true
@@ -4121,6 +4126,11 @@
       }
     ],
     "aitor paredes": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
