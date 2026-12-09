@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:16:47",
+  "actualizado_en": "09/12 21:18:43",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -163,20 +163,21 @@
     "Emil Audero": 4,
     "Ratiu": 0,
     "Lejeune": -1,
-    "Adrià Pedrosa": 3,
+    "Adrià Pedrosa": 4,
     "Unai López": 4,
     "Jorge de Frutos": 1,
     "Isi Palazón": -1,
     "Álvaro García": 3,
-    "Pathé Ciss": 2,
+    "Pathé Ciss": 4,
     "Bouaré": -1,
     "Sergio Camello": 1,
+    "Tsitaishvili": 0,
     "Unai Simón": 7,
     "Jesús Areso": -1,
     "Johaneko": -1,
     "Aitor Paredes": 2,
     "Laporte": 0,
-    "Álex Berenguer": 2,
+    "Álex Berenguer": 3,
     "Sancet": 9,
     "Robert Navarro": 1,
     "Ruiz de Galarreta": 4,
@@ -185,6 +186,7 @@
     "Nico Williams": 0,
     "Beñat Prados": 0,
     "Rego": 4,
+    "Mikel Jauregizar": 0,
     "Álvaro Valles": 4,
     "Héctor Bellerín": 5,
     "Diego Llorente": 2,
@@ -482,6 +484,7 @@
     "Pathé Ciss": "Rayo",
     "Bouaré": "Rayo",
     "Sergio Camello": "Rayo",
+    "Tsitaishvili": "Rayo",
     "Unai Simón": "Vallecano Athletic Club",
     "Jesús Areso": "Vallecano Athletic Club",
     "Johaneko": "Vallecano Athletic Club",
@@ -496,6 +499,7 @@
     "Nico Williams": "Vallecano Athletic Club",
     "Beñat Prados": "Vallecano Athletic Club",
     "Rego": "Vallecano Athletic Club",
+    "Mikel Jauregizar": "Vallecano Athletic Club",
     "Álvaro Valles": "Betis",
     "Héctor Bellerín": "Betis",
     "Diego Llorente": "Betis",
@@ -3956,7 +3960,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -4056,12 +4060,17 @@
     "pathe ciss": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -4145,7 +4154,7 @@
     "alex berenguer": [
       {
         "concepto": "Balones al área",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
