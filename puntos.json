@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:42:42",
+  "actualizado_en": "09/12 21:44:49",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -162,36 +162,36 @@
     "Marcos Fernández": 1,
     "Emil Audero": 4,
     "Ratiu": -2,
-    "Lejeune": -1,
-    "Adrià Pedrosa": 3,
-    "Unai López": 5,
+    "Lejeune": -2,
+    "Adrià Pedrosa": 1,
+    "Unai López": 3,
     "Jorge de Frutos": 2,
-    "Isi Palazón": -1,
-    "Álvaro García": 4,
-    "Pathé Ciss": 4,
+    "Isi Palazón": 0,
+    "Álvaro García": 1,
+    "Pathé Ciss": 3,
     "Bouaré": 0,
     "Sergio Camello": 3,
     "Fran Pérez": 1,
     "Pedro Díaz": 2,
-    "Tsitaishvili": 1,
+    "Tsitaishvili": 2,
     "Balliu": 3,
     "Randy Nteka": 1,
-    "Unai Simón": 14,
-    "Jesús Areso": 4,
-    "Johaneko": 4,
+    "Unai Simón": 15,
+    "Jesús Areso": 5,
+    "Johaneko": 6,
     "Aitor Paredes": 7,
-    "Laporte": 11,
-    "Álex Berenguer": 13,
-    "Sancet": 10,
+    "Laporte": 15,
+    "Álex Berenguer": 15,
+    "Sancet": 14,
     "Robert Navarro": 5,
-    "Ruiz de Galarreta": 8,
-    "Gerenabarrena": 10,
-    "Williams": 7,
-    "Nico Williams": 1,
-    "Beñat Prados": 2,
-    "Rego": 5,
+    "Ruiz de Galarreta": 10,
+    "Gerenabarrena": 12,
+    "Williams": 8,
+    "Nico Williams": 2,
+    "Beñat Prados": 3,
+    "Rego": 8,
     "Mikel Jauregizar": 1,
-    "Nico Serrano": 5,
+    "Nico Serrano": 8,
     "Álvaro Valles": 4,
     "Héctor Bellerín": 5,
     "Diego Llorente": 2,
@@ -3955,11 +3955,6 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
       }
     ],
     "adria pedrosa": [
@@ -3995,7 +3990,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "3",
+        "puntos": "1",
         "dazn": true
       }
     ],
@@ -4032,7 +4027,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "3",
+        "puntos": "1",
         "dazn": true
       }
     ],
@@ -4083,6 +4078,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "alvaro garcia": [
@@ -4100,11 +4100,6 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "3",
-        "dazn": true
       }
     ],
     "pathe ciss": [
@@ -4135,7 +4130,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "2",
+        "puntos": "1",
         "dazn": true
       }
     ],
@@ -4197,6 +4192,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "balliu": [
@@ -4246,7 +4246,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "3",
+        "puntos": "4",
         "dazn": true
       }
     ],
@@ -4278,7 +4278,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": true
       }
     ],
@@ -4297,6 +4297,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "aitor paredes": [
@@ -4341,6 +4346,11 @@
         "concepto": "Goles en contra",
         "puntos": "3",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "alex berenguer": [
@@ -4376,7 +4386,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "2",
+        "puntos": "4",
         "dazn": true
       }
     ],
@@ -4400,6 +4410,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "robert navarro": [
@@ -4449,6 +4464,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "gerenabarrena": [
@@ -4479,7 +4499,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "1",
+        "puntos": "3",
         "dazn": true
       }
     ],
@@ -4501,7 +4521,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": true
       }
     ],
@@ -4510,6 +4530,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "benat prados": [
@@ -4522,6 +4547,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "rego": [
@@ -4539,6 +4569,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "mikel jauregizar": [
@@ -4563,6 +4598,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "alvaro valles": [
