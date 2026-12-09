@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:04:46",
+  "actualizado_en": "09/12 21:06:43",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -171,7 +171,7 @@
     "Pathé Ciss": 2,
     "Bouaré": -1,
     "Sergio Camello": 1,
-    "Unai Simón": 6,
+    "Unai Simón": 7,
     "Jesús Areso": -1,
     "Johaneko": -1,
     "Aitor Paredes": 1,
@@ -182,6 +182,9 @@
     "Ruiz de Galarreta": 0,
     "Gerenabarrena": 6,
     "Williams": 4,
+    "Nico Williams": 0,
+    "Beñat Prados": 0,
+    "Rego": 0,
     "Álvaro Valles": 4,
     "Héctor Bellerín": 5,
     "Diego Llorente": 2,
@@ -490,6 +493,9 @@
     "Ruiz de Galarreta": "Vallecano Athletic Club",
     "Gerenabarrena": "Vallecano Athletic Club",
     "Williams": "Vallecano Athletic Club",
+    "Nico Williams": "Vallecano Athletic Club",
+    "Beñat Prados": "Vallecano Athletic Club",
+    "Rego": "Vallecano Athletic Club",
     "Álvaro Valles": "Betis",
     "Héctor Bellerín": "Betis",
     "Diego Llorente": "Betis",
@@ -4076,7 +4082,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
