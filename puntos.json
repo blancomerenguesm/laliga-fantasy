@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:12:42",
+  "actualizado_en": "09/12 21:14:41",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -179,7 +179,7 @@
     "Álex Berenguer": 2,
     "Sancet": 9,
     "Robert Navarro": 1,
-    "Ruiz de Galarreta": 5,
+    "Ruiz de Galarreta": 4,
     "Gerenabarrena": 6,
     "Williams": 4,
     "Nico Williams": 0,
@@ -4187,6 +4187,11 @@
       {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
