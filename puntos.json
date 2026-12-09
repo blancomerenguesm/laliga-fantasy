@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "09/12 21:02:43",
+  "actualizado_en": "09/12 21:04:46",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -161,14 +161,14 @@
     "Roger Hinojo": 0,
     "Marcos Fernández": 1,
     "Emil Audero": 4,
-    "Ratiu": -1,
+    "Ratiu": 0,
     "Lejeune": -1,
     "Adrià Pedrosa": 3,
-    "Unai López": 2,
+    "Unai López": 3,
     "Jorge de Frutos": 1,
     "Isi Palazón": -1,
     "Álvaro García": 3,
-    "Pathé Ciss": 1,
+    "Pathé Ciss": 2,
     "Bouaré": -1,
     "Sergio Camello": 1,
     "Unai Simón": 6,
@@ -176,10 +176,10 @@
     "Johaneko": -1,
     "Aitor Paredes": 1,
     "Laporte": 0,
-    "Ruiz de Galarreta": 0,
     "Álex Berenguer": 1,
     "Sancet": 9,
     "Robert Navarro": 1,
+    "Ruiz de Galarreta": 0,
     "Gerenabarrena": 6,
     "Williams": 4,
     "Álvaro Valles": 4,
@@ -484,10 +484,10 @@
     "Johaneko": "Vallecano Athletic Club",
     "Aitor Paredes": "Vallecano Athletic Club",
     "Laporte": "Vallecano Athletic Club",
-    "Ruiz de Galarreta": "Vallecano Athletic Club",
     "Álex Berenguer": "Vallecano Athletic Club",
     "Sancet": "Vallecano Athletic Club",
     "Robert Navarro": "Vallecano Athletic Club",
+    "Ruiz de Galarreta": "Vallecano Athletic Club",
     "Gerenabarrena": "Vallecano Athletic Club",
     "Williams": "Vallecano Athletic Club",
     "Álvaro Valles": "Betis",
@@ -3893,6 +3893,21 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "lejeune": [
@@ -3950,6 +3965,11 @@
       }
     ],
     "unai lopez": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
@@ -4013,6 +4033,11 @@
       }
     ],
     "pathe ciss": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
