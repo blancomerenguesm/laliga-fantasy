@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "10/12 14:14:43",
+  "actualizado_en": "10/12 14:16:54",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -67,11 +67,11 @@
     "Hugo Burcio": 2,
     "Joan García": 10,
     "Kounde": 18,
-    "Xavi Espart": 10,
     "Eric García": 9,
+    "Xavi Espart": 10,
     "Gerard Martín": 11,
-    "Rodri Hernández": 9,
     "Dani Olmo": 6,
+    "Rodri Hernández": 9,
     "Gavi": 7,
     "Lamine Yamal": 11,
     "Gabriel Jesús": 13,
@@ -385,11 +385,11 @@
     "Hugo Burcio": "Celta",
     "Joan García": "Barcelona",
     "Kounde": "Barcelona",
-    "Xavi Espart": "Barcelona",
     "Eric García": "Barcelona",
+    "Xavi Espart": "Barcelona",
     "Gerard Martín": "Barcelona",
-    "Rodri Hernández": "Barcelona",
     "Dani Olmo": "Barcelona",
+    "Rodri Hernández": "Barcelona",
     "Gavi": "Barcelona",
     "Lamine Yamal": "Barcelona",
     "Gabriel Jesús": "Barcelona",
@@ -1945,15 +1945,10 @@
         "dazn": true
       }
     ],
-    "xavi espart": [
+    "eric garcia": [
       {
         "concepto": "Minutos Jugados",
         "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Asistencias sin gol",
-        "puntos": "1",
         "dazn": false
       },
       {
@@ -1972,10 +1967,15 @@
         "dazn": true
       }
     ],
-    "eric garcia": [
+    "xavi espart": [
       {
         "concepto": "Minutos Jugados",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -2031,28 +2031,6 @@
         "dazn": true
       }
     ],
-    "rodri hernandez": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "4",
-        "dazn": true
-      }
-    ],
     "dani olmo": [
       {
         "concepto": "Minutos Jugados",
@@ -2082,6 +2060,28 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "rodri hernandez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
         "dazn": true
       }
     ],
