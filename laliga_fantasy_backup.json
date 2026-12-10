@@ -67,7 +67,7 @@
         {
           "n": "Lejeune",
           "t": "Rayo",
-          "p": "",
+          "p": -2,
           "c": false
         },
         {
@@ -79,7 +79,7 @@
         {
           "n": "Peio Canales",
           "t": "Athletic",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -118,13 +118,13 @@
         "t": "Espanyol",
         "p": 2
       },
-      "historicPoints": 1049,
+      "historicPoints": 1045,
       "debt": 8.5,
       "isRetired": false
     },
     {
       "manager": "Álex",
-      "total": 77,
+      "total": 80,
       "players": [
         {
           "n": "Radu",
@@ -159,7 +159,7 @@
         {
           "n": "Álvaro García",
           "t": "Rayo",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -189,7 +189,7 @@
         {
           "n": "Jorge de Frutos",
           "t": "Rayo",
-          "p": "",
+          "p": 2,
           "c": false
         }
       ],
@@ -198,13 +198,13 @@
         "t": "Málaga",
         "p": 2
       },
-      "historicPoints": 1010,
+      "historicPoints": 1007,
       "debt": 8.666666666666668,
       "isRetired": false
     },
     {
       "manager": "Roy",
-      "total": 57,
+      "total": 58,
       "players": [
         {
           "n": "Alfonso Herrero",
@@ -215,7 +215,7 @@
         {
           "n": "Adrià Pedrosa",
           "t": "Rayo",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -278,7 +278,7 @@
         "t": "Celta",
         "p": 2
       },
-      "historicPoints": 1065,
+      "historicPoints": 1062,
       "debt": 5,
       "isRetired": false
     },
@@ -359,17 +359,17 @@
         "p": 5
       },
       "historicPoints": 967,
-      "debt": 9.5,
+      "debt": 11.5,
       "isRetired": false
     },
     {
       "manager": "Farma",
-      "total": 49,
+      "total": 69,
       "players": [
         {
           "n": "Audero",
           "t": "Rayo",
-          "p": "",
+          "p": 4,
           "c": false
         },
         {
@@ -387,13 +387,13 @@
         {
           "n": "Yeray Álvarez",
           "t": "Athletic",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
           "n": "Sadick",
           "t": "Rayo",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -411,7 +411,7 @@
         {
           "n": "Gerenabarrena",
           "t": "Athletic",
-          "p": "",
+          "p": 12,
           "c": false
         },
         {
@@ -438,7 +438,7 @@
         "t": "Real Madrid",
         "p": 5
       },
-      "historicPoints": 958,
+      "historicPoints": 967,
       "debt": 10.166666666666666,
       "isRetired": false
     },
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 32,
+      "total": 44,
       "players": [
         {
           "n": "Agirrezabala",
@@ -535,13 +535,13 @@
         {
           "n": "Aitor Paredes",
           "t": "Athletic",
-          "p": "",
+          "p": 7,
           "c": false
         },
         {
           "n": "Yuri Berchiche",
           "t": "Athletic",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -559,7 +559,7 @@
         {
           "n": "Unai López",
           "t": "Rayo",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
@@ -598,13 +598,13 @@
         "t": "Barcelona",
         "p": 5
       },
-      "historicPoints": 911,
-      "debt": 13,
+      "historicPoints": 912,
+      "debt": 15,
       "isRetired": false
     },
     {
       "manager": "Poty",
-      "total": 53,
+      "total": 59,
       "players": [
         {
           "n": "Matías Dituro",
@@ -633,13 +633,13 @@
         {
           "n": "Jesús Areso",
           "t": "Villarreal",
-          "p": 2,
+          "p": 5,
           "c": false
         },
         {
           "n": "Pathé Ciss",
           "t": "Rayo",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
@@ -678,7 +678,7 @@
         "t": "Atleti",
         "p": 5
       },
-      "historicPoints": 959,
+      "historicPoints": 962,
       "debt": 10.5,
       "isRetired": false
     },
@@ -759,7 +759,7 @@
         "p": 5
       },
       "historicPoints": 772,
-      "debt": 22,
+      "debt": 25,
       "isRetired": false
     },
     {
