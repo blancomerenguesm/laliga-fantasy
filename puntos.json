@@ -1,6 +1,6 @@
 {
   "jornada": "8",
-  "actualizado_en": "10/12 10:42:46",
+  "actualizado_en": "10/12 10:44:53",
   "jugadores": {
     "Sivera": 7,
     "Nahuel Tenaglia": 1,
@@ -134,9 +134,9 @@
     "Calero": 3,
     "Ángel Recio": 7,
     "David Larrubia": 7,
-    "Joaquín Muñoz": 3,
     "Rafa Rodríguez": 5,
     "Pablo Martínez": 7,
+    "Joaquín Muñoz": 3,
     "Dani Lorenzo": 5,
     "Chupe": 1,
     "Dotor": 0,
@@ -452,9 +452,9 @@
     "Calero": "Málaga",
     "Ángel Recio": "Málaga",
     "David Larrubia": "Málaga",
-    "Joaquín Muñoz": "Málaga",
     "Rafa Rodríguez": "Málaga",
     "Pablo Martínez": "Málaga",
+    "Joaquín Muñoz": "Málaga",
     "Dani Lorenzo": "Málaga",
     "Chupe": "Málaga",
     "Dotor": "Málaga",
@@ -3434,18 +3434,6 @@
         "dazn": true
       }
     ],
-    "joaquin munoz": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
     "rafa rodriguez": [
       {
         "concepto": "Minutos Jugados",
@@ -3487,6 +3475,18 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "joaquin munoz": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
         "dazn": true
       }
     ],
