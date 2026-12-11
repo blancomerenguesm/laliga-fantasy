@@ -1,38 +1,38 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:58:31",
+  "actualizado_en": "11/12 23:01:18",
   "jugadores": {
-    "Matías Dituro": 8,
-    "Buba Sangaré": 7,
-    "Víctor Chust": 4,
-    "Bigas": 0,
-    "Roy Revivo": 4,
-    "Tete Morente": 4,
-    "Martim Neto": 4,
-    "Gonzalo Villar": 2,
-    "Germán Valera": 4,
-    "Marc Aguado": 5,
-    "Fernando Niño": 3,
-    "Federico Redondo": 2,
-    "Javi Morcillo": 1,
-    "Josan": 4,
-    "Abiel Osorio": 1,
-    "Diangana": 1,
-    "Vlachodimos": 7,
-    "Juan Iglesias": 7,
-    "Andrés Castrín": 6,
-    "Kike Salas": 7,
-    "Gabriel Suazo": 5,
-    "Agoumé": 5,
-    "Rubén Vargas": 3,
-    "Fofana": 3,
-    "Giorgi Kochorashvili": 4,
-    "Félix Correia": 3,
-    "Lucas Stassin": 4,
-    "Isaac Romero": 1,
-    "Guridi": 1,
-    "Ejuke": 1,
-    "Peque": 1
+    "Matías Dituro": 12,
+    "Buba Sangaré": 10,
+    "Víctor Chust": 7,
+    "Bigas": 2,
+    "Roy Revivo": 6,
+    "Tete Morente": 6,
+    "Martim Neto": 5,
+    "Gonzalo Villar": 5,
+    "Germán Valera": 6,
+    "Marc Aguado": 6,
+    "Fernando Niño": 4,
+    "Federico Redondo": 3,
+    "Javi Morcillo": 2,
+    "Josan": 6,
+    "Abiel Osorio": 2,
+    "Diangana": 2,
+    "Vlachodimos": 9,
+    "Juan Iglesias": 9,
+    "Andrés Castrín": 9,
+    "Kike Salas": 10,
+    "Gabriel Suazo": 7,
+    "Agoumé": 7,
+    "Rubén Vargas": 4,
+    "Fofana": 4,
+    "Giorgi Kochorashvili": 6,
+    "Félix Correia": 5,
+    "Lucas Stassin": 6,
+    "Isaac Romero": 2,
+    "Guridi": 2,
+    "Ejuke": 2,
+    "Peque": 2
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -97,6 +97,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "buba sangare": [
@@ -114,6 +119,11 @@
         "concepto": "Regates",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "victor chust": [
@@ -131,6 +141,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "bigas": [
@@ -143,6 +158,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "roy revivo": [
@@ -160,6 +180,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "tete morente": [
@@ -187,6 +212,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "martim neto": [
@@ -209,6 +239,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "gonzalo villar": [
@@ -221,6 +256,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "german valera": [
@@ -243,6 +283,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "marc aguado": [
@@ -270,6 +315,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "fernando nino": [
@@ -282,6 +332,11 @@
         "concepto": "Goles en contra",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "federico redondo": [
@@ -304,6 +359,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "javi morcillo": [
@@ -311,6 +371,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "josan": [
@@ -323,6 +388,11 @@
         "concepto": "Balones al área",
         "puntos": "3",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "abiel osorio": [
@@ -330,6 +400,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "diangana": [
@@ -337,6 +412,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "vlachodimos": [
@@ -386,6 +466,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "andres castrin": [
@@ -494,6 +579,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "ruben vargas": [
@@ -598,6 +688,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "ejuke": [
@@ -605,6 +700,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "peque": [
@@ -612,6 +712,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ]
   },
