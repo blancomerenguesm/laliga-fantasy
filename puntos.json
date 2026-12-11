@@ -1,8 +1,8 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 21:36:30",
+  "actualizado_en": "11/12 21:38:30",
   "jugadores": {
-    "Matías Dituro": 0,
+    "Matías Dituro": 1,
     "Buba Sangaré": 0,
     "Víctor Chust": 0,
     "Bigas": 0,
@@ -17,7 +17,7 @@
     "Juan Iglesias": 1,
     "Andrés Castrín": 0,
     "Kike Salas": 0,
-    "Gabriel Suazo": 0,
+    "Gabriel Suazo": -1,
     "Agoumé": 1,
     "Rubén Vargas": 1,
     "Fofana": 0,
@@ -54,6 +54,13 @@
     "Sevilla": 2
   },
   "desgloses": {
+    "matias dituro": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "gonzalo villar": [
       {
         "concepto": "Asistencias sin gol",
@@ -65,6 +72,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "gabriel suazo": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
