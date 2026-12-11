@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:34:29",
+  "actualizado_en": "11/12 22:36:31",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 2,
@@ -15,10 +15,12 @@
     "Fernando Niño": 0,
     "Federico Redondo": -1,
     "Javi Morcillo": 0,
+    "Josan": 0,
+    "Abiel Osorio": 0,
     "Vlachodimos": 0,
     "Juan Iglesias": 1,
     "Andrés Castrín": 0,
-    "Kike Salas": 1,
+    "Kike Salas": 2,
     "Gabriel Suazo": -1,
     "Agoumé": 1,
     "Rubén Vargas": 0,
@@ -27,7 +29,8 @@
     "Félix Correia": 0,
     "Lucas Stassin": 1,
     "Isaac Romero": 0,
-    "Guridi": 0
+    "Guridi": 0,
+    "Ejuke": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -43,6 +46,8 @@
     "Fernando Niño": "Elche",
     "Federico Redondo": "Elche",
     "Javi Morcillo": "Elche",
+    "Josan": "Elche",
+    "Abiel Osorio": "Elche",
     "Vlachodimos": "Sevilla",
     "Juan Iglesias": "Sevilla",
     "Andrés Castrín": "Sevilla",
@@ -55,7 +60,8 @@
     "Félix Correia": "Sevilla",
     "Lucas Stassin": "Sevilla",
     "Isaac Romero": "Sevilla",
-    "Guridi": "Sevilla"
+    "Guridi": "Sevilla",
+    "Ejuke": "Sevilla"
   },
   "entrenadores": {
     "Elche": 2,
@@ -177,7 +183,7 @@
     "kike salas": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
