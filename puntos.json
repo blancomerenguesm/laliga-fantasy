@@ -1,8 +1,8 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:38:32",
+  "actualizado_en": "11/12 22:40:59",
   "jugadores": {
-    "Matías Dituro": 1,
+    "Matías Dituro": 2,
     "Buba Sangaré": 2,
     "Víctor Chust": -1,
     "Bigas": -1,
@@ -10,7 +10,7 @@
     "Tete Morente": 0,
     "Martim Neto": 0,
     "Gonzalo Villar": 1,
-    "Germán Valera": 0,
+    "Germán Valera": -1,
     "Marc Aguado": 1,
     "Fernando Niño": 0,
     "Federico Redondo": -1,
@@ -19,12 +19,12 @@
     "Abiel Osorio": 0,
     "Vlachodimos": 0,
     "Juan Iglesias": 1,
-    "Andrés Castrín": 0,
+    "Andrés Castrín": -1,
     "Kike Salas": 2,
-    "Gabriel Suazo": -1,
+    "Gabriel Suazo": 0,
     "Agoumé": 1,
     "Rubén Vargas": 0,
-    "Fofana": 0,
+    "Fofana": -1,
     "Giorgi Kochorashvili": 0,
     "Félix Correia": 0,
     "Lucas Stassin": 1,
@@ -76,7 +76,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -137,6 +137,13 @@
         "dazn": false
       }
     ],
+    "german valera": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "marc aguado": [
       {
         "concepto": "Despejes",
@@ -180,6 +187,13 @@
         "dazn": false
       }
     ],
+    "andres castrin": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "kike salas": [
       {
         "concepto": "Despejes",
@@ -198,6 +212,11 @@
       }
     ],
     "gabriel suazo": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -232,6 +251,13 @@
         "puntos": "1",
         "dazn": false
       },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "fofana": [
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
