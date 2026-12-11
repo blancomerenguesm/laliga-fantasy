@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 21:48:31",
+  "actualizado_en": "11/12 21:50:47",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 0,
@@ -11,9 +11,9 @@
     "Martim Neto": 0,
     "Gonzalo Villar": 1,
     "Germán Valera": 0,
-    "Marc Aguado": 0,
+    "Marc Aguado": 1,
     "Fernando Niño": 0,
-    "Vlachodimos": 1,
+    "Vlachodimos": 0,
     "Juan Iglesias": 1,
     "Andrés Castrín": 0,
     "Kike Salas": 1,
@@ -75,10 +75,22 @@
         "dazn": false
       }
     ],
+    "marc aguado": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "vlachodimos": [
       {
         "concepto": "Paradas",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
