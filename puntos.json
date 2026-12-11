@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 21:46:29",
+  "actualizado_en": "11/12 21:48:31",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 0,
@@ -17,13 +17,13 @@
     "Juan Iglesias": 1,
     "Andrés Castrín": 0,
     "Kike Salas": 1,
-    "Gabriel Suazo": -1,
+    "Gabriel Suazo": -2,
     "Agoumé": 1,
     "Rubén Vargas": 1,
     "Fofana": 0,
     "Giorgi Kochorashvili": 0,
     "Félix Correia": 0,
-    "Lucas Stassin": 0
+    "Lucas Stassin": 1
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -98,6 +98,11 @@
     ],
     "gabriel suazo": [
       {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -111,6 +116,13 @@
       }
     ],
     "ruben vargas": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "lucas stassin": [
       {
         "concepto": "Regates",
         "puntos": "1",
