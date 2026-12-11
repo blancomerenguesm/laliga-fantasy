@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:28:34",
+  "actualizado_en": "11/12 22:31:03",
   "jugadores": {
     "Matías Dituro": 2,
     "Buba Sangaré": 1,
@@ -20,8 +20,8 @@
     "Andrés Castrín": 0,
     "Kike Salas": 1,
     "Gabriel Suazo": -1,
-    "Agoumé": 0,
-    "Rubén Vargas": 1,
+    "Agoumé": 1,
+    "Rubén Vargas": 0,
     "Fofana": 0,
     "Giorgi Kochorashvili": 0,
     "Félix Correia": 0,
@@ -204,7 +204,7 @@
     "agoume": [
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -217,6 +217,11 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
