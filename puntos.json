@@ -1,8 +1,8 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:32:32",
+  "actualizado_en": "11/12 22:34:29",
   "jugadores": {
-    "Matías Dituro": 2,
+    "Matías Dituro": 1,
     "Buba Sangaré": 2,
     "Víctor Chust": -1,
     "Bigas": -1,
@@ -26,7 +26,8 @@
     "Giorgi Kochorashvili": 0,
     "Félix Correia": 0,
     "Lucas Stassin": 1,
-    "Isaac Romero": 0
+    "Isaac Romero": 0,
+    "Guridi": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -53,7 +54,8 @@
     "Giorgi Kochorashvili": "Sevilla",
     "Félix Correia": "Sevilla",
     "Lucas Stassin": "Sevilla",
-    "Isaac Romero": "Sevilla"
+    "Isaac Romero": "Sevilla",
+    "Guridi": "Sevilla"
   },
   "entrenadores": {
     "Elche": 2,
@@ -69,6 +71,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
