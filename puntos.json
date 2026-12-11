@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:48:31",
+  "actualizado_en": "11/12 22:50:46",
   "jugadores": {
     "Matías Dituro": 2,
     "Buba Sangaré": 2,
@@ -18,7 +18,7 @@
     "Josan": 2,
     "Abiel Osorio": 0,
     "Diangana": 0,
-    "Vlachodimos": 0,
+    "Vlachodimos": 1,
     "Juan Iglesias": 1,
     "Andrés Castrín": 0,
     "Kike Salas": 2,
@@ -192,6 +192,11 @@
     "vlachodimos": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
