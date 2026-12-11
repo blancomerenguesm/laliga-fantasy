@@ -1,38 +1,38 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:54:30",
+  "actualizado_en": "11/12 22:58:31",
   "jugadores": {
-    "Matías Dituro": 2,
-    "Buba Sangaré": 2,
-    "Víctor Chust": -1,
-    "Bigas": -1,
-    "Roy Revivo": -1,
-    "Tete Morente": 0,
-    "Martim Neto": 0,
-    "Gonzalo Villar": 1,
-    "Germán Valera": 0,
-    "Marc Aguado": 1,
-    "Fernando Niño": 0,
-    "Federico Redondo": 1,
-    "Javi Morcillo": 0,
-    "Josan": 2,
-    "Abiel Osorio": 0,
-    "Diangana": 0,
-    "Vlachodimos": 1,
-    "Juan Iglesias": 2,
-    "Andrés Castrín": 1,
-    "Kike Salas": 2,
-    "Gabriel Suazo": 0,
-    "Agoumé": 1,
-    "Rubén Vargas": 0,
-    "Fofana": -1,
-    "Giorgi Kochorashvili": 0,
-    "Félix Correia": 0,
-    "Lucas Stassin": 1,
-    "Isaac Romero": 0,
-    "Guridi": 0,
-    "Ejuke": 0,
-    "Peque": 0
+    "Matías Dituro": 8,
+    "Buba Sangaré": 7,
+    "Víctor Chust": 4,
+    "Bigas": 0,
+    "Roy Revivo": 4,
+    "Tete Morente": 4,
+    "Martim Neto": 4,
+    "Gonzalo Villar": 2,
+    "Germán Valera": 4,
+    "Marc Aguado": 5,
+    "Fernando Niño": 3,
+    "Federico Redondo": 2,
+    "Javi Morcillo": 1,
+    "Josan": 4,
+    "Abiel Osorio": 1,
+    "Diangana": 1,
+    "Vlachodimos": 7,
+    "Juan Iglesias": 7,
+    "Andrés Castrín": 6,
+    "Kike Salas": 7,
+    "Gabriel Suazo": 5,
+    "Agoumé": 5,
+    "Rubén Vargas": 3,
+    "Fofana": 3,
+    "Giorgi Kochorashvili": 4,
+    "Félix Correia": 3,
+    "Lucas Stassin": 4,
+    "Isaac Romero": 1,
+    "Guridi": 1,
+    "Ejuke": 1,
+    "Peque": 1
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -74,8 +74,18 @@
   "desgloses": {
     "matias dituro": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Paradas",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -91,12 +101,32 @@
     ],
     "buba sangare": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
         "puntos": "2",
         "dazn": false
       }
     ],
     "victor chust": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
@@ -105,12 +135,27 @@
     ],
     "bigas": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "roy revivo": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
@@ -119,7 +164,22 @@
     ],
     "tete morente": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
@@ -130,6 +190,16 @@
       }
     ],
     "martim neto": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -143,6 +213,11 @@
     ],
     "gonzalo villar": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
@@ -150,8 +225,18 @@
     ],
     "german valera": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones al área",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -162,8 +247,18 @@
     ],
     "marc aguado": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -173,12 +268,29 @@
       },
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "fernando nino": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
         "puntos": "1",
         "dazn": false
       }
     ],
     "federico redondo": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
@@ -194,17 +306,53 @@
         "dazn": false
       }
     ],
+    "javi morcillo": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "josan": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones al área",
-        "puntos": "2",
+        "puntos": "3",
+        "dazn": false
+      }
+    ],
+    "abiel osorio": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "diangana": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
         "dazn": false
       }
     ],
     "vlachodimos": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Paradas",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -220,8 +368,18 @@
     ],
     "juan iglesias": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -232,8 +390,18 @@
     ],
     "andres castrin": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -249,8 +417,18 @@
     ],
     "kike salas": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -266,8 +444,18 @@
     ],
     "gabriel suazo": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -288,6 +476,16 @@
     ],
     "agoume": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "2",
         "dazn": false
@@ -299,6 +497,16 @@
       }
     ],
     "ruben vargas": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
@@ -312,6 +520,50 @@
     ],
     "fofana": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "giorgi kochorashvili": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      }
+    ],
+    "felix correia": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -319,7 +571,45 @@
     ],
     "lucas stassin": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "isaac romero": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "guridi": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ejuke": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "peque": [
+      {
+        "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
       }
