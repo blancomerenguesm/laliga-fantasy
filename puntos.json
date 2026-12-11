@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:42:30",
+  "actualizado_en": "11/12 22:44:31",
   "jugadores": {
     "Matías Dituro": 2,
     "Buba Sangaré": 2,
@@ -10,12 +10,12 @@
     "Tete Morente": 0,
     "Martim Neto": 0,
     "Gonzalo Villar": 1,
-    "Germán Valera": -1,
+    "Germán Valera": 0,
     "Marc Aguado": 1,
     "Fernando Niño": 0,
     "Federico Redondo": -1,
     "Javi Morcillo": 0,
-    "Josan": 0,
+    "Josan": 2,
     "Abiel Osorio": 0,
     "Diangana": 0,
     "Vlachodimos": 0,
@@ -31,7 +31,8 @@
     "Lucas Stassin": 1,
     "Isaac Romero": 0,
     "Guridi": 0,
-    "Ejuke": 0
+    "Ejuke": 0,
+    "Peque": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -63,7 +64,8 @@
     "Lucas Stassin": "Sevilla",
     "Isaac Romero": "Sevilla",
     "Guridi": "Sevilla",
-    "Ejuke": "Sevilla"
+    "Ejuke": "Sevilla",
+    "Peque": "Sevilla"
   },
   "entrenadores": {
     "Elche": 2,
@@ -141,6 +143,11 @@
     ],
     "german valera": [
       {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -167,6 +174,13 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "josan": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "2",
         "dazn": false
       }
     ],
