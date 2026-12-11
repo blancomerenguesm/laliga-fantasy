@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:24:31",
+  "actualizado_en": "11/12 22:26:30",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 1,
@@ -8,7 +8,7 @@
     "Bigas": -1,
     "Roy Revivo": 0,
     "Tete Morente": 0,
-    "Martim Neto": 1,
+    "Martim Neto": 0,
     "Gonzalo Villar": 1,
     "Germán Valera": 0,
     "Marc Aguado": 0,
@@ -20,7 +20,7 @@
     "Andrés Castrín": 0,
     "Kike Salas": 1,
     "Gabriel Suazo": -1,
-    "Agoumé": 1,
+    "Agoumé": 0,
     "Rubén Vargas": 1,
     "Fofana": 0,
     "Giorgi Kochorashvili": 0,
@@ -105,6 +105,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "gonzalo villar": [
@@ -183,6 +188,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
