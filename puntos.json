@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 21:38:30",
+  "actualizado_en": "11/12 21:40:44",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 0,
@@ -13,10 +13,10 @@
     "Germán Valera": 0,
     "Marc Aguado": 0,
     "Fernando Niño": 0,
-    "Vlachodimos": 0,
+    "Vlachodimos": 1,
     "Juan Iglesias": 1,
     "Andrés Castrín": 0,
-    "Kike Salas": 0,
+    "Kike Salas": 1,
     "Gabriel Suazo": -1,
     "Agoumé": 1,
     "Rubén Vargas": 1,
@@ -68,9 +68,23 @@
         "dazn": false
       }
     ],
+    "vlachodimos": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "juan iglesias": [
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "kike salas": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
