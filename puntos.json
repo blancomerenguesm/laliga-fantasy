@@ -1,26 +1,26 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:50:46",
+  "actualizado_en": "11/12 22:52:34",
   "jugadores": {
     "Matías Dituro": 2,
     "Buba Sangaré": 2,
     "Víctor Chust": -1,
     "Bigas": -1,
-    "Roy Revivo": 0,
+    "Roy Revivo": -1,
     "Tete Morente": 0,
     "Martim Neto": 0,
     "Gonzalo Villar": 1,
     "Germán Valera": 0,
     "Marc Aguado": 1,
     "Fernando Niño": 0,
-    "Federico Redondo": 0,
+    "Federico Redondo": 1,
     "Javi Morcillo": 0,
     "Josan": 2,
     "Abiel Osorio": 0,
     "Diangana": 0,
     "Vlachodimos": 1,
-    "Juan Iglesias": 1,
-    "Andrés Castrín": 0,
+    "Juan Iglesias": 2,
+    "Andrés Castrín": 1,
     "Kike Salas": 2,
     "Gabriel Suazo": 0,
     "Agoumé": 1,
@@ -110,6 +110,13 @@
         "dazn": false
       }
     ],
+    "roy revivo": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "tete morente": [
       {
         "concepto": "Regates",
@@ -172,6 +179,11 @@
     ],
     "federico redondo": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
@@ -208,12 +220,22 @@
     ],
     "juan iglesias": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
     ],
     "andres castrin": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
