@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 23:01:18",
+  "actualizado_en": "11/12 23:02:36",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -444,6 +444,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "juan iglesias": [
@@ -498,6 +503,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "kike salas": [
@@ -525,6 +535,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "gabriel suazo": [
@@ -557,6 +572,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "agoume": [
@@ -606,6 +626,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "fofana": [
@@ -623,6 +648,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "giorgi kochorashvili": [
@@ -635,6 +665,11 @@
         "concepto": "Goles en contra",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "felix correia": [
@@ -657,6 +692,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "lucas stassin": [
@@ -674,6 +714,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "isaac romero": [
@@ -681,6 +726,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "guridi": [
