@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 21:24:29",
+  "actualizado_en": "11/12 21:26:30",
   "jugadores": {
     "Matías Dituro": 0,
     "Buba Sangaré": 0,
@@ -15,7 +15,7 @@
     "Marc Aguado": 0,
     "Fernando Niño": 0,
     "Vlachodimos": 0,
-    "Juan Iglesias": 0,
+    "Juan Iglesias": 1,
     "Andrés Castrín": 0,
     "Kike Salas": 0,
     "Gabriel Suazo": 0,
@@ -56,6 +56,13 @@
     "Sevilla": 2
   },
   "desgloses": {
+    "juan iglesias": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "ruben vargas": [
       {
         "concepto": "Regates",
