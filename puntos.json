@@ -1,13 +1,13 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 21:44:27",
+  "actualizado_en": "11/12 21:46:29",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 0,
     "Víctor Chust": 0,
     "Bigas": 0,
     "Roy Revivo": 0,
-    "Tete Morente": 0,
+    "Tete Morente": 1,
     "Martim Neto": 0,
     "Gonzalo Villar": 1,
     "Germán Valera": 0,
@@ -57,6 +57,13 @@
     "matias dituro": [
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "tete morente": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
