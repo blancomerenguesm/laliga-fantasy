@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:16:48",
+  "actualizado_en": "11/12 22:18:39",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 1,
@@ -11,14 +11,14 @@
     "Martim Neto": 1,
     "Gonzalo Villar": 1,
     "Germán Valera": 0,
-    "Marc Aguado": 1,
+    "Marc Aguado": 0,
     "Fernando Niño": 0,
     "Federico Redondo": 0,
     "Vlachodimos": 0,
     "Juan Iglesias": 1,
     "Andrés Castrín": 0,
-    "Kike Salas": 1,
-    "Gabriel Suazo": -2,
+    "Kike Salas": 2,
+    "Gabriel Suazo": -1,
     "Agoumé": 1,
     "Rubén Vargas": 1,
     "Fofana": 0,
@@ -107,6 +107,11 @@
     ],
     "marc aguado": [
       {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -136,12 +141,22 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "gabriel suazo": [
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
