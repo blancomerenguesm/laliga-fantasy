@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 21:22:27",
+  "actualizado_en": "11/12 21:24:29",
   "jugadores": {
     "Matías Dituro": 0,
     "Buba Sangaré": 0,
@@ -20,7 +20,7 @@
     "Kike Salas": 0,
     "Gabriel Suazo": 0,
     "Agoumé": 0,
-    "Rubén Vargas": 0,
+    "Rubén Vargas": 1,
     "Fofana": 0,
     "Giorgi Kochorashvili": 0,
     "Félix Correia": 0,
@@ -55,7 +55,15 @@
     "Elche": 2,
     "Sevilla": 2
   },
-  "desgloses": {},
+  "desgloses": {
+    "ruben vargas": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ]
+  },
   "partidos": [
     {
       "local": "Atleti",
