@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:22:29",
+  "actualizado_en": "11/12 22:24:31",
   "jugadores": {
     "Matías Dituro": 1,
     "Buba Sangaré": 1,
@@ -18,7 +18,7 @@
     "Vlachodimos": 0,
     "Juan Iglesias": 1,
     "Andrés Castrín": 0,
-    "Kike Salas": 2,
+    "Kike Salas": 1,
     "Gabriel Suazo": -1,
     "Agoumé": 1,
     "Rubén Vargas": 1,
@@ -154,6 +154,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
