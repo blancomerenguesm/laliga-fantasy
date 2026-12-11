@@ -1,8 +1,8 @@
 {
   "jornada": "16",
-  "actualizado_en": "11/12 22:26:30",
+  "actualizado_en": "11/12 22:28:34",
   "jugadores": {
-    "Matías Dituro": 1,
+    "Matías Dituro": 2,
     "Buba Sangaré": 1,
     "Víctor Chust": -1,
     "Bigas": -1,
@@ -11,9 +11,9 @@
     "Martim Neto": 0,
     "Gonzalo Villar": 1,
     "Germán Valera": 0,
-    "Marc Aguado": 0,
+    "Marc Aguado": 1,
     "Fernando Niño": 0,
-    "Federico Redondo": 0,
+    "Federico Redondo": -1,
     "Javi Morcillo": 0,
     "Vlachodimos": 0,
     "Juan Iglesias": 1,
@@ -61,6 +61,11 @@
   },
   "desgloses": {
     "matias dituro": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -121,6 +126,11 @@
     ],
     "marc aguado": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
@@ -128,6 +138,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "federico redondo": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
