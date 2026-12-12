@@ -207,8 +207,8 @@
       "total": 31,
       "players": [
         {
-          "n": "Gulacsi",
-          "t": "Villarreal",
+          "n": "Lunin",
+          "t": "Real Madrid",
           "p": "",
           "c": false
         },
@@ -571,7 +571,7 @@
         {
           "n": "Pape Gueye",
           "t": "Villarreal",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
