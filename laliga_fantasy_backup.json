@@ -301,7 +301,7 @@
         {
           "n": "Adrià Pedrosa",
           "t": "Rayo",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -444,7 +444,7 @@
     },
     {
       "manager": "Javi",
-      "total": 3,
+      "total": 10,
       "players": [
         {
           "n": "Sergio Herrera",
@@ -473,7 +473,7 @@
         {
           "n": "Logan Costa",
           "t": "Villarreal",
-          "p": 0,
+          "p": 1,
           "c": false
         },
         {
@@ -492,13 +492,13 @@
           "n": "Arda Güler",
           "t": "Real Madrid",
           "p": "",
-          "c": false
+          "c": true
         },
         {
           "n": "Mikautadze",
           "t": "Villarreal",
-          "p": 0,
-          "c": true
+          "p": 3,
+          "c": false
         },
         {
           "n": "Nico Williams",
@@ -516,7 +516,7 @@
       "coach": {
         "n": "Íñigo Pérez",
         "t": "Villarreal",
-        "p": 2
+        "p": 5
       },
       "historicPoints": 914,
       "debt": 7.666666666666667,
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 13,
+      "total": 14,
       "players": [
         {
           "n": "Fortuño",
@@ -541,7 +541,7 @@
         {
           "n": "Ratiu",
           "t": "Rayo",
-          "p": 0,
+          "p": 1,
           "c": false
         },
         {
@@ -604,7 +604,7 @@
     },
     {
       "manager": "Poty",
-      "total": 12,
+      "total": 13,
       "players": [
         {
           "n": "Joan García",
@@ -645,7 +645,7 @@
         {
           "n": "Pathé Ciss",
           "t": "Rayo",
-          "p": 0,
+          "p": 1,
           "c": false
         },
         {
@@ -684,7 +684,7 @@
     },
     {
       "manager": "Alberto",
-      "total": 13,
+      "total": 14,
       "players": [
         {
           "n": "Leo Román",
@@ -713,7 +713,7 @@
         {
           "n": "Alex Freeman",
           "t": "Villarreal",
-          "p": 0,
+          "p": 1,
           "c": false
         },
         {
