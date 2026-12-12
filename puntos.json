@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 15:08:29",
+  "actualizado_en": "12/12 15:10:58",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -41,7 +41,7 @@
     "Bardeli": 1,
     "Requena": 0,
     "Olasagasti": 1,
-    "Iván Romero": 0,
+    "Iván Romero": 1,
     "Ratkov": 9,
     "Brugui": 0,
     "Sivera": -1,
@@ -875,6 +875,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "ivan romero": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
