@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 22:10:53",
+  "actualizado_en": "12/12 22:12:40",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -101,7 +101,7 @@
     "Ángel Ortiz": 0,
     "Marc Bartra": 1,
     "Diego Llorente": 2,
-    "Fran García": 1,
+    "Fran García": 0,
     "Marc Roca": 1,
     "Rodrigo Riquelme": 2,
     "Isco": 1,
@@ -110,14 +110,14 @@
     "Cucho Hernández": 1,
     "Agirrezabala": 1,
     "Jorge Salinas": 0,
-    "Pedro Felipe": 1,
+    "Pedro Felipe": 0,
     "Facu González": -1,
     "Aarón Martín": 0,
     "Prati": 0,
     "Canales": 0,
     "Íñigo Vicente": 6,
     "André Almeida": 1,
-    "Iker Luque": 2,
+    "Iker Luque": 3,
     "Zabiri": 6,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
@@ -2445,6 +2445,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "marc roca": [
@@ -2521,6 +2526,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "facu gonzalez": [
@@ -2565,6 +2575,11 @@
       }
     ],
     "iker luque": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
