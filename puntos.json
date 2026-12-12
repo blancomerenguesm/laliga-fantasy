@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 21:52:39",
+  "actualizado_en": "12/12 21:54:31",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -104,7 +104,7 @@
     "Fran García": 1,
     "Marc Roca": 1,
     "Rodrigo Riquelme": 2,
-    "Isco": 0,
+    "Isco": 1,
     "Abde Ezzalzouli": -1,
     "Nelson Deossa": 2,
     "Cucho Hernández": 1,
@@ -2462,6 +2462,11 @@
       }
     ],
     "isco": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
