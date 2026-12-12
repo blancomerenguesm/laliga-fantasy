@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 14:10:49",
+  "actualizado_en": "12/12 14:12:29",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -36,7 +36,7 @@
     "Ryan": 0,
     "Nacho Pérez": 0,
     "Adrián de la Fuente": 0,
-    "Aïssa Mandi": 0,
+    "Aïssa Mandi": 3,
     "Marc Santos": 0,
     "Bardeli": 0,
     "Requena": 0,
@@ -813,6 +813,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "aissa mandi": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
       }
     ],
     "ratkov": [
