@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 19:10:57",
+  "actualizado_en": "12/12 19:12:42",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -71,7 +71,7 @@
     "Juan Berrocal": -2,
     "Oscar González Campos": 0,
     "Juan Cruz": -1,
-    "Rafa Rodríguez": 0,
+    "Rafa Rodríguez": 1,
     "Pablo Martínez": -1,
     "Dani Lorenzo": -1,
     "Adrián Niño": -1,
@@ -82,7 +82,7 @@
     "Eric García": 0,
     "Gerard Martín": 4,
     "Fermín López": 11,
-    "Rodri Hernández": 0,
+    "Rodri Hernández": 1,
     "Dani Olmo": 0,
     "Adeyemi": 1,
     "Raphinha": 4,
@@ -1681,6 +1681,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "pablo martinez": [
@@ -1738,6 +1743,13 @@
       },
       {
         "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "rodri hernandez": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
