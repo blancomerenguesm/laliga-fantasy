@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 19:02:34",
+  "actualizado_en": "12/12 19:04:35",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -65,7 +65,7 @@
     "Abde Rebbach": 3,
     "Miguel Rodríguez": 1,
     "Aitor Mañas": 1,
-    "Alfonso Herrero": 0,
+    "Alfonso Herrero": 1,
     "Carlos Puga": 0,
     "Ángel Recio": 0,
     "Juan Berrocal": 0,
@@ -76,7 +76,7 @@
     "Dani Lorenzo": 0,
     "Adrián Niño": 0,
     "Chupe": 0,
-    "Joan García": 0,
+    "Joan García": 1,
     "Kounde": 0,
     "Cubarsí": 0,
     "Eric García": 0,
@@ -84,7 +84,7 @@
     "Fermín López": 5,
     "Rodri Hernández": 0,
     "Dani Olmo": 0,
-    "Adeyemi": 0,
+    "Adeyemi": 1,
     "Raphinha": 4,
     "Gordon": 0,
     "Luiz Junior": 10,
@@ -1631,10 +1631,31 @@
         "dazn": false
       }
     ],
+    "alfonso herrero": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "joan garcia": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "fermin lopez": [
       {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      }
+    ],
+    "adeyemi": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
