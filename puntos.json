@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 22:20:47",
+  "actualizado_en": "12/12 22:22:34",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -107,9 +107,10 @@
     "Isco": 1,
     "Abde Ezzalzouli": -1,
     "Nelson Deossa": 1,
-    "Cucho Hernández": 2,
+    "Cucho Hernández": 1,
+    "Aitor Ruibal": 0,
     "Agirrezabala": 2,
-    "Jorge Salinas": -1,
+    "Jorge Salinas": 0,
     "Pedro Felipe": 2,
     "Facu González": 0,
     "Aarón Martín": 0,
@@ -259,6 +260,7 @@
     "Abde Ezzalzouli": "Betis",
     "Nelson Deossa": "Betis",
     "Cucho Hernández": "Betis",
+    "Aitor Ruibal": "Betis",
     "Agirrezabala": "Racing",
     "Jorge Salinas": "Racing",
     "Pedro Felipe": "Racing",
@@ -2529,6 +2531,11 @@
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "agirrezabala": [
@@ -2539,6 +2546,11 @@
       }
     ],
     "jorge salinas": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
