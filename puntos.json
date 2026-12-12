@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 22:38:32",
+  "actualizado_en": "12/12 22:41:03",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -111,9 +111,9 @@
     "Aitor Ruibal": 4,
     "Héctor Bellerín": 0,
     "Agirrezabala": 3,
-    "Jorge Salinas": 0,
+    "Jorge Salinas": 1,
     "Pedro Felipe": 2,
-    "Facu González": 0,
+    "Facu González": 1,
     "Aarón Martín": 1,
     "Prati": 0,
     "Canales": 0,
@@ -2606,6 +2606,11 @@
         "dazn": false
       },
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -2626,7 +2631,7 @@
     "facu gonzalez": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
