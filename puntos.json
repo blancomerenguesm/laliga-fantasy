@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 19:21:06",
+  "actualizado_en": "12/12 19:22:35",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -65,13 +65,13 @@
     "Abde Rebbach": 3,
     "Miguel Rodríguez": 1,
     "Aitor Mañas": 1,
-    "Alfonso Herrero": -1,
+    "Alfonso Herrero": -3,
     "Carlos Puga": -1,
     "Ángel Recio": -1,
     "Juan Berrocal": -2,
     "Oscar González Campos": 0,
     "Juan Cruz": -1,
-    "Rafa Rodríguez": 1,
+    "Rafa Rodríguez": 0,
     "Pablo Martínez": -1,
     "Dani Lorenzo": -1,
     "Adrián Niño": 0,
@@ -84,7 +84,7 @@
     "Fermín López": 11,
     "Rodri Hernández": 1,
     "Dani Olmo": 0,
-    "Adeyemi": 1,
+    "Adeyemi": 4,
     "Raphinha": 4,
     "Gordon": -1,
     "Luiz Junior": 10,
@@ -1641,6 +1641,11 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Penaltis cometidos",
+        "puntos": "-2",
+        "dazn": false
       }
     ],
     "carlos puga": [
@@ -1684,6 +1689,11 @@
     "rafa rodriguez": [
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       },
@@ -1771,8 +1781,13 @@
     ],
     "adeyemi": [
       {
+        "concepto": "Penaltis provados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
