@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 18:48:36",
+  "actualizado_en": "12/12 18:50:51",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -76,8 +76,6 @@
     "Dani Lorenzo": 0,
     "Adrián Niño": 0,
     "Chupe": 0,
-    "José Salinas": 0,
-    "": 0,
     "Joan García": 0,
     "Kounde": 0,
     "Cubarsí": 0,
@@ -197,8 +195,6 @@
     "Dani Lorenzo": "Málaga",
     "Adrián Niño": "Málaga",
     "Chupe": "Málaga",
-    "José Salinas": "Málaga",
-    "": "Málaga",
     "Joan García": "Barcelona",
     "Kounde": "Barcelona",
     "Cubarsí": "Barcelona",
@@ -248,8 +244,8 @@
     "Sevilla": 2,
     "Levante": 2,
     "Alavés": 2,
-    "Málaga": 2,
-    "Barcelona": 2,
+    "Málaga": 0,
+    "Barcelona": 5,
     "Villarreal": 5,
     "Rayo": 0
   },
