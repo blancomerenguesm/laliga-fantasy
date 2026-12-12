@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 21:24:42",
+  "actualizado_en": "12/12 21:26:35",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -117,7 +117,7 @@
     "Canales": 0,
     "Íñigo Vicente": 1,
     "André Almeida": 0,
-    "Iker Luque": 1,
+    "Iker Luque": 2,
     "Zabiri": 0,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
@@ -2424,6 +2424,11 @@
       }
     ],
     "iker luque": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
