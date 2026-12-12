@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 21:42:33",
+  "actualizado_en": "12/12 21:44:30",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -115,8 +115,8 @@
     "Aarón Martín": 0,
     "Prati": 0,
     "Canales": 0,
-    "Íñigo Vicente": 7,
-    "André Almeida": 0,
+    "Íñigo Vicente": 6,
+    "André Almeida": 1,
     "Iker Luque": 2,
     "Zabiri": 5,
     "Luiz Junior": 10,
@@ -2469,6 +2469,18 @@
       },
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "andre almeida": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
