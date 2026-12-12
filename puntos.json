@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 22:22:34",
+  "actualizado_en": "12/12 22:24:37",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -98,8 +98,8 @@
     "Gabriel Jesús": 14,
     "Gavi": 3,
     "Álvaro Valles": 2,
-    "Ángel Ortiz": 1,
-    "Marc Bartra": 1,
+    "Ángel Ortiz": 2,
+    "Marc Bartra": 2,
     "Diego Llorente": 2,
     "Fran García": 0,
     "Marc Roca": 1,
@@ -109,6 +109,7 @@
     "Nelson Deossa": 1,
     "Cucho Hernández": 1,
     "Aitor Ruibal": 0,
+    "Héctor Bellerín": 0,
     "Agirrezabala": 2,
     "Jorge Salinas": 0,
     "Pedro Felipe": 2,
@@ -261,6 +262,7 @@
     "Nelson Deossa": "Betis",
     "Cucho Hernández": "Betis",
     "Aitor Ruibal": "Betis",
+    "Héctor Bellerín": "Betis",
     "Agirrezabala": "Racing",
     "Jorge Salinas": "Racing",
     "Pedro Felipe": "Racing",
@@ -2428,9 +2430,19 @@
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "marc bartra": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
