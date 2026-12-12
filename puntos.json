@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 21:36:31",
+  "actualizado_en": "12/12 21:38:34",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -115,7 +115,7 @@
     "Aarón Martín": 0,
     "Prati": 0,
     "Canales": 0,
-    "Íñigo Vicente": 2,
+    "Íñigo Vicente": 6,
     "André Almeida": 0,
     "Iker Luque": 2,
     "Zabiri": 5,
@@ -2439,8 +2439,13 @@
     ],
     "inigo vicente": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
