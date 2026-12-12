@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 17:04:35",
+  "actualizado_en": "12/12 17:06:39",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -75,7 +75,7 @@
     "Carlos Macia": 0,
     "Comesaña": 0,
     "Nicolas Pépé": 4,
-    "Mikautadze": 2,
+    "Mikautadze": 1,
     "Emil Audero": 1,
     "Ratiu": 1,
     "Lejeune": 0,
@@ -1615,11 +1615,6 @@
     "mikautadze": [
       {
         "concepto": "Balones al área",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
