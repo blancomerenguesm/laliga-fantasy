@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 22:26:33",
+  "actualizado_en": "12/12 22:28:34",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -104,17 +104,17 @@
     "Fran García": 0,
     "Marc Roca": 1,
     "Rodrigo Riquelme": 2,
-    "Isco": 1,
+    "Isco": 2,
     "Abde Ezzalzouli": -1,
     "Nelson Deossa": 1,
     "Cucho Hernández": 1,
     "Aitor Ruibal": 0,
     "Héctor Bellerín": 0,
-    "Agirrezabala": 2,
+    "Agirrezabala": 3,
     "Jorge Salinas": 0,
     "Pedro Felipe": 2,
     "Facu González": 0,
-    "Aarón Martín": 0,
+    "Aarón Martín": 1,
     "Prati": 0,
     "Canales": 0,
     "Íñigo Vicente": 6,
@@ -314,8 +314,8 @@
     "Alavés": 2,
     "Málaga": 0,
     "Barcelona": 5,
-    "Betis": 0,
-    "Racing": 5,
+    "Betis": 2,
+    "Racing": 2,
     "Villarreal": 5,
     "Rayo": 0
   },
@@ -2499,6 +2499,11 @@
         "dazn": false
       },
       {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
@@ -2555,6 +2560,11 @@
         "concepto": "Paradas",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "jorge salinas": [
@@ -2589,6 +2599,23 @@
       },
       {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "aaron martin": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
