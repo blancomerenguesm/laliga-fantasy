@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 16:28:37",
+  "actualizado_en": "12/12 16:31:07",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -69,7 +69,7 @@
     "Alex Freeman": 0,
     "Santiago Mouriño": 0,
     "Logan Costa": 0,
-    "Carlos Romero": 0,
+    "Carlos Romero": 1,
     "Sergi Cardona": 0,
     "Alberto Moleiro": 0,
     "Carlos Macia": 0,
@@ -1561,6 +1561,13 @@
     "aitor manas": [
       {
         "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "carlos romero": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
