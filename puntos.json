@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 19:04:35",
+  "actualizado_en": "12/12 19:06:37",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -67,11 +67,11 @@
     "Aitor Mañas": 1,
     "Alfonso Herrero": 1,
     "Carlos Puga": 0,
-    "Ángel Recio": 0,
+    "Ángel Recio": 1,
     "Juan Berrocal": 0,
     "Oscar González Campos": 0,
     "Juan Cruz": 0,
-    "Rafa Rodríguez": 0,
+    "Rafa Rodríguez": 1,
     "Pablo Martínez": 0,
     "Dani Lorenzo": 0,
     "Adrián Niño": 0,
@@ -1634,6 +1634,20 @@
     "alfonso herrero": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "angel recio": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "rafa rodriguez": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
