@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 19:08:36",
+  "actualizado_en": "12/12 19:10:57",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -65,23 +65,23 @@
     "Abde Rebbach": 3,
     "Miguel Rodríguez": 1,
     "Aitor Mañas": 1,
-    "Alfonso Herrero": 1,
-    "Carlos Puga": 0,
-    "Ángel Recio": 1,
-    "Juan Berrocal": 0,
+    "Alfonso Herrero": -1,
+    "Carlos Puga": -2,
+    "Ángel Recio": -2,
+    "Juan Berrocal": -2,
     "Oscar González Campos": 0,
-    "Juan Cruz": 0,
-    "Rafa Rodríguez": 1,
-    "Pablo Martínez": 0,
-    "Dani Lorenzo": 0,
-    "Adrián Niño": 0,
-    "Chupe": 0,
+    "Juan Cruz": -1,
+    "Rafa Rodríguez": 0,
+    "Pablo Martínez": -1,
+    "Dani Lorenzo": -1,
+    "Adrián Niño": -1,
+    "Chupe": -1,
     "Joan García": 1,
     "Kounde": 0,
     "Cubarsí": 0,
     "Eric García": 0,
-    "Gerard Martín": 0,
-    "Fermín López": 5,
+    "Gerard Martín": 4,
+    "Fermín López": 11,
     "Rodri Hernández": 0,
     "Dani Olmo": 0,
     "Adeyemi": 1,
@@ -1636,19 +1636,78 @@
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "carlos puga": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
       }
     ],
     "angel recio": [
       {
-        "concepto": "Despejes",
-        "puntos": "1",
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "juan berrocal": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "juan cruz": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
     "rafa rodriguez": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "pablo martinez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "dani lorenzo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "adrian nino": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "chupe": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -1659,10 +1718,27 @@
         "dazn": false
       }
     ],
+    "gerard martin": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "fermin lopez": [
       {
         "concepto": "Goles",
-        "puntos": "5",
+        "puntos": "10",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       }
     ],
