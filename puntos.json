@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 22:52:34",
+  "actualizado_en": "12/12 22:54:39",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -99,7 +99,7 @@
     "Gavi": 3,
     "Álvaro Valles": 2,
     "Ángel Ortiz": 2,
-    "Marc Bartra": 2,
+    "Marc Bartra": 3,
     "Diego Llorente": 3,
     "Fran García": 1,
     "Marc Roca": 1,
@@ -117,7 +117,7 @@
     "Pedro Felipe": 2,
     "Facu González": 1,
     "Aarón Martín": 0,
-    "Prati": 0,
+    "Prati": 1,
     "Canales": 0,
     "Íñigo Vicente": 7,
     "André Almeida": 2,
@@ -126,6 +126,8 @@
     "Iván Martín": 0,
     "Belocian": 0,
     "Hugo Pérez Sañudo": 0,
+    "Villalibre": 0,
+    "Sainz-Maza": 0,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
     "Santiago Mouriño": 8,
@@ -284,6 +286,8 @@
     "Iván Martín": "Racing",
     "Belocian": "Racing",
     "Hugo Pérez Sañudo": "Racing",
+    "Villalibre": "Racing",
+    "Sainz-Maza": "Racing",
     "Luiz Junior": "Villarreal",
     "Alex Freeman": "Villarreal",
     "Santiago Mouriño": "Villarreal",
@@ -2460,7 +2464,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -2684,6 +2688,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "prati": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
