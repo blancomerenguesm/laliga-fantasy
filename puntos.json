@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 19:46:36",
+  "actualizado_en": "12/12 19:48:41",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -65,7 +65,7 @@
     "Abde Rebbach": 3,
     "Miguel Rodríguez": 1,
     "Aitor Mañas": 1,
-    "Alfonso Herrero": -4,
+    "Alfonso Herrero": -3,
     "Carlos Puga": -1,
     "Ángel Recio": -1,
     "Juan Berrocal": -2,
@@ -77,6 +77,7 @@
     "Adrián Niño": 0,
     "Chupe": -1,
     "Joaquín Muñoz": 0,
+    "David Larrubia": 0,
     "Joan García": 1,
     "Kounde": 0,
     "Cubarsí": 0,
@@ -87,7 +88,7 @@
     "Dani Olmo": 0,
     "Adeyemi": 3,
     "Raphinha": 8,
-    "Gordon": -1,
+    "Gordon": 0,
     "Marc Bernal": 0,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
@@ -198,6 +199,7 @@
     "Adrián Niño": "Málaga",
     "Chupe": "Málaga",
     "Joaquín Muñoz": "Málaga",
+    "David Larrubia": "Málaga",
     "Joan García": "Barcelona",
     "Kounde": "Barcelona",
     "Cubarsí": "Barcelona",
@@ -1638,7 +1640,7 @@
     "alfonso herrero": [
       {
         "concepto": "Paradas",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -1835,6 +1837,11 @@
       }
     ],
     "gordon": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
