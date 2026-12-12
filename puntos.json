@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 22:46:34",
+  "actualizado_en": "12/12 22:48:34",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -100,12 +100,12 @@
     "Álvaro Valles": 2,
     "Ángel Ortiz": 2,
     "Marc Bartra": 1,
-    "Diego Llorente": 2,
+    "Diego Llorente": 3,
     "Fran García": 1,
     "Marc Roca": 1,
     "Rodrigo Riquelme": 2,
-    "Isco": 9,
-    "Abde Ezzalzouli": 0,
+    "Isco": 8,
+    "Abde Ezzalzouli": 1,
     "Nelson Deossa": 1,
     "Cucho Hernández": 1,
     "Aitor Ruibal": 4,
@@ -116,7 +116,7 @@
     "Jorge Salinas": 1,
     "Pedro Felipe": 2,
     "Facu González": 1,
-    "Aarón Martín": 1,
+    "Aarón Martín": 0,
     "Prati": 0,
     "Canales": 0,
     "Íñigo Vicente": 7,
@@ -2463,7 +2463,7 @@
     "diego llorente": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -2536,11 +2536,16 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
     "abde ezzalzouli": [
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -2669,7 +2674,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
