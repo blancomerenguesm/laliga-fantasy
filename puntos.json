@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 19:42:40",
+  "actualizado_en": "12/12 19:44:33",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -80,7 +80,7 @@
     "Joan García": 1,
     "Kounde": 0,
     "Cubarsí": 0,
-    "Eric García": 0,
+    "Eric García": 1,
     "Gerard Martín": 3,
     "Fermín López": 11,
     "Rodri Hernández": 1,
@@ -1751,6 +1751,13 @@
       }
     ],
     "joan garcia": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "eric garcia": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
