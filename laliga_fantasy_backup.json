@@ -284,7 +284,7 @@
     },
     {
       "manager": "Humanes",
-      "total": 0,
+      "total": 2,
       "players": [
         {
           "n": "Ryan",
@@ -296,7 +296,7 @@
           "n": "Quagliata",
           "t": "Deportivo",
           "p": "",
-          "c": true
+          "c": false
         },
         {
           "n": "Adrià Pedrosa",
@@ -314,7 +314,7 @@
           "n": "Olasagasti",
           "t": "Levante",
           "p": 2,
-          "c": false
+          "c": true
         },
         {
           "n": "Beñat Prados",
