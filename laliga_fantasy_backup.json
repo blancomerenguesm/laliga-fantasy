@@ -44,7 +44,7 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 18,
+      "total": 23,
       "players": [
         {
           "n": "Matías Dituro",
@@ -85,7 +85,7 @@
         {
           "n": "Denis Suárez",
           "t": "Alavés",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
@@ -97,7 +97,7 @@
         {
           "n": "Iván Romero",
           "t": "Levante",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -124,7 +124,7 @@
     },
     {
       "manager": "Álex",
-      "total": 5,
+      "total": 11,
       "players": [
         {
           "n": "Radu",
@@ -141,7 +141,7 @@
         {
           "n": "Jonny",
           "t": "Alavés",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
@@ -159,7 +159,7 @@
         {
           "n": "Requena",
           "t": "Levante",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -171,7 +171,7 @@
         {
           "n": "Carlos Macia",
           "t": "Villarreal",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -196,7 +196,7 @@
       "coach": {
         "n": "Luis Castro",
         "t": "Levante",
-        "p": ""
+        "p": 2
       },
       "historicPoints": 1007,
       "debt": 8.666666666666668,
@@ -204,7 +204,7 @@
     },
     {
       "manager": "Roy",
-      "total": 29,
+      "total": 31,
       "players": [
         {
           "n": "Gulacsi",
@@ -245,7 +245,7 @@
         {
           "n": "Antonio Blanco",
           "t": "Alavés",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -289,14 +289,14 @@
         {
           "n": "Ryan",
           "t": "Levante",
-          "p": "",
-          "c": true
+          "p": -2,
+          "c": false
         },
         {
           "n": "Quagliata",
           "t": "Deportivo",
           "p": "",
-          "c": false
+          "c": true
         },
         {
           "n": "Adrià Pedrosa",
@@ -313,7 +313,7 @@
         {
           "n": "Olasagasti",
           "t": "Levante",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 10,
+      "total": 37,
       "players": [
         {
           "n": "Van Oevelen",
@@ -387,7 +387,7 @@
         {
           "n": "Lejeune",
           "t": "Rayo",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -411,7 +411,7 @@
         {
           "n": "Ángel Pérez",
           "t": "Alavés",
-          "p": "",
+          "p": 7,
           "c": false
         },
         {
@@ -429,7 +429,7 @@
         {
           "n": "Toni Martínez",
           "t": "Alavés",
-          "p": "",
+          "p": 20,
           "c": false
         }
       ],
@@ -444,7 +444,7 @@
     },
     {
       "manager": "Javi",
-      "total": 0,
+      "total": 3,
       "players": [
         {
           "n": "Sergio Herrera",
@@ -461,7 +461,7 @@
         {
           "n": "Ville Koski",
           "t": "Alavés",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -473,7 +473,7 @@
         {
           "n": "Logan Costa",
           "t": "Villarreal",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -497,7 +497,7 @@
         {
           "n": "Mikautadze",
           "t": "Villarreal",
-          "p": "",
+          "p": 0,
           "c": true
         },
         {
@@ -516,7 +516,7 @@
       "coach": {
         "n": "Íñigo Pérez",
         "t": "Villarreal",
-        "p": ""
+        "p": 2
       },
       "historicPoints": 914,
       "debt": 7.666666666666667,
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 9,
+      "total": 13,
       "players": [
         {
           "n": "Fortuño",
@@ -535,13 +535,13 @@
         {
           "n": "Nahuel Tenaglia",
           "t": "Alavés",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
           "n": "Ratiu",
           "t": "Rayo",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -553,7 +553,7 @@
         {
           "n": "Carlos Romero",
           "t": "Villarreal",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -565,7 +565,7 @@
         {
           "n": "Thiago Fernández",
           "t": "Levante",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
@@ -604,7 +604,7 @@
     },
     {
       "manager": "Poty",
-      "total": 4,
+      "total": 12,
       "players": [
         {
           "n": "Joan García",
@@ -621,7 +621,7 @@
         {
           "n": "Adrián de la Fuente",
           "t": "Levante",
-          "p": "",
+          "p": 8,
           "c": false
         },
         {
@@ -645,7 +645,7 @@
         {
           "n": "Pathé Ciss",
           "t": "Rayo",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -713,7 +713,7 @@
         {
           "n": "Alex Freeman",
           "t": "Villarreal",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
