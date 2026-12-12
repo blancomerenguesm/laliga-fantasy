@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 16:32:39",
+  "actualizado_en": "12/12 16:34:31",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -71,10 +71,10 @@
     "Logan Costa": 0,
     "Carlos Romero": 1,
     "Sergi Cardona": 0,
-    "Alberto Moleiro": 0,
+    "Alberto Moleiro": 4,
     "Carlos Macia": 0,
     "Comesaña": 0,
-    "Nicolas Pépé": 0,
+    "Nicolas Pépé": 4,
     "Mikautadze": 0,
     "Emil Audero": 0,
     "Ratiu": 0,
@@ -180,8 +180,8 @@
     "Sevilla": 2,
     "Levante": 2,
     "Alavés": 2,
-    "Villarreal": 2,
-    "Rayo": 2
+    "Villarreal": 5,
+    "Rayo": 0
   },
   "desgloses": {
     "matias dituro": [
@@ -1569,6 +1569,25 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "alberto moleiro": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "nicolas pepe": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ],
