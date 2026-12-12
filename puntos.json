@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 22:08:30",
+  "actualizado_en": "12/12 22:10:53",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -97,7 +97,7 @@
     "Alejandro Balde": 12,
     "Gabriel Jesús": 14,
     "Gavi": 3,
-    "Álvaro Valles": 1,
+    "Álvaro Valles": 2,
     "Ángel Ortiz": 0,
     "Marc Bartra": 1,
     "Diego Llorente": 2,
@@ -118,7 +118,7 @@
     "Íñigo Vicente": 6,
     "André Almeida": 1,
     "Iker Luque": 2,
-    "Zabiri": 5,
+    "Zabiri": 6,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
     "Santiago Mouriño": 8,
@@ -2414,6 +2414,11 @@
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "marc bartra": [
@@ -2579,7 +2584,7 @@
       },
       {
         "concepto": "Tiros a puerta",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
