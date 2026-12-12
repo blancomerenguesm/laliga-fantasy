@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 20:24:36",
+  "actualizado_en": "12/12 20:26:31",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -35,15 +35,15 @@
     "Peque": 2,
     "Ryan": -2,
     "Nacho Pérez": 8,
-    "Adrián de la Fuente": 8,
     "Aïssa Mandi": 1,
+    "Adrián de la Fuente": 8,
     "Marc Santos": -2,
-    "Bardeli": 3,
-    "Requena": 1,
     "Olasagasti": 2,
-    "Iván Romero": 2,
-    "Ratkov": 18,
+    "Requena": 1,
+    "Bardeli": 3,
     "Brugui": 3,
+    "Ratkov": 18,
+    "Iván Romero": 2,
     "Hugo Sotelo": 0,
     "Etta Eyong": 0,
     "Thiago Fernández": 3,
@@ -55,11 +55,11 @@
     "Valentini": -1,
     "Youssef Enríquez": -1,
     "Ángel Pérez": 7,
+    "Denis Suárez": 3,
     "Guevara": 0,
     "Antonio Blanco": 2,
-    "Denis Suárez": 3,
-    "Mariano Díaz": 0,
     "Toni Martínez": 20,
+    "Mariano Díaz": 0,
     "Jonny": 3,
     "Aleñá": 5,
     "Abde Rebbach": 3,
@@ -164,15 +164,15 @@
     "Peque": "Sevilla",
     "Ryan": "Levante",
     "Nacho Pérez": "Levante",
-    "Adrián de la Fuente": "Levante",
     "Aïssa Mandi": "Levante",
+    "Adrián de la Fuente": "Levante",
     "Marc Santos": "Levante",
-    "Bardeli": "Levante",
-    "Requena": "Levante",
     "Olasagasti": "Levante",
-    "Iván Romero": "Levante",
-    "Ratkov": "Levante",
+    "Requena": "Levante",
+    "Bardeli": "Levante",
     "Brugui": "Levante",
+    "Ratkov": "Levante",
+    "Iván Romero": "Levante",
     "Hugo Sotelo": "Levante",
     "Etta Eyong": "Levante",
     "Thiago Fernández": "Levante",
@@ -184,11 +184,11 @@
     "Valentini": "Alavés",
     "Youssef Enríquez": "Alavés",
     "Ángel Pérez": "Alavés",
+    "Denis Suárez": "Alavés",
     "Guevara": "Alavés",
     "Antonio Blanco": "Alavés",
-    "Denis Suárez": "Alavés",
-    "Mariano Díaz": "Alavés",
     "Toni Martínez": "Alavés",
+    "Mariano Díaz": "Alavés",
     "Jonny": "Alavés",
     "Aleñá": "Alavés",
     "Abde Rebbach": "Alavés",
@@ -1041,6 +1041,23 @@
         "dazn": true
       }
     ],
+    "aissa mandi": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "adrian de la fuente": [
       {
         "concepto": "Minutos Jugados",
@@ -1078,23 +1095,6 @@
         "dazn": true
       }
     ],
-    "aissa mandi": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      }
-    ],
     "marc santos": [
       {
         "concepto": "Minutos Jugados",
@@ -1119,50 +1119,6 @@
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
-        "dazn": false
-      }
-    ],
-    "bardeli": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Asistencias sin gol",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
-    "requena": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Tarjetas amarillas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
         "dazn": false
       }
     ],
@@ -1198,7 +1154,7 @@
         "dazn": false
       }
     ],
-    "ivan romero": [
+    "requena": [
       {
         "concepto": "Minutos Jugados",
         "puntos": "2",
@@ -1210,9 +1166,58 @@
         "dazn": false
       },
       {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      }
+    ],
+    "bardeli": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "brugui": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "ratkov": [
@@ -1242,15 +1247,10 @@
         "dazn": true
       }
     ],
-    "brugui": [
+    "ivan romero": [
       {
         "concepto": "Minutos Jugados",
         "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
         "dazn": false
       },
       {
@@ -1259,9 +1259,9 @@
         "dazn": false
       },
       {
-        "concepto": "Puntos DAZN",
+        "concepto": "Balones recuperados",
         "puntos": "1",
-        "dazn": true
+        "dazn": false
       }
     ],
     "hugo sotelo": [
@@ -1466,6 +1466,38 @@
         "dazn": true
       }
     ],
+    "denis suarez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
     "guevara": [
       {
         "concepto": "Minutos Jugados",
@@ -1505,50 +1537,6 @@
         "dazn": true
       }
     ],
-    "denis suarez": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Asistencias sin gol",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "2",
-        "dazn": true
-      }
-    ],
-    "mariano diaz": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
     "toni martinez": [
       {
         "concepto": "Minutos Jugados",
@@ -1579,6 +1567,18 @@
         "concepto": "Puntos DAZN",
         "puntos": "4",
         "dazn": true
+      }
+    ],
+    "mariano diaz": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "jonny": [
