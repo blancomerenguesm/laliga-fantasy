@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 21:54:31",
+  "actualizado_en": "12/12 21:56:40",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -115,7 +115,7 @@
     "Aarón Martín": 0,
     "Prati": 0,
     "Canales": 0,
-    "Íñigo Vicente": 7,
+    "Íñigo Vicente": 6,
     "André Almeida": 1,
     "Iker Luque": 2,
     "Zabiri": 5,
@@ -2543,7 +2543,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "2",
+        "puntos": "1",
         "dazn": false
       },
       {
