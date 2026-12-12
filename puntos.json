@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 22:14:38",
+  "actualizado_en": "12/12 22:16:39",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -98,7 +98,7 @@
     "Gabriel Jesús": 14,
     "Gavi": 3,
     "Álvaro Valles": 2,
-    "Ángel Ortiz": 0,
+    "Ángel Ortiz": 1,
     "Marc Bartra": 1,
     "Diego Llorente": 2,
     "Fran García": 0,
@@ -107,14 +107,14 @@
     "Isco": 1,
     "Abde Ezzalzouli": -1,
     "Nelson Deossa": 2,
-    "Cucho Hernández": 1,
-    "Agirrezabala": 1,
-    "Jorge Salinas": 0,
-    "Pedro Felipe": 0,
-    "Facu González": -1,
+    "Cucho Hernández": 2,
+    "Agirrezabala": 2,
+    "Jorge Salinas": -1,
+    "Pedro Felipe": 1,
+    "Facu González": 0,
     "Aarón Martín": 0,
     "Prati": 0,
-    "Canales": 0,
+    "Canales": -1,
     "Íñigo Vicente": 6,
     "André Almeida": 1,
     "Iker Luque": 3,
@@ -2421,6 +2421,13 @@
         "dazn": false
       }
     ],
+    "angel ortiz": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "marc bartra": [
       {
         "concepto": "Balones recuperados",
@@ -2512,19 +2519,31 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "agirrezabala": [
       {
         "concepto": "Paradas",
-        "puntos": "1",
+        "puntos": "2",
+        "dazn": false
+      }
+    ],
+    "jorge salinas": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
     "pedro felipe": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -2535,7 +2554,19 @@
     ],
     "facu gonzalez": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "canales": [
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
