@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 14:44:31",
+  "actualizado_en": "12/12 14:46:36",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -35,13 +35,13 @@
     "Peque": 2,
     "Ryan": 0,
     "Nacho Pérez": 0,
-    "Adrián de la Fuente": 3,
+    "Adrián de la Fuente": 4,
     "Aïssa Mandi": 0,
     "Marc Santos": 1,
     "Bardeli": 0,
     "Requena": 0,
     "Olasagasti": 0,
-    "Iván Romero": 0,
+    "Iván Romero": 1,
     "Ratkov": 9,
     "Brugui": 0,
     "Sivera": -2,
@@ -820,11 +820,23 @@
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "marc santos": [
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ivan romero": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
