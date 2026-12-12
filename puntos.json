@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 21:40:47",
+  "actualizado_en": "12/12 21:42:33",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -97,7 +97,7 @@
     "Alejandro Balde": 12,
     "Gabriel Jesús": 14,
     "Gavi": 3,
-    "Álvaro Valles": 0,
+    "Álvaro Valles": 1,
     "Ángel Ortiz": 0,
     "Marc Bartra": 0,
     "Diego Llorente": 0,
@@ -106,7 +106,7 @@
     "Rodrigo Riquelme": 1,
     "Isco": 1,
     "Abde Ezzalzouli": 0,
-    "Nelson Deossa": 0,
+    "Nelson Deossa": 1,
     "Cucho Hernández": 0,
     "Agirrezabala": 0,
     "Jorge Salinas": 0,
@@ -115,7 +115,7 @@
     "Aarón Martín": 0,
     "Prati": 0,
     "Canales": 0,
-    "Íñigo Vicente": 6,
+    "Íñigo Vicente": 7,
     "André Almeida": 0,
     "Iker Luque": 2,
     "Zabiri": 5,
@@ -2409,6 +2409,13 @@
         "dazn": true
       }
     ],
+    "alvaro valles": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "fran garcia": [
       {
         "concepto": "Balones recuperados",
@@ -2430,6 +2437,13 @@
         "dazn": false
       }
     ],
+    "nelson deossa": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "facu gonzalez": [
       {
         "concepto": "Tarjetas amarillas",
@@ -2446,6 +2460,11 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       },
       {
