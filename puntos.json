@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 14:50:45",
+  "actualizado_en": "12/12 14:52:30",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -33,7 +33,7 @@
     "Guridi": 2,
     "Ejuke": 2,
     "Peque": 2,
-    "Ryan": 0,
+    "Ryan": 1,
     "Nacho Pérez": 0,
     "Adrián de la Fuente": 4,
     "Aïssa Mandi": 0,
@@ -44,7 +44,7 @@
     "Iván Romero": 1,
     "Ratkov": 9,
     "Brugui": 0,
-    "Sivera": -2,
+    "Sivera": -1,
     "Nahuel Tenaglia": -2,
     "Ville Koski": -1,
     "Valentini": -3,
@@ -815,6 +815,13 @@
         "dazn": true
       }
     ],
+    "ryan": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "adrian de la fuente": [
       {
         "concepto": "Asistencias de gol",
@@ -864,6 +871,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
