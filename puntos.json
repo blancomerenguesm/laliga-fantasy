@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 17:56:42",
+  "actualizado_en": "12/12 17:58:31",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -93,7 +93,9 @@
     "Sergio Camello": 0,
     "Jorge de Frutos": 0,
     "Adrià Pedrosa": 0,
-    "Randy Nteka": 0
+    "Randy Nteka": 0,
+    "Sadick": 0,
+    "Bouaré": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -187,7 +189,9 @@
     "Sergio Camello": "Rayo",
     "Jorge de Frutos": "Rayo",
     "Adrià Pedrosa": "Rayo",
-    "Randy Nteka": "Rayo"
+    "Randy Nteka": "Rayo",
+    "Sadick": "Rayo",
+    "Bouaré": "Rayo"
   },
   "entrenadores": {
     "Elche": 2,
