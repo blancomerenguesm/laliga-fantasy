@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 21:44:30",
+  "actualizado_en": "12/12 21:46:39",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -102,9 +102,9 @@
     "Marc Bartra": 0,
     "Diego Llorente": 0,
     "Fran García": 1,
-    "Marc Roca": 0,
-    "Rodrigo Riquelme": 1,
-    "Isco": 1,
+    "Marc Roca": 1,
+    "Rodrigo Riquelme": 2,
+    "Isco": 0,
     "Abde Ezzalzouli": 0,
     "Nelson Deossa": 1,
     "Cucho Hernández": 0,
@@ -2423,9 +2423,21 @@
         "dazn": false
       }
     ],
+    "marc roca": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "rodrigo riquelme": [
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
@@ -2434,6 +2446,11 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
