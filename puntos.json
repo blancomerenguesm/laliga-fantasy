@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 19:22:35",
+  "actualizado_en": "12/12 19:24:32",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -65,7 +65,7 @@
     "Abde Rebbach": 3,
     "Miguel Rodríguez": 1,
     "Aitor Mañas": 1,
-    "Alfonso Herrero": -3,
+    "Alfonso Herrero": -4,
     "Carlos Puga": -1,
     "Ángel Recio": -1,
     "Juan Berrocal": -2,
@@ -84,8 +84,8 @@
     "Fermín López": 11,
     "Rodri Hernández": 1,
     "Dani Olmo": 0,
-    "Adeyemi": 4,
-    "Raphinha": 4,
+    "Adeyemi": 3,
+    "Raphinha": 8,
     "Gordon": -1,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
@@ -1643,6 +1643,11 @@
         "dazn": false
       },
       {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
         "dazn": false
@@ -1787,11 +1792,16 @@
       },
       {
         "concepto": "Regates",
-        "puntos": "2",
+        "puntos": "1",
         "dazn": false
       }
     ],
     "raphinha": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
