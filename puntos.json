@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 19:40:51",
+  "actualizado_en": "12/12 19:42:40",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -81,7 +81,7 @@
     "Kounde": 0,
     "Cubarsí": 0,
     "Eric García": 0,
-    "Gerard Martín": 4,
+    "Gerard Martín": 3,
     "Fermín López": 11,
     "Rodri Hernández": 1,
     "Dani Olmo": 0,
@@ -1766,6 +1766,11 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
