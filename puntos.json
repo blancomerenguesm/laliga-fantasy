@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 16:46:28",
+  "actualizado_en": "12/12 16:48:30",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -83,7 +83,7 @@
     "Pedro Díaz": 0,
     "Tsitaishvili": 0,
     "Isi Palazón": 1,
-    "Álvaro García": 1,
+    "Álvaro García": 2,
     "Óscar Valentín": 1,
     "Pathé Ciss": 0,
     "Sergio Camello": 0
@@ -1601,6 +1601,11 @@
     "alvaro garcia": [
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
       }
