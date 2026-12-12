@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 15:44:41",
+  "actualizado_en": "12/12 15:46:30",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -47,6 +47,8 @@
     "Hugo Sotelo": 0,
     "Etta Eyong": 0,
     "Thiago Fernández": 0,
+    "Víctor García": 0,
+    "Paco Cortés": 0,
     "Sivera": -1,
     "Nahuel Tenaglia": -2,
     "Ville Koski": -2,
@@ -61,7 +63,8 @@
     "Jonny": 0,
     "Aleñá": 0,
     "Abde Rebbach": 0,
-    "Miguel Rodríguez": 0
+    "Miguel Rodríguez": 0,
+    "Aitor Mañas": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -109,6 +112,8 @@
     "Hugo Sotelo": "Levante",
     "Etta Eyong": "Levante",
     "Thiago Fernández": "Levante",
+    "Víctor García": "Levante",
+    "Paco Cortés": "Levante",
     "Sivera": "Alavés",
     "Nahuel Tenaglia": "Alavés",
     "Ville Koski": "Alavés",
@@ -123,7 +128,8 @@
     "Jonny": "Alavés",
     "Aleñá": "Alavés",
     "Abde Rebbach": "Alavés",
-    "Miguel Rodríguez": "Alavés"
+    "Miguel Rodríguez": "Alavés",
+    "Aitor Mañas": "Alavés"
   },
   "entrenadores": {
     "Elche": 2,
