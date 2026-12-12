@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 14:01:12",
+  "actualizado_en": "12/12 14:02:27",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -32,7 +32,29 @@
     "Isaac Romero": 2,
     "Guridi": 2,
     "Ejuke": 2,
-    "Peque": 2
+    "Peque": 2,
+    "Ryan": 0,
+    "Nacho Pérez": 0,
+    "Adrián de la Fuente": 0,
+    "Aïssa Mandi": 0,
+    "Marc Santos": 0,
+    "Bardeli": 0,
+    "Requena": 0,
+    "Olasagasti": 0,
+    "Iván Romero": 0,
+    "Ratkov": 0,
+    "Brugui": 0,
+    "Sivera": 0,
+    "Nahuel Tenaglia": 0,
+    "Ville Koski": 0,
+    "Valentini": 0,
+    "Youssef Enríquez": 0,
+    "Ángel Pérez": 0,
+    "Guevara": 0,
+    "Antonio Blanco": 0,
+    "Denis Suárez": 0,
+    "Mariano Díaz": 0,
+    "Toni Martínez": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -65,11 +87,35 @@
     "Isaac Romero": "Sevilla",
     "Guridi": "Sevilla",
     "Ejuke": "Sevilla",
-    "Peque": "Sevilla"
+    "Peque": "Sevilla",
+    "Ryan": "Levante",
+    "Nacho Pérez": "Levante",
+    "Adrián de la Fuente": "Levante",
+    "Aïssa Mandi": "Levante",
+    "Marc Santos": "Levante",
+    "Bardeli": "Levante",
+    "Requena": "Levante",
+    "Olasagasti": "Levante",
+    "Iván Romero": "Levante",
+    "Ratkov": "Levante",
+    "Brugui": "Levante",
+    "Sivera": "Alavés",
+    "Nahuel Tenaglia": "Alavés",
+    "Ville Koski": "Alavés",
+    "Valentini": "Alavés",
+    "Youssef Enríquez": "Alavés",
+    "Ángel Pérez": "Alavés",
+    "Guevara": "Alavés",
+    "Antonio Blanco": "Alavés",
+    "Denis Suárez": "Alavés",
+    "Mariano Díaz": "Alavés",
+    "Toni Martínez": "Alavés"
   },
   "entrenadores": {
     "Elche": 2,
-    "Sevilla": 2
+    "Sevilla": 2,
+    "Levante": 2,
+    "Alavés": 2
   },
   "desgloses": {
     "matias dituro": [
