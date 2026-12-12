@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 22:48:34",
+  "actualizado_en": "12/12 22:51:02",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -99,7 +99,7 @@
     "Gavi": 3,
     "Álvaro Valles": 2,
     "Ángel Ortiz": 2,
-    "Marc Bartra": 1,
+    "Marc Bartra": 2,
     "Diego Llorente": 3,
     "Fran García": 1,
     "Marc Roca": 1,
@@ -124,6 +124,7 @@
     "Iker Luque": 3,
     "Zabiri": 7,
     "Iván Martín": 0,
+    "Hugo Pérez Sañudo": 0,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
     "Santiago Mouriño": 8,
@@ -280,6 +281,7 @@
     "Iker Luque": "Racing",
     "Zabiri": "Racing",
     "Iván Martín": "Racing",
+    "Hugo Pérez Sañudo": "Racing",
     "Luiz Junior": "Villarreal",
     "Alex Freeman": "Villarreal",
     "Santiago Mouriño": "Villarreal",
@@ -2444,6 +2446,11 @@
       }
     ],
     "marc bartra": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "1",
