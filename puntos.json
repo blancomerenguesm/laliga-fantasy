@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 21:22:38",
+  "actualizado_en": "12/12 21:24:42",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -111,7 +111,7 @@
     "Agirrezabala": 0,
     "Jorge Salinas": 0,
     "Pedro Felipe": 0,
-    "Facu González": 0,
+    "Facu González": -1,
     "Aarón Martín": 0,
     "Prati": 0,
     "Canales": 0,
@@ -2407,6 +2407,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "facu gonzalez": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "inigo vicente": [
