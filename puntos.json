@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 15:06:39",
+  "actualizado_en": "12/12 15:08:29",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -40,13 +40,13 @@
     "Marc Santos": 1,
     "Bardeli": 1,
     "Requena": 0,
-    "Olasagasti": 0,
+    "Olasagasti": 1,
     "Iván Romero": 0,
     "Ratkov": 9,
     "Brugui": 0,
     "Sivera": -1,
     "Nahuel Tenaglia": -2,
-    "Ville Koski": -1,
+    "Ville Koski": -2,
     "Valentini": -3,
     "Youssef Enríquez": -2,
     "Ángel Pérez": -1,
@@ -861,6 +861,23 @@
         "dazn": false
       }
     ],
+    "olasagasti": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "ratkov": [
       {
         "concepto": "Goles",
@@ -903,11 +920,6 @@
       }
     ],
     "ville koski": [
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
