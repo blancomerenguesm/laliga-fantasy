@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 15:16:28",
+  "actualizado_en": "12/12 15:18:29",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -57,7 +57,8 @@
     "Toni Martínez": -1,
     "Jonny": 0,
     "Aleñá": 0,
-    "Abde Rebbach": 0
+    "Abde Rebbach": 0,
+    "Miguel Rodríguez": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -115,7 +116,8 @@
     "Toni Martínez": "Alavés",
     "Jonny": "Alavés",
     "Aleñá": "Alavés",
-    "Abde Rebbach": "Alavés"
+    "Abde Rebbach": "Alavés",
+    "Miguel Rodríguez": "Alavés"
   },
   "entrenadores": {
     "Elche": 2,
