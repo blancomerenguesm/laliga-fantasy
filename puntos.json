@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 17:34:35",
+  "actualizado_en": "12/12 17:36:29",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -65,17 +65,17 @@
     "Abde Rebbach": 3,
     "Miguel Rodríguez": 1,
     "Aitor Mañas": 1,
-    "Luiz Junior": 0,
+    "Luiz Junior": 1,
     "Alex Freeman": 1,
     "Santiago Mouriño": 1,
     "Logan Costa": 1,
-    "Carlos Romero": 1,
+    "Carlos Romero": 0,
     "Sergi Cardona": 0,
     "Alberto Moleiro": 3,
     "Carlos Macia": 0,
     "Comesaña": 0,
-    "Nicolas Pépé": 4,
-    "Mikautadze": 2,
+    "Nicolas Pépé": 5,
+    "Mikautadze": 3,
     "Emil Audero": 1,
     "Ratiu": 1,
     "Lejeune": 0,
@@ -86,7 +86,8 @@
     "Álvaro García": 2,
     "Óscar Valentín": 1,
     "Pathé Ciss": 1,
-    "Sergio Camello": 0
+    "Sergio Camello": 0,
+    "Jorge de Frutos": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -173,7 +174,8 @@
     "Álvaro García": "Rayo",
     "Óscar Valentín": "Rayo",
     "Pathé Ciss": "Rayo",
-    "Sergio Camello": "Rayo"
+    "Sergio Camello": "Rayo",
+    "Jorge de Frutos": "Rayo"
   },
   "entrenadores": {
     "Elche": 2,
@@ -1565,6 +1567,13 @@
         "dazn": false
       }
     ],
+    "luiz junior": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "alex freeman": [
       {
         "concepto": "Balones recuperados",
@@ -1591,6 +1600,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "alberto moleiro": [
@@ -1615,12 +1629,17 @@
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "mikautadze": [
       {
         "concepto": "Balones al área",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
