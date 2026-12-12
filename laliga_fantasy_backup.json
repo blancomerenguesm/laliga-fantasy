@@ -124,7 +124,7 @@
     },
     {
       "manager": "Álex",
-      "total": 10,
+      "total": 5,
       "players": [
         {
           "n": "Radu",
@@ -165,7 +165,7 @@
         {
           "n": "Johnny Cardoso",
           "t": "Atleti",
-          "p": 5,
+          "p": "",
           "c": false
         },
         {
@@ -204,7 +204,7 @@
     },
     {
       "manager": "Roy",
-      "total": 31,
+      "total": 29,
       "players": [
         {
           "n": "Gulacsi",
@@ -239,7 +239,7 @@
         {
           "n": "Dani Olmo",
           "t": "Barcelona",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
@@ -284,7 +284,7 @@
     },
     {
       "manager": "Humanes",
-      "total": 9,
+      "total": 0,
       "players": [
         {
           "n": "Ryan",
@@ -307,7 +307,7 @@
         {
           "n": "Héctor Bellerín",
           "t": "Betis",
-          "p": 9,
+          "p": "",
           "c": false
         },
         {
@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 20,
+      "total": 10,
       "players": [
         {
           "n": "Van Oevelen",
@@ -417,7 +417,7 @@
         {
           "n": "Mbappé",
           "t": "Real Madrid",
-          "p": 4,
+          "p": "",
           "c": true
         },
         {
@@ -429,7 +429,7 @@
         {
           "n": "Toni Martínez",
           "t": "Alavés",
-          "p": 2,
+          "p": "",
           "c": false
         }
       ],
@@ -444,7 +444,7 @@
     },
     {
       "manager": "Javi",
-      "total": 7,
+      "total": 0,
       "players": [
         {
           "n": "Sergio Herrera",
@@ -473,7 +473,7 @@
         {
           "n": "Logan Costa",
           "t": "Villarreal",
-          "p": 7,
+          "p": "",
           "c": false
         },
         {
@@ -604,12 +604,12 @@
     },
     {
       "manager": "Poty",
-      "total": 28,
+      "total": 4,
       "players": [
         {
           "n": "Joan García",
           "t": "Barcelona",
-          "p": 12,
+          "p": "",
           "c": true
         },
         {
@@ -684,7 +684,7 @@
     },
     {
       "manager": "Alberto",
-      "total": 19,
+      "total": 13,
       "players": [
         {
           "n": "Leo Román",
@@ -713,7 +713,7 @@
         {
           "n": "Alex Freeman",
           "t": "Villarreal",
-          "p": 6,
+          "p": "",
           "c": false
         },
         {
