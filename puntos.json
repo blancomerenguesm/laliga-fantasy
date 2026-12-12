@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 14:06:29",
+  "actualizado_en": "12/12 14:08:29",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -42,7 +42,7 @@
     "Requena": 0,
     "Olasagasti": 0,
     "Iván Romero": 0,
-    "Ratkov": 0,
+    "Ratkov": 4,
     "Brugui": 0,
     "Sivera": 0,
     "Nahuel Tenaglia": 0,
@@ -114,8 +114,8 @@
   "entrenadores": {
     "Elche": 2,
     "Sevilla": 2,
-    "Levante": 2,
-    "Alavés": 2
+    "Levante": 5,
+    "Alavés": 0
   },
   "desgloses": {
     "matias dituro": [
@@ -813,6 +813,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "ratkov": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
       }
     ]
   },
