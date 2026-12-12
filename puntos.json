@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 17:40:51",
+  "actualizado_en": "12/12 17:42:45",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -87,7 +87,9 @@
     "Óscar Valentín": 1,
     "Pathé Ciss": 1,
     "Sergio Camello": 0,
-    "Jorge de Frutos": 0
+    "Jorge de Frutos": 0,
+    "Adrià Pedrosa": 0,
+    "Randy Nteka": 0
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -175,7 +177,9 @@
     "Óscar Valentín": "Rayo",
     "Pathé Ciss": "Rayo",
     "Sergio Camello": "Rayo",
-    "Jorge de Frutos": "Rayo"
+    "Jorge de Frutos": "Rayo",
+    "Adrià Pedrosa": "Rayo",
+    "Randy Nteka": "Rayo"
   },
   "entrenadores": {
     "Elche": 2,
