@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 21:34:31",
+  "actualizado_en": "12/12 21:36:31",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -104,7 +104,7 @@
     "Fran García": 1,
     "Marc Roca": 0,
     "Rodrigo Riquelme": 1,
-    "Isco": 0,
+    "Isco": 1,
     "Abde Ezzalzouli": 0,
     "Nelson Deossa": 0,
     "Cucho Hernández": 0,
@@ -118,7 +118,7 @@
     "Íñigo Vicente": 2,
     "André Almeida": 0,
     "Iker Luque": 2,
-    "Zabiri": 0,
+    "Zabiri": 5,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
     "Santiago Mouriño": 8,
@@ -2423,6 +2423,13 @@
         "dazn": false
       }
     ],
+    "isco": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "facu gonzalez": [
       {
         "concepto": "Tarjetas amarillas",
@@ -2450,6 +2457,18 @@
       },
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "zabiri": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
