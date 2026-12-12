@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 14:12:29",
+  "actualizado_en": "12/12 14:14:27",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -35,8 +35,8 @@
     "Peque": 2,
     "Ryan": 0,
     "Nacho Pérez": 0,
-    "Adrián de la Fuente": 0,
-    "Aïssa Mandi": 3,
+    "Adrián de la Fuente": 3,
+    "Aïssa Mandi": 0,
     "Marc Santos": 0,
     "Bardeli": 0,
     "Requena": 0,
@@ -815,7 +815,7 @@
         "dazn": true
       }
     ],
-    "aissa mandi": [
+    "adrian de la fuente": [
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
