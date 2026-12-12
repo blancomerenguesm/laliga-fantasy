@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 14:20:49",
+  "actualizado_en": "12/12 14:22:28",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -42,19 +42,19 @@
     "Requena": 0,
     "Olasagasti": 0,
     "Iván Romero": 0,
-    "Ratkov": 4,
+    "Ratkov": 9,
     "Brugui": 0,
-    "Sivera": 0,
-    "Nahuel Tenaglia": 0,
-    "Ville Koski": 0,
-    "Valentini": 0,
-    "Youssef Enríquez": 0,
-    "Ángel Pérez": 0,
-    "Guevara": 0,
-    "Antonio Blanco": 0,
-    "Denis Suárez": 0,
-    "Mariano Díaz": 0,
-    "Toni Martínez": 0
+    "Sivera": -2,
+    "Nahuel Tenaglia": -2,
+    "Ville Koski": -2,
+    "Valentini": -2,
+    "Youssef Enríquez": -2,
+    "Ángel Pérez": -1,
+    "Guevara": -1,
+    "Antonio Blanco": -1,
+    "Denis Suárez": -1,
+    "Mariano Díaz": -1,
+    "Toni Martínez": -1
   },
   "jugadores_equipos": {
     "Matías Dituro": "Elche",
@@ -825,7 +825,89 @@
     "ratkov": [
       {
         "concepto": "Goles",
-        "puntos": "4",
+        "puntos": "8",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "sivera": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "nahuel tenaglia": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "ville koski": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "valentini": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "youssef enriquez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "angel perez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "guevara": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "antonio blanco": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "denis suarez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "mariano diaz": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "toni martinez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ]
