@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 18:50:51",
+  "actualizado_en": "12/12 18:52:44",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -81,11 +81,11 @@
     "Cubarsí": 0,
     "Eric García": 0,
     "Gerard Martín": 0,
-    "Fermín López": 0,
+    "Fermín López": 5,
     "Rodri Hernández": 0,
     "Dani Olmo": 0,
     "Adeyemi": 0,
-    "Raphinha": 0,
+    "Raphinha": 4,
     "Gordon": 0,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
@@ -1627,6 +1627,25 @@
     "aitor manas": [
       {
         "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "fermin lopez": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      }
+    ],
+    "raphinha": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
       }
