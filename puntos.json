@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 22:31:04",
+  "actualizado_en": "12/12 22:32:31",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -101,14 +101,14 @@
     "Ángel Ortiz": 2,
     "Marc Bartra": 2,
     "Diego Llorente": 2,
-    "Fran García": 0,
+    "Fran García": 1,
     "Marc Roca": 1,
     "Rodrigo Riquelme": 2,
     "Isco": 9,
     "Abde Ezzalzouli": -1,
     "Nelson Deossa": 1,
     "Cucho Hernández": 1,
-    "Aitor Ruibal": 0,
+    "Aitor Ruibal": 4,
     "Héctor Bellerín": 0,
     "Agirrezabala": 3,
     "Jorge Salinas": 0,
@@ -120,7 +120,7 @@
     "Íñigo Vicente": 6,
     "André Almeida": 0,
     "Iker Luque": 4,
-    "Zabiri": 6,
+    "Zabiri": 7,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
     "Santiago Mouriño": 8,
@@ -2463,6 +2463,11 @@
     ],
     "fran garcia": [
       {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -2494,12 +2499,22 @@
     ],
     "isco": [
       {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
         "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       },
@@ -2552,6 +2567,18 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "aitor ruibal": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -2664,6 +2691,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "iker luque": [
@@ -2692,6 +2724,11 @@
       {
         "concepto": "Tiros a puerta",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
