@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 21:46:39",
+  "actualizado_en": "12/12 21:48:44",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -100,7 +100,7 @@
     "Álvaro Valles": 1,
     "Ángel Ortiz": 0,
     "Marc Bartra": 0,
-    "Diego Llorente": 0,
+    "Diego Llorente": 2,
     "Fran García": 1,
     "Marc Roca": 1,
     "Rodrigo Riquelme": 2,
@@ -2412,6 +2412,18 @@
     "alvaro valles": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "diego llorente": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
