@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 17:22:35",
+  "actualizado_en": "12/12 17:24:38",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -71,7 +71,7 @@
     "Logan Costa": 1,
     "Carlos Romero": 1,
     "Sergi Cardona": 0,
-    "Alberto Moleiro": 4,
+    "Alberto Moleiro": 3,
     "Carlos Macia": 0,
     "Comesaña": 0,
     "Nicolas Pépé": 4,
@@ -80,7 +80,7 @@
     "Ratiu": 1,
     "Lejeune": 0,
     "Jozhua Vertrouwd": -1,
-    "Pedro Díaz": -1,
+    "Pedro Díaz": 0,
     "Tsitaishvili": 0,
     "Isi Palazón": 1,
     "Álvaro García": 2,
@@ -1603,6 +1603,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "nicolas pepe": [
@@ -1644,6 +1649,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
