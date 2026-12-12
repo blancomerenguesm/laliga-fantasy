@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 14:36:30",
+  "actualizado_en": "12/12 14:38:36",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -45,7 +45,7 @@
     "Ratkov": 9,
     "Brugui": 0,
     "Sivera": -2,
-    "Nahuel Tenaglia": -2,
+    "Nahuel Tenaglia": -3,
     "Ville Koski": -2,
     "Valentini": -2,
     "Youssef Enríquez": -2,
@@ -852,6 +852,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
