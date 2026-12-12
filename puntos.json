@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "12/12 14:24:35",
+  "actualizado_en": "12/12 14:26:29",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -37,7 +37,7 @@
     "Nacho Pérez": 0,
     "Adrián de la Fuente": 3,
     "Aïssa Mandi": 0,
-    "Marc Santos": 0,
+    "Marc Santos": 1,
     "Bardeli": 0,
     "Requena": 0,
     "Olasagasti": 0,
@@ -819,6 +819,13 @@
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      }
+    ],
+    "marc santos": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
