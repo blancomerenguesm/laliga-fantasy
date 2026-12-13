@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:51:03",
+  "actualizado_en": "13/12 19:52:42",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -191,13 +191,13 @@
     "Hugo Pérez Sañudo": 0,
     "Villalibre": 2,
     "Sainz-Maza": 2,
-    "Alex Remiro": 0,
+    "Alex Remiro": 1,
     "Jon Aramburu": 0,
-    "Jon Martín": 0,
+    "Jon Martín": 1,
     "Mamadou Sarr": -2,
     "Aihen Muñoz": -1,
     "Kubo": 0,
-    "Gorrotxategi": 1,
+    "Gorrotxategi": 0,
     "Carlos Soler": 5,
     "Oyarzabal": 0,
     "Oskarsson": 3,
@@ -205,14 +205,14 @@
     "Jon Pacheco": 0,
     "David Soria": 0,
     "Andrés García": 1,
-    "Zaid Romero": 0,
+    "Zaid Romero": 1,
     "Johan Mojica": 0,
     "Ramón Terrats": 0,
-    "Gudelj": 2,
+    "Gudelj": 3,
     "Francho Serrano": 0,
-    "Mario Martín": 0,
+    "Mario Martín": -1,
     "Enes Ünal": 1,
-    "Satriano": -1,
+    "Satriano": 0,
     "Iván Azón": 0,
     "Davinchi": 0,
     "Luiz Junior": 10,
@@ -4578,6 +4578,13 @@
         "dazn": true
       }
     ],
+    "alex remiro": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "jon aramburu": [
       {
         "concepto": "Despejes",
@@ -4587,6 +4594,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "jon martin": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -4620,6 +4634,11 @@
       }
     ],
     "gorrotxategi": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -4696,12 +4715,22 @@
         "dazn": false
       },
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "gudelj": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones al área",
         "puntos": "1",
@@ -4710,6 +4739,13 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "mario martin": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -4724,6 +4760,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
