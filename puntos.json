@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:28:52",
+  "actualizado_en": "13/12 22:31:15",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -202,7 +202,7 @@
     "Bernardo Silva": 5,
     "Mbappé": 7,
     "Vinícius Júnior": 2,
-    "Sergio Herrera": 0,
+    "Sergio Herrera": 1,
     "Boyomo": -1,
     "Rosier": 1,
     "Catena": -1,
@@ -4758,7 +4758,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
