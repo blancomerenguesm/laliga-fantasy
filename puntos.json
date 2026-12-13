@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:14:36",
+  "actualizado_en": "13/12 22:16:43",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -191,28 +191,28 @@
     "Hugo Pérez Sañudo": 0,
     "Villalibre": 2,
     "Sainz-Maza": 2,
-    "Courtois": 0,
+    "Courtois": 1,
     "Rüdiger": 0,
-    "Huijsen": 1,
+    "Huijsen": 2,
     "Álvaro Carreras": 0,
     "Fede Valverde": 0,
     "Camavinga": 0,
-    "Arda Güler": 3,
-    "Bellingham": 0,
-    "Bernardo Silva": 0,
-    "Mbappé": 6,
+    "Arda Güler": 7,
+    "Bellingham": -1,
+    "Bernardo Silva": 5,
+    "Mbappé": 7,
     "Vinícius Júnior": 2,
-    "Sergio Herrera": 2,
-    "Boyomo": 1,
+    "Sergio Herrera": 0,
+    "Boyomo": -1,
     "Rosier": 1,
-    "Catena": 1,
-    "Herrando": -2,
-    "Diego Rico": -1,
+    "Catena": -1,
+    "Herrando": -4,
+    "Diego Rico": -3,
     "Aimar Oroz": 0,
-    "Jon Moncayola": 0,
-    "Raúl Moro": -1,
-    "Lucas Torró": 0,
-    "Budimir": 1,
+    "Jon Moncayola": -1,
+    "Raúl Moro": -2,
+    "Lucas Torró": -1,
+    "Budimir": 0,
     "Íñigo Arguibide": 0,
     "Alex Remiro": 12,
     "Jon Aramburu": 6,
@@ -4640,10 +4640,17 @@
         "dazn": true
       }
     ],
+    "courtois": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "huijsen": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -4660,6 +4667,16 @@
       }
     ],
     "arda guler": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones al área",
         "puntos": "2",
@@ -4681,10 +4698,29 @@
         "dazn": false
       }
     ],
+    "bellingham": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "bernardo silva": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      }
+    ],
     "mbappe": [
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -4703,12 +4739,22 @@
     "sergio herrera": [
       {
         "concepto": "Paradas",
-        "puntos": "1",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -4716,6 +4762,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -4741,9 +4792,19 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
       }
     ],
     "herrando": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
@@ -4752,14 +4813,38 @@
     ],
     "diego rico": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "jon moncayola": [
+      {
+        "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "raul moro": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "lucas torro": [
+      {
+        "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
@@ -4768,6 +4853,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
