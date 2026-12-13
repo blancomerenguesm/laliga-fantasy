@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:08:39",
+  "actualizado_en": "13/12 19:11:05",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -194,11 +194,11 @@
     "Alex Remiro": 0,
     "Jon Aramburu": 0,
     "Jon Martín": 0,
-    "Mamadou Sarr": 0,
+    "Mamadou Sarr": -1,
     "Aihen Muñoz": -1,
     "Kubo": 0,
     "Gorrotxategi": 0,
-    "Carlos Soler": 0,
+    "Carlos Soler": -1,
     "Oyarzabal": 0,
     "Oskarsson": 0,
     "Ochieng": 0,
@@ -207,7 +207,7 @@
     "Zaid Romero": 0,
     "Johan Mojica": 0,
     "Ramón Terrats": 0,
-    "Gudelj": 0,
+    "Gudelj": 1,
     "Francho Serrano": 0,
     "Mario Martín": 0,
     "Enes Ünal": 1,
@@ -506,8 +506,8 @@
     "Barcelona": 5,
     "Betis": 2,
     "Racing": 2,
-    "Real Sociedad": 2,
-    "Getafe": 2,
+    "Real Sociedad": 5,
+    "Getafe": 0,
     "Villarreal": 5,
     "Rayo": 0
   },
@@ -4576,9 +4576,33 @@
         "dazn": true
       }
     ],
+    "mamadou sarr": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "aihen munoz": [
       {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "carlos soler": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
