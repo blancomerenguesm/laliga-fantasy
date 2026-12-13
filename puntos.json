@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 16:42:38",
+  "actualizado_en": "13/12 16:44:48",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -34,7 +34,7 @@
     "Maffeo": 2,
     "Mayol": 2,
     "Raba": 2,
-    "Leo Román": 0,
+    "Leo Román": 1,
     "Adriá Altimira": 1,
     "José Giménez": 0,
     "Loureiro": 4,
@@ -55,7 +55,7 @@
     "Sancet": 0,
     "Beñat Prados": 0,
     "Williams": 0,
-    "Nico Williams": 0,
+    "Nico Williams": 1,
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
     "Víctor Chust": 7,
@@ -1135,6 +1135,13 @@
         "dazn": true
       }
     ],
+    "leo roman": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "adria altimira": [
       {
         "concepto": "Balones recuperados",
@@ -1158,6 +1165,13 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "nico williams": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
