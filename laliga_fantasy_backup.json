@@ -124,7 +124,7 @@
     },
     {
       "manager": "Álex",
-      "total": 24,
+      "total": 41,
       "players": [
         {
           "n": "Radu",
@@ -147,13 +147,13 @@
         {
           "n": "Arnau Martínez",
           "t": "Valencia",
-          "p": -1,
+          "p": 2,
           "c": false
         },
         {
           "n": "Grimaldo",
           "t": "Atleti",
-          "p": 4,
+          "p": 10,
           "c": true
         },
         {
@@ -165,7 +165,7 @@
         {
           "n": "Johnny Cardoso",
           "t": "Atleti",
-          "p": -1,
+          "p": 1,
           "c": false
         },
         {
@@ -177,13 +177,13 @@
         {
           "n": "Williams",
           "t": "Athletic",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
           "n": "Aubameyang",
           "t": "Deportivo",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -204,7 +204,7 @@
     },
     {
       "manager": "Roy",
-      "total": 68,
+      "total": 71,
       "players": [
         {
           "n": "Lunin",
@@ -251,7 +251,7 @@
         {
           "n": "Pablo Barrios",
           "t": "Atleti",
-          "p": -2,
+          "p": 1,
           "c": false
         },
         {
@@ -295,7 +295,7 @@
         {
           "n": "Quagliata",
           "t": "Deportivo",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -319,7 +319,7 @@
         {
           "n": "Beñat Prados",
           "t": "Athletic",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 52,
+      "total": 55,
       "players": [
         {
           "n": "Van Oevelen",
@@ -399,7 +399,7 @@
         {
           "n": "Javier Guerra",
           "t": "Valencia",
-          "p": -1,
+          "p": 2,
           "c": false
         },
         {
@@ -444,7 +444,7 @@
     },
     {
       "manager": "Javi",
-      "total": 21,
+      "total": 25,
       "players": [
         {
           "n": "Sergio Herrera",
@@ -455,7 +455,7 @@
         {
           "n": "César Tárrega",
           "t": "Valencia",
-          "p": -2,
+          "p": 2,
           "c": false
         },
         {
@@ -467,7 +467,7 @@
         {
           "n": "Loureiro",
           "t": "Deportivo",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -503,7 +503,7 @@
         {
           "n": "Nico Williams",
           "t": "Athletic",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 43,
+      "total": 48,
       "players": [
         {
           "n": "Fortuño",
@@ -583,7 +583,7 @@
         {
           "n": "Danjuma",
           "t": "Valencia",
-          "p": 4,
+          "p": 9,
           "c": false
         },
         {
@@ -684,19 +684,19 @@
     },
     {
       "manager": "Alberto",
-      "total": 49,
+      "total": 58,
       "players": [
         {
           "n": "Leo Román",
           "t": "Deportivo",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
           "n": "Cubarsí",
           "t": "Barcelona",
           "p": 9,
-          "c": false
+          "c": true
         },
         {
           "n": "Gerard Martín",
@@ -732,7 +732,7 @@
           "n": "Camavinga",
           "t": "Real Madrid",
           "p": "",
-          "c": true
+          "c": false
         },
         {
           "n": "Jon Moncayola",
