@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:56:42",
+  "actualizado_en": "13/12 22:58:44",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -193,14 +193,14 @@
     "Sainz-Maza": 2,
     "Courtois": 7,
     "Rüdiger": 6,
-    "Huijsen": 3,
+    "Huijsen": 8,
     "Álvaro Carreras": 5,
     "Fede Valverde": 5,
     "Camavinga": 6,
     "Arda Güler": 18,
     "Bellingham": 10,
-    "Bernardo Silva": 6,
-    "Mbappé": 8,
+    "Bernardo Silva": 10,
+    "Mbappé": 11,
     "Vinícius Júnior": 9,
     "Brahim Díaz": 1,
     "Endrick": 1,
@@ -4694,8 +4694,18 @@
     ],
     "huijsen": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -4851,8 +4861,18 @@
     ],
     "bernardo silva": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -4862,6 +4882,11 @@
       }
     ],
     "mbappe": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "4",
@@ -4875,6 +4900,11 @@
       {
         "concepto": "Penaltis provados",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
         "dazn": false
       },
       {
