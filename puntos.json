@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 14:18:41",
+  "actualizado_en": "13/12 14:20:50",
   "jugadores": {
     "Oblak": 0,
     "Marcos Llorente": 0,
@@ -13,7 +13,7 @@
     "Koke": 0,
     "Pablo Barrios": 0,
     "Jonathan David": 0,
-    "Dimitrievski": 0,
+    "Dimitrievski": -1,
     "Arnau Martínez": 0,
     "César Tárrega": 0,
     "Copete": 0,
@@ -380,6 +380,13 @@
     "Rayo": 0
   },
   "desgloses": {
+    "dimitrievski": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "matias dituro": [
       {
         "concepto": "Minutos Jugados",
