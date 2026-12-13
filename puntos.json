@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 17:01:22",
+  "actualizado_en": "13/12 17:02:45",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -34,7 +34,7 @@
     "Maffeo": 2,
     "Mayol": 2,
     "Raba": 2,
-    "Leo Román": 0,
+    "Leo Román": 1,
     "Adriá Altimira": 2,
     "José Giménez": 1,
     "Loureiro": 5,
@@ -50,7 +50,7 @@
     "Aitor Paredes": 0,
     "Laporte": 0,
     "Yuri Berchiche": 1,
-    "Ruiz de Galarreta": 0,
+    "Ruiz de Galarreta": -1,
     "Álex Berenguer": 0,
     "Sancet": 0,
     "Beñat Prados": 0,
@@ -1142,6 +1142,11 @@
         "dazn": false
       },
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -1213,6 +1218,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ruiz de galarreta": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
