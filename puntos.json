@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 16:58:39",
+  "actualizado_en": "13/12 17:01:22",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -34,16 +34,16 @@
     "Maffeo": 2,
     "Mayol": 2,
     "Raba": 2,
-    "Leo Román": 1,
-    "Adriá Altimira": 1,
-    "José Giménez": 0,
-    "Loureiro": 4,
+    "Leo Román": 0,
+    "Adriá Altimira": 2,
+    "José Giménez": 1,
+    "Loureiro": 5,
     "Quagliata": 0,
-    "Mella": 0,
+    "Mella": 1,
     "Amatucci": 0,
     "Marc Casadó": 1,
     "Mario Soriano": 0,
-    "Nsongo": 4,
+    "Nsongo": 5,
     "Aubameyang": 0,
     "Unai Simón": 0,
     "Jesús Areso": 0,
@@ -1140,11 +1140,28 @@
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "adria altimira": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "jose gimenez": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
@@ -1157,6 +1174,18 @@
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "mella": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
@@ -1172,6 +1201,11 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
