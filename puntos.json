@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 23:02:48",
+  "actualizado_en": "13/12 23:04:38",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -191,38 +191,38 @@
     "Hugo Pérez Sañudo": 0,
     "Villalibre": 2,
     "Sainz-Maza": 2,
-    "Courtois": 7,
-    "Rüdiger": 6,
-    "Huijsen": 8,
-    "Álvaro Carreras": 5,
-    "Fede Valverde": 5,
-    "Camavinga": 6,
-    "Arda Güler": 18,
-    "Bellingham": 10,
-    "Bernardo Silva": 10,
-    "Mbappé": 11,
-    "Vinícius Júnior": 9,
-    "Brahim Díaz": 1,
+    "Courtois": 9,
+    "Rüdiger": 8,
+    "Huijsen": 10,
+    "Álvaro Carreras": 8,
+    "Fede Valverde": 8,
+    "Camavinga": 8,
+    "Arda Güler": 22,
+    "Bellingham": 14,
+    "Bernardo Silva": 13,
+    "Mbappé": 15,
+    "Vinícius Júnior": 13,
+    "Brahim Díaz": 2,
     "Endrick": 1,
-    "Carlos Espí": 5,
-    "Thiago Pitarch": 1,
-    "Ferland Mendy": 1,
-    "Sergio Herrera": 1,
+    "Carlos Espí": 7,
+    "Thiago Pitarch": 2,
+    "Ferland Mendy": 2,
+    "Sergio Herrera": 2,
     "Boyomo": 1,
     "Rosier": 2,
     "Catena": 0,
     "Herrando": -4,
     "Diego Rico": -4,
     "Aimar Oroz": 2,
-    "Jon Moncayola": 1,
+    "Jon Moncayola": 2,
     "Raúl Moro": -1,
     "Lucas Torró": 0,
     "Budimir": 2,
     "Íñigo Arguibide": -2,
     "Del Castillo": 0,
-    "Raúl García de Haro": 1,
+    "Raúl García de Haro": 2,
     "Rockson Yeboah": -1,
-    "Dubasin": 1,
+    "Dubasin": 2,
     "Alex Remiro": 12,
     "Jon Aramburu": 6,
     "Jon Martín": 9,
@@ -4673,6 +4673,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "rudiger": [
@@ -4690,6 +4695,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "huijsen": [
@@ -4712,6 +4722,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "alvaro carreras": [
@@ -4734,6 +4749,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "fede valverde": [
@@ -4761,6 +4781,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "camavinga": [
@@ -4783,6 +4808,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "arda guler": [
@@ -4830,6 +4860,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "bellingham": [
@@ -4857,6 +4892,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "bernardo silva": [
@@ -4879,6 +4919,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "mbappe": [
@@ -4911,6 +4956,11 @@
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "vinicius junior": [
@@ -4943,6 +4993,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "brahim diaz": [
@@ -4950,6 +5005,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "endrick": [
@@ -4969,6 +5029,11 @@
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "thiago pitarch": [
@@ -4976,6 +5041,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "ferland mendy": [
@@ -4983,6 +5053,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "sergio herrera": [
@@ -5010,6 +5085,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "boyomo": [
@@ -5139,6 +5219,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "raul moro": [
@@ -5231,6 +5316,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "rockson yeboah": [
@@ -5250,6 +5340,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "alex remiro": [
