@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:26:47",
+  "actualizado_en": "13/12 19:28:34",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -211,7 +211,7 @@
     "Francho Serrano": 0,
     "Mario Martín": 0,
     "Enes Ünal": 1,
-    "Satriano": 0,
+    "Satriano": -1,
     "Iván Azón": 0,
     "Davinchi": 0,
     "Luiz Junior": 10,
@@ -4671,6 +4671,13 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "satriano": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
