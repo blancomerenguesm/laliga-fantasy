@@ -1,10 +1,10 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 14:38:39",
+  "actualizado_en": "13/12 14:40:53",
   "jugadores": {
     "Oblak": 0,
     "Marcos Llorente": 0,
-    "Cristian Romero": 0,
+    "Cristian Romero": 1,
     "Hancko": 0,
     "Grimaldo": 6,
     "Kang-In Lee": 0,
@@ -380,6 +380,13 @@
     "Rayo": 0
   },
   "desgloses": {
+    "cristian romero": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "grimaldo": [
       {
         "concepto": "Goles",
