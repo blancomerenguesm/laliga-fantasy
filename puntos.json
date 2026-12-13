@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:52:42",
+  "actualizado_en": "13/12 19:54:33",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -208,7 +208,7 @@
     "Zaid Romero": 1,
     "Johan Mojica": 0,
     "Ramón Terrats": 0,
-    "Gudelj": 3,
+    "Gudelj": 4,
     "Francho Serrano": 0,
     "Mario Martín": -1,
     "Enes Ünal": 1,
@@ -4733,7 +4733,7 @@
       },
       {
         "concepto": "Balones al área",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
