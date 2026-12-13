@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:10:55",
+  "actualizado_en": "13/12 22:12:41",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -197,7 +197,7 @@
     "Álvaro Carreras": 0,
     "Fede Valverde": 0,
     "Camavinga": 0,
-    "Arda Güler": 2,
+    "Arda Güler": 3,
     "Bellingham": 0,
     "Bernardo Silva": 0,
     "Mbappé": 6,
@@ -4663,6 +4663,11 @@
       {
         "concepto": "Balones al área",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       },
       {
