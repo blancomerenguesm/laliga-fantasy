@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 15:18:33",
+  "actualizado_en": "13/12 15:21:03",
   "jugadores": {
     "Oblak": -2,
     "Marcos Llorente": -2,
@@ -14,6 +14,8 @@
     "Pablo Barrios": -2,
     "Jonathan David": -1,
     "Arnau Ortiz": 0,
+    "Le Normand": 0,
+    "Marc Pubill": 0,
     "Dimitrievski": -3,
     "Arnau Martínez": -1,
     "César Tárrega": -2,
@@ -197,6 +199,8 @@
     "Pablo Barrios": "Atleti",
     "Jonathan David": "Atleti",
     "Arnau Ortiz": "Atleti",
+    "Le Normand": "Atleti",
+    "Marc Pubill": "Atleti",
     "Dimitrievski": "Valencia",
     "Arnau Martínez": "Valencia",
     "César Tárrega": "Valencia",
