@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:21:02",
+  "actualizado_en": "13/12 22:22:42",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -200,7 +200,7 @@
     "Arda Güler": 7,
     "Bellingham": -1,
     "Bernardo Silva": 5,
-    "Mbappé": 7,
+    "Mbappé": 6,
     "Vinícius Júnior": 2,
     "Sergio Herrera": 0,
     "Boyomo": -1,
@@ -4728,6 +4728,11 @@
       {
         "concepto": "Penaltis provados",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
