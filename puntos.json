@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:52:46",
+  "actualizado_en": "13/12 22:54:53",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -196,7 +196,7 @@
     "Huijsen": 3,
     "Álvaro Carreras": 0,
     "Fede Valverde": 1,
-    "Camavinga": 1,
+    "Camavinga": 2,
     "Arda Güler": 14,
     "Bellingham": 6,
     "Bernardo Silva": 6,
@@ -210,7 +210,7 @@
     "Sergio Herrera": -1,
     "Boyomo": -1,
     "Rosier": 1,
-    "Catena": -3,
+    "Catena": -2,
     "Herrando": -6,
     "Diego Rico": -6,
     "Aimar Oroz": 0,
@@ -220,7 +220,7 @@
     "Budimir": 0,
     "Íñigo Arguibide": -3,
     "Del Castillo": -1,
-    "Raúl García de Haro": -1,
+    "Raúl García de Haro": 0,
     "Rockson Yeboah": -2,
     "Dubasin": 0,
     "Alex Remiro": 12,
@@ -4718,6 +4718,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "arda guler": [
@@ -4891,7 +4896,7 @@
     "catena": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -5007,6 +5012,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
