@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:11:05",
+  "actualizado_en": "13/12 19:12:39",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -198,7 +198,7 @@
     "Aihen Muñoz": -1,
     "Kubo": 0,
     "Gorrotxategi": 0,
-    "Carlos Soler": -1,
+    "Carlos Soler": 4,
     "Oyarzabal": 0,
     "Oskarsson": 0,
     "Ochieng": 0,
@@ -4592,6 +4592,11 @@
     ],
     "carlos soler": [
       {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
@@ -4610,6 +4615,13 @@
     "david soria": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "gudelj": [
+      {
+        "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
       }
