@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 18:52:41",
+  "actualizado_en": "13/12 18:54:44",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -195,7 +195,7 @@
     "Jon Aramburu": 0,
     "Jon Martín": 0,
     "Mamadou Sarr": 0,
-    "Aihen Muñoz": 0,
+    "Aihen Muñoz": -1,
     "Kubo": 0,
     "Gorrotxategi": 0,
     "Carlos Soler": 0,
@@ -4572,6 +4572,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "aihen munoz": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "luiz junior": [
