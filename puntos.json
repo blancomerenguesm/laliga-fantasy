@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 16:46:38",
+  "actualizado_en": "13/12 16:48:38",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -49,7 +49,7 @@
     "Jesús Areso": 0,
     "Aitor Paredes": 0,
     "Laporte": 0,
-    "Yuri Berchiche": 0,
+    "Yuri Berchiche": 1,
     "Ruiz de Galarreta": 0,
     "Álex Berenguer": 0,
     "Sancet": 0,
@@ -1165,6 +1165,13 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "yuri berchiche": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
