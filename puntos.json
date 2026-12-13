@@ -1,29 +1,29 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 14:46:31",
+  "actualizado_en": "13/12 14:48:31",
   "jugadores": {
-    "Oblak": 0,
-    "Marcos Llorente": 0,
-    "Cristian Romero": 1,
-    "Hancko": 1,
-    "Grimaldo": 6,
-    "Kang-In Lee": 0,
-    "Giuliano Simeone": 0,
-    "Johnny Cardoso": 0,
-    "Koke": 0,
-    "Pablo Barrios": 0,
-    "Jonathan David": 0,
+    "Oblak": -2,
+    "Marcos Llorente": -2,
+    "Cristian Romero": -1,
+    "Hancko": -1,
+    "Grimaldo": 4,
+    "Kang-In Lee": -1,
+    "Giuliano Simeone": -1,
+    "Johnny Cardoso": -1,
+    "Koke": -1,
+    "Pablo Barrios": -2,
+    "Jonathan David": -1,
     "Dimitrievski": -3,
-    "Arnau Martínez": -2,
+    "Arnau Martínez": -1,
     "César Tárrega": -2,
     "Copete": -4,
     "Gayà": -2,
     "Luis Rioja": 3,
     "Javier Guerra": -2,
-    "Guido Rodríguez": -2,
+    "Guido Rodríguez": -1,
     "Ugrinic": -1,
     "Umar Sadiq": 3,
-    "Danjuma": -1,
+    "Danjuma": 4,
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
     "Víctor Chust": 7,
@@ -380,7 +380,26 @@
     "Rayo": 0
   },
   "desgloses": {
+    "oblak": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "marcos llorente": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "cristian romero": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -388,6 +407,11 @@
       }
     ],
     "hancko": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -398,6 +422,58 @@
       {
         "concepto": "Goles",
         "puntos": "6",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "kang-in lee": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "giuliano simeone": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "johnny cardoso": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "koke": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "pablo barrios": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "jonathan david": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -414,6 +490,11 @@
       }
     ],
     "arnau martinez": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
@@ -485,6 +566,11 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "ugrinic": [
@@ -508,8 +594,18 @@
     ],
     "danjuma": [
       {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       }
     ],
