@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:34:46",
+  "actualizado_en": "13/12 22:36:48",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -193,14 +193,14 @@
     "Sainz-Maza": 2,
     "Courtois": 1,
     "Rüdiger": 0,
-    "Huijsen": 2,
-    "Álvaro Carreras": 0,
+    "Huijsen": 3,
+    "Álvaro Carreras": -1,
     "Fede Valverde": 0,
     "Camavinga": 1,
-    "Arda Güler": 7,
+    "Arda Güler": 12,
     "Bellingham": 2,
     "Bernardo Silva": 5,
-    "Mbappé": 7,
+    "Mbappé": 8,
     "Vinícius Júnior": 1,
     "Sergio Herrera": 1,
     "Boyomo": -1,
@@ -4658,6 +4658,18 @@
         "concepto": "Despejes",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "alvaro carreras": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "fede valverde": [
@@ -4680,6 +4692,11 @@
       }
     ],
     "arda guler": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
@@ -4744,6 +4761,11 @@
       {
         "concepto": "Penaltis provados",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       }
     ],
