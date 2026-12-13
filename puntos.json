@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 17:26:35",
+  "actualizado_en": "13/12 17:28:38",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -121,8 +121,8 @@
     "Aitor Mañas": 1,
     "Alfonso Herrero": -5,
     "Carlos Puga": -5,
-    "Juan Berrocal": -3,
     "Ángel Recio": -2,
+    "Juan Berrocal": -3,
     "Oscar González": 0,
     "Juan Cruz": 0,
     "Dani Lorenzo": 0,
@@ -335,8 +335,8 @@
     "Aitor Mañas": "Alavés",
     "Alfonso Herrero": "Málaga",
     "Carlos Puga": "Málaga",
-    "Juan Berrocal": "Málaga",
     "Ángel Recio": "Málaga",
+    "Juan Berrocal": "Málaga",
     "Oscar González": "Málaga",
     "Juan Cruz": "Málaga",
     "Dani Lorenzo": "Málaga",
@@ -2697,23 +2697,6 @@
         "dazn": false
       }
     ],
-    "juan berrocal": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-6",
-        "dazn": false
-      }
-    ],
     "angel recio": [
       {
         "concepto": "Minutos Jugados",
@@ -2723,6 +2706,23 @@
       {
         "concepto": "Despejes",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-6",
+        "dazn": false
+      }
+    ],
+    "juan berrocal": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       },
       {
