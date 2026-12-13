@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:41:14",
+  "actualizado_en": "13/12 22:42:45",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -194,16 +194,18 @@
     "Courtois": 1,
     "Rüdiger": 0,
     "Huijsen": 3,
-    "Álvaro Carreras": -1,
-    "Fede Valverde": 0,
+    "Álvaro Carreras": 0,
+    "Fede Valverde": 1,
     "Camavinga": 1,
     "Arda Güler": 14,
-    "Bellingham": 3,
+    "Bellingham": 6,
     "Bernardo Silva": 6,
     "Mbappé": 8,
     "Vinícius Júnior": 6,
     "Brahim Díaz": 0,
+    "Endrick": 0,
     "Carlos Espí": 0,
+    "Thiago Pitarch": 0,
     "Sergio Herrera": -1,
     "Boyomo": -1,
     "Rosier": 1,
@@ -485,7 +487,9 @@
     "Mbappé": "Real Madrid",
     "Vinícius Júnior": "Real Madrid",
     "Brahim Díaz": "Real Madrid",
+    "Endrick": "Real Madrid",
     "Carlos Espí": "Real Madrid",
+    "Thiago Pitarch": "Real Madrid",
     "Sergio Herrera": "Osasuna",
     "Boyomo": "Osasuna",
     "Rosier": "Osasuna",
@@ -4674,9 +4678,19 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "fede valverde": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -4735,7 +4749,7 @@
     "bellingham": [
       {
         "concepto": "Asistencias de gol",
-        "puntos": "3",
+        "puntos": "6",
         "dazn": false
       },
       {
