@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 17:10:54",
+  "actualizado_en": "13/12 17:12:50",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -41,14 +41,14 @@
     "Quagliata": 0,
     "Mella": 1,
     "Amatucci": 0,
-    "Marc Casadó": 1,
+    "Marc Casadó": 0,
     "Mario Soriano": 0,
     "Nsongo": 5,
     "Aubameyang": 0,
     "Unai Simón": 0,
     "Jesús Areso": 0,
     "Aitor Paredes": 0,
-    "Laporte": 0,
+    "Laporte": -1,
     "Yuri Berchiche": 1,
     "Ruiz de Galarreta": -1,
     "Álex Berenguer": 1,
@@ -1200,13 +1200,6 @@
         "dazn": false
       }
     ],
-    "marc casado": [
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
     "nsongo": [
       {
         "concepto": "Goles",
@@ -1216,6 +1209,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "laporte": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
