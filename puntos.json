@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 20:06:47",
+  "actualizado_en": "13/12 20:08:45",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -217,6 +217,8 @@
     "Satriano": -1,
     "Iván Azón": -1,
     "Davinchi": -2,
+    "Alberto Risco": 0,
+    "Abdel Abqar": 0,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
     "Santiago Mouriño": 8,
@@ -466,6 +468,8 @@
     "Satriano": "Getafe",
     "Iván Azón": "Getafe",
     "Davinchi": "Getafe",
+    "Alberto Risco": "Getafe",
+    "Abdel Abqar": "Getafe",
     "Luiz Junior": "Villarreal",
     "Alex Freeman": "Villarreal",
     "Santiago Mouriño": "Villarreal",
