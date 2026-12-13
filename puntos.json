@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 21:48:50",
+  "actualizado_en": "13/12 21:51:02",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -195,7 +195,7 @@
     "Rüdiger": 0,
     "Huijsen": 1,
     "Álvaro Carreras": 0,
-    "Fede Valverde": 1,
+    "Fede Valverde": 0,
     "Camavinga": 0,
     "Arda Güler": 2,
     "Bellingham": 0,
@@ -207,7 +207,7 @@
     "Rosier": 1,
     "Catena": 1,
     "Herrando": -2,
-    "Diego Rico": 0,
+    "Diego Rico": -1,
     "Aimar Oroz": 0,
     "Jon Moncayola": 0,
     "Raúl Moro": -1,
@@ -4650,6 +4650,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "arda guler": [
@@ -4735,6 +4740,13 @@
       {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "diego rico": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
