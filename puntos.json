@@ -1,29 +1,29 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 14:36:48",
+  "actualizado_en": "13/12 14:38:39",
   "jugadores": {
     "Oblak": 0,
     "Marcos Llorente": 0,
     "Cristian Romero": 0,
     "Hancko": 0,
-    "Grimaldo": 0,
+    "Grimaldo": 6,
     "Kang-In Lee": 0,
     "Giuliano Simeone": 0,
     "Johnny Cardoso": 0,
     "Koke": 0,
     "Pablo Barrios": 0,
     "Jonathan David": 0,
-    "Dimitrievski": -1,
-    "Arnau Martínez": 0,
-    "César Tárrega": 0,
-    "Copete": -2,
-    "Gayà": 0,
-    "Luis Rioja": 4,
-    "Javier Guerra": -1,
-    "Guido Rodríguez": 0,
-    "Ugrinic": 0,
-    "Umar Sadiq": 4,
-    "Danjuma": 0,
+    "Dimitrievski": -3,
+    "Arnau Martínez": -2,
+    "César Tárrega": -2,
+    "Copete": -4,
+    "Gayà": -2,
+    "Luis Rioja": 3,
+    "Javier Guerra": -2,
+    "Guido Rodríguez": -2,
+    "Ugrinic": -1,
+    "Umar Sadiq": 3,
+    "Danjuma": -1,
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
     "Víctor Chust": 7,
@@ -380,16 +380,54 @@
     "Rayo": 0
   },
   "desgloses": {
+    "grimaldo": [
+      {
+        "concepto": "Goles",
+        "puntos": "6",
+        "dazn": false
+      }
+    ],
     "dimitrievski": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
+    "arnau martinez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "cesar tarrega": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "copete": [
       {
         "concepto": "Goles propia puerta",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "gaya": [
+      {
+        "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
       }
@@ -404,11 +442,40 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "javier guerra": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "guido rodriguez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "ugrinic": [
+      {
+        "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
@@ -417,6 +484,18 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "danjuma": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
