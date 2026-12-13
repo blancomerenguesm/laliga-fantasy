@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 21:14:52",
+  "actualizado_en": "13/12 21:16:38",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -197,12 +197,12 @@
     "Álvaro Carreras": 0,
     "Fede Valverde": 0,
     "Camavinga": 0,
-    "Arda Güler": 0,
+    "Arda Güler": 1,
     "Bellingham": 0,
     "Bernardo Silva": 0,
     "Mbappé": 0,
     "Vinícius Júnior": 0,
-    "Sergio Herrera": 0,
+    "Sergio Herrera": 1,
     "Boyomo": 0,
     "Rosier": 0,
     "Catena": 0,
@@ -4636,6 +4636,20 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "arda guler": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "sergio herrera": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "alex remiro": [
