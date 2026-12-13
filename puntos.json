@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:51:09",
+  "actualizado_en": "13/12 22:52:46",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -204,7 +204,7 @@
     "Vinícius Júnior": 6,
     "Brahim Díaz": 0,
     "Endrick": 0,
-    "Carlos Espí": 0,
+    "Carlos Espí": 4,
     "Thiago Pitarch": 0,
     "Ferland Mendy": 0,
     "Sergio Herrera": -1,
@@ -218,10 +218,10 @@
     "Raúl Moro": -3,
     "Lucas Torró": -2,
     "Budimir": 0,
-    "Íñigo Arguibide": -1,
+    "Íñigo Arguibide": -3,
     "Del Castillo": -1,
-    "Raúl García de Haro": 0,
-    "Rockson Yeboah": 0,
+    "Raúl García de Haro": -1,
+    "Rockson Yeboah": -2,
     "Dubasin": 0,
     "Alex Remiro": 12,
     "Jon Aramburu": 6,
@@ -4830,6 +4830,13 @@
         "dazn": false
       }
     ],
+    "carlos espi": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      }
+    ],
     "sergio herrera": [
       {
         "concepto": "Paradas",
@@ -4980,7 +4987,7 @@
     "inigo arguibide": [
       {
         "concepto": "Goles en contra",
-        "puntos": "-2",
+        "puntos": "-4",
         "dazn": false
       },
       {
@@ -4993,6 +5000,20 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "raul garcia de haro": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "rockson yeboah": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
