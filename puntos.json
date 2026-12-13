@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:04:47",
+  "actualizado_en": "13/12 19:06:50",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -210,7 +210,7 @@
     "Gudelj": 0,
     "Francho Serrano": 0,
     "Mario Martín": 0,
-    "Enes Ünal": 0,
+    "Enes Ünal": 1,
     "Satriano": 0,
     "Iván Azón": 0,
     "Davinchi": 0,
@@ -4586,6 +4586,13 @@
     "david soria": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "enes unal": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
