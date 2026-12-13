@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:36:48",
+  "actualizado_en": "13/12 22:38:44",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -197,9 +197,9 @@
     "Álvaro Carreras": -1,
     "Fede Valverde": 0,
     "Camavinga": 1,
-    "Arda Güler": 12,
-    "Bellingham": 2,
-    "Bernardo Silva": 5,
+    "Arda Güler": 14,
+    "Bellingham": 3,
+    "Bernardo Silva": 6,
     "Mbappé": 8,
     "Vinícius Júnior": 1,
     "Sergio Herrera": 1,
@@ -207,13 +207,13 @@
     "Rosier": 1,
     "Catena": -1,
     "Herrando": -4,
-    "Diego Rico": -3,
+    "Diego Rico": -4,
     "Aimar Oroz": 0,
     "Jon Moncayola": 0,
     "Raúl Moro": -2,
     "Lucas Torró": -1,
     "Budimir": 0,
-    "Íñigo Arguibide": -2,
+    "Íñigo Arguibide": -1,
     "Del Castillo": 0,
     "Raúl García de Haro": 0,
     "Rockson Yeboah": 0,
@@ -4704,7 +4704,7 @@
       },
       {
         "concepto": "Asistencias sin gol",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -4719,7 +4719,7 @@
       },
       {
         "concepto": "Regates",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -4735,6 +4735,11 @@
         "dazn": false
       },
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -4744,6 +4749,11 @@
       {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -4864,7 +4874,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -4915,6 +4925,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
