@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 16:40:53",
+  "actualizado_en": "13/12 16:42:38",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -35,7 +35,7 @@
     "Mayol": 2,
     "Raba": 2,
     "Leo Román": 0,
-    "Adriá Altimira": 0,
+    "Adriá Altimira": 1,
     "José Giménez": 0,
     "Loureiro": 4,
     "Quagliata": 0,
@@ -1133,6 +1133,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "adria altimira": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "loureiro": [
