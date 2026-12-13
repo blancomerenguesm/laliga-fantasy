@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:46:39",
+  "actualizado_en": "13/12 22:48:49",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -213,7 +213,7 @@
     "Catena": -3,
     "Herrando": -6,
     "Diego Rico": -6,
-    "Aimar Oroz": -1,
+    "Aimar Oroz": 0,
     "Jon Moncayola": 0,
     "Raúl Moro": -3,
     "Lucas Torró": -2,
@@ -4926,6 +4926,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
