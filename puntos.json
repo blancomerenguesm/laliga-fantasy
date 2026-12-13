@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:40:53",
+  "actualizado_en": "13/12 19:42:48",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -195,7 +195,7 @@
     "Jon Aramburu": -1,
     "Jon Martín": 0,
     "Mamadou Sarr": -2,
-    "Aihen Muñoz": -2,
+    "Aihen Muñoz": -1,
     "Kubo": 0,
     "Gorrotxategi": 0,
     "Carlos Soler": 5,
@@ -4598,6 +4598,11 @@
       }
     ],
     "aihen munoz": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
