@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 14:34:42",
+  "actualizado_en": "13/12 14:36:48",
   "jugadores": {
     "Oblak": 0,
     "Marcos Llorente": 0,
@@ -18,8 +18,8 @@
     "César Tárrega": 0,
     "Copete": -2,
     "Gayà": 0,
-    "Luis Rioja": 0,
-    "Javier Guerra": 0,
+    "Luis Rioja": 4,
+    "Javier Guerra": -1,
     "Guido Rodríguez": 0,
     "Ugrinic": 0,
     "Umar Sadiq": 4,
@@ -366,8 +366,8 @@
     "Sadick": "Rayo"
   },
   "entrenadores": {
-    "Atleti": 2,
-    "Valencia": 2,
+    "Atleti": 5,
+    "Valencia": 0,
     "Elche": 2,
     "Sevilla": 2,
     "Levante": 2,
@@ -391,6 +391,32 @@
       {
         "concepto": "Goles propia puerta",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "luis rioja": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "javier guerra": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "umar sadiq": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ],
