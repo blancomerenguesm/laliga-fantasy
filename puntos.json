@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:24:38",
+  "actualizado_en": "13/12 19:26:47",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -192,7 +192,7 @@
     "Villalibre": 2,
     "Sainz-Maza": 2,
     "Alex Remiro": 0,
-    "Jon Aramburu": 0,
+    "Jon Aramburu": -1,
     "Jon Martín": 0,
     "Mamadou Sarr": -2,
     "Aihen Muñoz": -2,
@@ -207,7 +207,7 @@
     "Zaid Romero": -1,
     "Johan Mojica": 0,
     "Ramón Terrats": 0,
-    "Gudelj": 1,
+    "Gudelj": 2,
     "Francho Serrano": 0,
     "Mario Martín": 0,
     "Enes Ünal": 1,
@@ -4576,6 +4576,13 @@
         "dazn": true
       }
     ],
+    "jon aramburu": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "mamadou sarr": [
       {
         "concepto": "Tarjetas amarillas",
@@ -4651,6 +4658,11 @@
     "gudelj": [
       {
         "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
