@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:44:43",
+  "actualizado_en": "13/12 19:46:38",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -192,20 +192,20 @@
     "Villalibre": 2,
     "Sainz-Maza": 2,
     "Alex Remiro": 0,
-    "Jon Aramburu": -1,
+    "Jon Aramburu": 0,
     "Jon Martín": 0,
     "Mamadou Sarr": -2,
     "Aihen Muñoz": -1,
     "Kubo": 0,
-    "Gorrotxategi": 0,
+    "Gorrotxategi": 1,
     "Carlos Soler": 5,
     "Oyarzabal": 0,
     "Oskarsson": 3,
     "Ochieng": 0,
     "Jon Pacheco": 0,
-    "David Soria": 1,
-    "Andrés García": 0,
-    "Zaid Romero": -1,
+    "David Soria": 0,
+    "Andrés García": 1,
+    "Zaid Romero": 0,
     "Johan Mojica": 0,
     "Ramón Terrats": 0,
     "Gudelj": 2,
@@ -4614,6 +4614,13 @@
         "dazn": false
       }
     ],
+    "gorrotxategi": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "carlos soler": [
       {
         "concepto": "Goles",
@@ -4652,6 +4659,23 @@
       {
         "concepto": "Paradas",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "andres garcia": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
