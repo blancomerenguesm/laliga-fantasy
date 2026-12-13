@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 21:18:40",
+  "actualizado_en": "13/12 21:20:59",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -195,13 +195,13 @@
     "Rüdiger": 0,
     "Huijsen": 0,
     "Álvaro Carreras": 0,
-    "Fede Valverde": 0,
+    "Fede Valverde": 1,
     "Camavinga": 0,
-    "Arda Güler": 1,
+    "Arda Güler": 2,
     "Bellingham": 0,
     "Bernardo Silva": 0,
     "Mbappé": 0,
-    "Vinícius Júnior": 0,
+    "Vinícius Júnior": 1,
     "Sergio Herrera": 1,
     "Boyomo": 0,
     "Rosier": 0,
@@ -4638,9 +4638,28 @@
         "dazn": true
       }
     ],
+    "fede valverde": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "arda guler": [
       {
         "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "vinicius junior": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
