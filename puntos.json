@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 17:48:48",
+  "actualizado_en": "13/12 17:50:54",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -46,6 +46,8 @@
     "Nsongo": 5,
     "Aubameyang": 0,
     "Luismi Cruz": 0,
+    "Villares": 0,
+    "Yeremay": 0,
     "Unai Simón": 0,
     "Jesús Areso": 0,
     "Aitor Paredes": 0,
@@ -264,6 +266,8 @@
     "Nsongo": "Deportivo",
     "Aubameyang": "Deportivo",
     "Luismi Cruz": "Deportivo",
+    "Villares": "Deportivo",
+    "Yeremay": "Deportivo",
     "Unai Simón": "Athletic",
     "Jesús Areso": "Athletic",
     "Aitor Paredes": "Athletic",
