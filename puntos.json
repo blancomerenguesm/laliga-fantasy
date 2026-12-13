@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 14:22:33",
+  "actualizado_en": "13/12 14:24:35",
   "jugadores": {
     "Oblak": 0,
     "Marcos Llorente": 0,
@@ -16,7 +16,7 @@
     "Dimitrievski": -1,
     "Arnau Martínez": 0,
     "César Tárrega": 0,
-    "Copete": 0,
+    "Copete": -2,
     "Gayà": 0,
     "Luis Rioja": 0,
     "Javier Guerra": 0,
@@ -384,6 +384,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "copete": [
+      {
+        "concepto": "Goles propia puerta",
+        "puntos": "-2",
         "dazn": false
       }
     ],
