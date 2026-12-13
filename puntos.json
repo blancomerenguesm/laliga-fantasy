@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:02:36",
+  "actualizado_en": "13/12 19:04:47",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -202,7 +202,7 @@
     "Oyarzabal": 0,
     "Oskarsson": 0,
     "Ochieng": 0,
-    "David Soria": 0,
+    "David Soria": 1,
     "Andrés García": 0,
     "Zaid Romero": 0,
     "Johan Mojica": 0,
@@ -4580,6 +4580,13 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "david soria": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
         "dazn": false
       }
     ],
