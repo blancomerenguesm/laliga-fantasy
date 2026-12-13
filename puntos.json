@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 21:38:45",
+  "actualizado_en": "13/12 21:41:00",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -201,10 +201,10 @@
     "Bellingham": 0,
     "Bernardo Silva": 0,
     "Mbappé": 6,
-    "Vinícius Júnior": 1,
-    "Sergio Herrera": 1,
+    "Vinícius Júnior": 2,
+    "Sergio Herrera": 2,
     "Boyomo": 1,
-    "Rosier": 0,
+    "Rosier": 1,
     "Catena": 0,
     "Herrando": -2,
     "Diego Rico": 0,
@@ -4679,7 +4679,7 @@
     "vinicius junior": [
       {
         "concepto": "Regates",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -4688,11 +4688,33 @@
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "boyomo": [
       {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "rosier": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
