@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:22:42",
+  "actualizado_en": "13/12 22:24:42",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -196,11 +196,11 @@
     "Huijsen": 2,
     "Álvaro Carreras": 0,
     "Fede Valverde": 0,
-    "Camavinga": 0,
+    "Camavinga": 1,
     "Arda Güler": 7,
     "Bellingham": -1,
     "Bernardo Silva": 5,
-    "Mbappé": 6,
+    "Mbappé": 7,
     "Vinícius Júnior": 2,
     "Sergio Herrera": 0,
     "Boyomo": -1,
@@ -209,7 +209,7 @@
     "Herrando": -4,
     "Diego Rico": -3,
     "Aimar Oroz": 0,
-    "Jon Moncayola": -1,
+    "Jon Moncayola": 0,
     "Raúl Moro": -2,
     "Lucas Torró": -1,
     "Budimir": 0,
@@ -4668,6 +4668,13 @@
         "dazn": false
       }
     ],
+    "camavinga": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "arda guler": [
       {
         "concepto": "Asistencias de gol",
@@ -4728,11 +4735,6 @@
       {
         "concepto": "Penaltis provados",
         "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -4831,6 +4833,11 @@
       }
     ],
     "jon moncayola": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
