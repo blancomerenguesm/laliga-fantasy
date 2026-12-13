@@ -44,7 +44,7 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 23,
+      "total": 40,
       "players": [
         {
           "n": "Matías Dituro",
@@ -79,7 +79,7 @@
         {
           "n": "Isco",
           "t": "Betis",
-          "p": "",
+          "p": 15,
           "c": false
         },
         {
@@ -103,7 +103,7 @@
         {
           "n": "Adrián Niño",
           "t": "Málaga",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -124,7 +124,7 @@
     },
     {
       "manager": "Álex",
-      "total": 11,
+      "total": 24,
       "players": [
         {
           "n": "Radu",
@@ -147,13 +147,13 @@
         {
           "n": "Arnau Martínez",
           "t": "Valencia",
-          "p": "",
+          "p": -1,
           "c": false
         },
         {
           "n": "Grimaldo",
           "t": "Atleti",
-          "p": "",
+          "p": 4,
           "c": true
         },
         {
@@ -165,13 +165,13 @@
         {
           "n": "Johnny Cardoso",
           "t": "Atleti",
-          "p": "",
+          "p": -1,
           "c": false
         },
         {
           "n": "Carlos Macia",
           "t": "Villarreal",
-          "p": 0,
+          "p": 7,
           "c": false
         },
         {
@@ -204,7 +204,7 @@
     },
     {
       "manager": "Roy",
-      "total": 31,
+      "total": 68,
       "players": [
         {
           "n": "Lunin",
@@ -239,7 +239,7 @@
         {
           "n": "Dani Olmo",
           "t": "Barcelona",
-          "p": "",
+          "p": 11,
           "c": false
         },
         {
@@ -251,13 +251,13 @@
         {
           "n": "Pablo Barrios",
           "t": "Atleti",
-          "p": "",
+          "p": -2,
           "c": false
         },
         {
           "n": "Raphinha",
           "t": "Barcelona",
-          "p": "",
+          "p": 14,
           "c": true
         },
         {
@@ -284,7 +284,7 @@
     },
     {
       "manager": "Humanes",
-      "total": 2,
+      "total": 20,
       "players": [
         {
           "n": "Ryan",
@@ -301,13 +301,13 @@
         {
           "n": "Adrià Pedrosa",
           "t": "Rayo",
-          "p": 0,
+          "p": 3,
           "c": false
         },
         {
           "n": "Héctor Bellerín",
           "t": "Betis",
-          "p": "",
+          "p": 3,
           "c": false
         },
         {
@@ -343,20 +343,20 @@
         {
           "n": "Iker Luque",
           "t": "Racing",
-          "p": "",
+          "p": 8,
           "c": false
         },
         {
           "n": "Chupe",
           "t": "Málaga",
-          "p": "",
+          "p": 2,
           "c": false
         }
       ],
       "coach": {
         "n": "Pellegrini",
         "t": "Betis",
-        "p": ""
+        "p": 2
       },
       "historicPoints": 967,
       "debt": 11.5,
@@ -364,12 +364,12 @@
     },
     {
       "manager": "Farma",
-      "total": 37,
+      "total": 52,
       "players": [
         {
           "n": "Van Oevelen",
           "t": "Valencia",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -387,7 +387,7 @@
         {
           "n": "Lejeune",
           "t": "Rayo",
-          "p": 0,
+          "p": 3,
           "c": false
         },
         {
@@ -399,7 +399,7 @@
         {
           "n": "Javier Guerra",
           "t": "Valencia",
-          "p": "",
+          "p": -1,
           "c": false
         },
         {
@@ -423,7 +423,7 @@
         {
           "n": "Íñigo Vicente",
           "t": "Racing",
-          "p": "",
+          "p": 13,
           "c": false
         },
         {
@@ -444,7 +444,7 @@
     },
     {
       "manager": "Javi",
-      "total": 10,
+      "total": 21,
       "players": [
         {
           "n": "Sergio Herrera",
@@ -455,7 +455,7 @@
         {
           "n": "César Tárrega",
           "t": "Valencia",
-          "p": "",
+          "p": -2,
           "c": false
         },
         {
@@ -473,7 +473,7 @@
         {
           "n": "Logan Costa",
           "t": "Villarreal",
-          "p": 1,
+          "p": 8,
           "c": false
         },
         {
@@ -485,7 +485,7 @@
         {
           "n": "Pablo Martínez",
           "t": "Málaga",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -497,7 +497,7 @@
         {
           "n": "Mikautadze",
           "t": "Villarreal",
-          "p": 3,
+          "p": 7,
           "c": false
         },
         {
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 14,
+      "total": 43,
       "players": [
         {
           "n": "Fortuño",
@@ -541,7 +541,7 @@
         {
           "n": "Ratiu",
           "t": "Rayo",
-          "p": 1,
+          "p": 6,
           "c": false
         },
         {
@@ -553,7 +553,7 @@
         {
           "n": "Carlos Romero",
           "t": "Villarreal",
-          "p": 0,
+          "p": 7,
           "c": false
         },
         {
@@ -571,7 +571,7 @@
         {
           "n": "Pape Gueye",
           "t": "Villarreal",
-          "p": 0,
+          "p": 8,
           "c": false
         },
         {
@@ -583,20 +583,20 @@
         {
           "n": "Danjuma",
           "t": "Valencia",
-          "p": "",
+          "p": 4,
           "c": false
         },
         {
           "n": "Julián Álvarez",
           "t": "Atleti",
-          "p": "",
+          "p": 0,
           "c": true
         }
       ],
       "coach": {
         "n": "Flick",
         "t": "Barcelona",
-        "p": ""
+        "p": 5
       },
       "historicPoints": 912,
       "debt": 15,
@@ -604,18 +604,18 @@
     },
     {
       "manager": "Poty",
-      "total": 13,
+      "total": 54,
       "players": [
         {
           "n": "Joan García",
           "t": "Barcelona",
-          "p": "",
+          "p": 12,
           "c": true
         },
         {
           "n": "Joao Cancelo",
           "t": "Barcelona",
-          "p": "",
+          "p": 10,
           "c": false
         },
         {
@@ -645,7 +645,7 @@
         {
           "n": "Pathé Ciss",
           "t": "Rayo",
-          "p": 1,
+          "p": 2,
           "c": false
         },
         {
@@ -663,7 +663,7 @@
         {
           "n": "Gordon",
           "t": "Barcelona",
-          "p": "",
+          "p": 4,
           "c": false
         },
         {
@@ -676,7 +676,7 @@
       "coach": {
         "n": "Simeone",
         "t": "Atleti",
-        "p": ""
+        "p": 2
       },
       "historicPoints": 962,
       "debt": 10.5,
@@ -684,7 +684,7 @@
     },
     {
       "manager": "Alberto",
-      "total": 14,
+      "total": 49,
       "players": [
         {
           "n": "Leo Román",
@@ -695,13 +695,13 @@
         {
           "n": "Cubarsí",
           "t": "Barcelona",
-          "p": "",
+          "p": 9,
           "c": false
         },
         {
           "n": "Gerard Martín",
           "t": "Barcelona",
-          "p": "",
+          "p": 13,
           "c": false
         },
         {
@@ -713,7 +713,7 @@
         {
           "n": "Alex Freeman",
           "t": "Villarreal",
-          "p": 1,
+          "p": 14,
           "c": false
         },
         {
