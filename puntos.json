@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 21:46:37",
+  "actualizado_en": "13/12 21:48:50",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -197,7 +197,7 @@
     "Álvaro Carreras": 0,
     "Fede Valverde": 1,
     "Camavinga": 0,
-    "Arda Güler": 1,
+    "Arda Güler": 2,
     "Bellingham": 0,
     "Bernardo Silva": 0,
     "Mbappé": 6,
@@ -212,7 +212,7 @@
     "Jon Moncayola": 0,
     "Raúl Moro": -1,
     "Lucas Torró": 0,
-    "Budimir": 0,
+    "Budimir": 1,
     "Alex Remiro": 12,
     "Jon Aramburu": 6,
     "Jon Martín": 9,
@@ -4655,7 +4655,7 @@
     "arda guler": [
       {
         "concepto": "Balones al área",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -4742,6 +4742,13 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "budimir": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
