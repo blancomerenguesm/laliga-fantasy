@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:31:15",
+  "actualizado_en": "13/12 22:32:40",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -198,10 +198,10 @@
     "Fede Valverde": 0,
     "Camavinga": 1,
     "Arda Güler": 7,
-    "Bellingham": -1,
+    "Bellingham": 2,
     "Bernardo Silva": 5,
     "Mbappé": 7,
-    "Vinícius Júnior": 2,
+    "Vinícius Júnior": 1,
     "Sergio Herrera": 1,
     "Boyomo": -1,
     "Rosier": 1,
@@ -213,7 +213,7 @@
     "Raúl Moro": -2,
     "Lucas Torró": -1,
     "Budimir": 0,
-    "Íñigo Arguibide": 0,
+    "Íñigo Arguibide": -2,
     "Del Castillo": 0,
     "Alex Remiro": 12,
     "Jon Aramburu": 6,
@@ -4709,6 +4709,11 @@
     ],
     "bellingham": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -4742,6 +4747,11 @@
       {
         "concepto": "Regates",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -4872,6 +4882,13 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "inigo arguibide": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
