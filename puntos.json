@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 21:26:46",
+  "actualizado_en": "13/12 21:28:38",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -200,7 +200,7 @@
     "Arda Güler": 2,
     "Bellingham": 0,
     "Bernardo Silva": 0,
-    "Mbappé": 2,
+    "Mbappé": 6,
     "Vinícius Júnior": 1,
     "Sergio Herrera": 1,
     "Boyomo": 0,
@@ -4665,6 +4665,11 @@
       }
     ],
     "mbappe": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
       {
         "concepto": "Penaltis provados",
         "puntos": "2",
