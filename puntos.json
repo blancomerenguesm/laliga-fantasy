@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 16:36:40",
+  "actualizado_en": "13/12 16:38:41",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -37,13 +37,13 @@
     "Leo Román": 0,
     "Adriá Altimira": 0,
     "José Giménez": 0,
-    "Loureiro": 0,
+    "Loureiro": 4,
     "Quagliata": 0,
     "Mella": 0,
     "Amatucci": 0,
     "Marc Casadó": 0,
     "Mario Soriano": 0,
-    "Nsongo": 0,
+    "Nsongo": 4,
     "Aubameyang": 0,
     "Unai Simón": 0,
     "Jesús Areso": 0,
@@ -1133,6 +1133,25 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "loureiro": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "nsongo": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
       }
     ],
     "matias dituro": [
