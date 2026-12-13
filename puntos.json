@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:21:00",
+  "actualizado_en": "13/12 19:22:42",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -194,11 +194,11 @@
     "Alex Remiro": 0,
     "Jon Aramburu": 0,
     "Jon Martín": 0,
-    "Mamadou Sarr": -1,
-    "Aihen Muñoz": -1,
+    "Mamadou Sarr": -2,
+    "Aihen Muñoz": -2,
     "Kubo": 0,
     "Gorrotxategi": 0,
-    "Carlos Soler": 4,
+    "Carlos Soler": 5,
     "Oyarzabal": 0,
     "Oskarsson": 3,
     "Ochieng": 0,
@@ -4581,11 +4581,21 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "aihen munoz": [
       {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
@@ -4594,6 +4604,11 @@
       {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
         "dazn": false
       },
       {
