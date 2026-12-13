@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 21:42:45",
+  "actualizado_en": "13/12 21:44:37",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -205,7 +205,7 @@
     "Sergio Herrera": 2,
     "Boyomo": 1,
     "Rosier": 1,
-    "Catena": 0,
+    "Catena": 1,
     "Herrando": -2,
     "Diego Rico": 0,
     "Aimar Oroz": 0,
@@ -4720,6 +4720,13 @@
       },
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "catena": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
