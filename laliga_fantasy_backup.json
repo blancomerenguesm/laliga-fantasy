@@ -44,7 +44,7 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 40,
+      "total": 39,
       "players": [
         {
           "n": "Matías Dituro",
@@ -65,9 +65,9 @@
           "c": false
         },
         {
-          "n": "Hugo Rincón",
-          "t": "Athletic",
-          "p": "",
+          "n": "Youssef Enríquez",
+          "t": "Alavés",
+          "p": -1,
           "c": false
         },
         {
@@ -124,7 +124,7 @@
     },
     {
       "manager": "Álex",
-      "total": 41,
+      "total": 47,
       "players": [
         {
           "n": "Radu",
@@ -135,7 +135,7 @@
         {
           "n": "Jon Martín",
           "t": "Real Sociedad",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -177,13 +177,13 @@
         {
           "n": "Williams",
           "t": "Athletic",
-          "p": 0,
+          "p": 3,
           "c": false
         },
         {
           "n": "Aubameyang",
           "t": "Deportivo",
-          "p": 0,
+          "p": 2,
           "c": false
         },
         {
@@ -284,7 +284,7 @@
     },
     {
       "manager": "Humanes",
-      "total": 20,
+      "total": 27,
       "players": [
         {
           "n": "Ryan",
@@ -295,7 +295,7 @@
         {
           "n": "Quagliata",
           "t": "Deportivo",
-          "p": 0,
+          "p": 3,
           "c": false
         },
         {
@@ -319,7 +319,7 @@
         {
           "n": "Beñat Prados",
           "t": "Athletic",
-          "p": 0,
+          "p": 4,
           "c": false
         },
         {
@@ -337,7 +337,7 @@
         {
           "n": "Ochieng",
           "t": "Real Sociedad",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 55,
+      "total": 53,
       "players": [
         {
           "n": "Van Oevelen",
@@ -375,7 +375,7 @@
         {
           "n": "Mamadou Sarr",
           "t": "Real Sociedad",
-          "p": "",
+          "p": -2,
           "c": false
         },
         {
@@ -444,7 +444,7 @@
     },
     {
       "manager": "Javi",
-      "total": 25,
+      "total": 41,
       "players": [
         {
           "n": "Sergio Herrera",
@@ -467,7 +467,7 @@
         {
           "n": "Loureiro",
           "t": "Deportivo",
-          "p": 0,
+          "p": 11,
           "c": false
         },
         {
@@ -503,7 +503,7 @@
         {
           "n": "Nico Williams",
           "t": "Athletic",
-          "p": 0,
+          "p": 5,
           "c": false
         },
         {
@@ -633,7 +633,7 @@
         {
           "n": "Gorrotxategi",
           "t": "Real Sociedad",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -657,7 +657,7 @@
         {
           "n": "Oyarzabal",
           "t": "Real Sociedad",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -684,12 +684,12 @@
     },
     {
       "manager": "Alberto",
-      "total": 58,
+      "total": 71,
       "players": [
         {
           "n": "Leo Román",
           "t": "Deportivo",
-          "p": 0,
+          "p": 8,
           "c": false
         },
         {
@@ -756,7 +756,7 @@
       "coach": {
         "n": "Matarazzo",
         "t": "Real Sociedad",
-        "p": ""
+        "p": 5
       },
       "historicPoints": 772,
       "debt": 25,
