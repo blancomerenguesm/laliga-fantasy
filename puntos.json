@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 22:42:45",
+  "actualizado_en": "13/12 22:44:39",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -192,7 +192,7 @@
     "Villalibre": 2,
     "Sainz-Maza": 2,
     "Courtois": 1,
-    "Rüdiger": 0,
+    "Rüdiger": 1,
     "Huijsen": 3,
     "Álvaro Carreras": 0,
     "Fede Valverde": 1,
@@ -206,6 +206,7 @@
     "Endrick": 0,
     "Carlos Espí": 0,
     "Thiago Pitarch": 0,
+    "Ferland Mendy": 0,
     "Sergio Herrera": -1,
     "Boyomo": -1,
     "Rosier": 1,
@@ -490,6 +491,7 @@
     "Endrick": "Real Madrid",
     "Carlos Espí": "Real Madrid",
     "Thiago Pitarch": "Real Madrid",
+    "Ferland Mendy": "Real Madrid",
     "Sergio Herrera": "Osasuna",
     "Boyomo": "Osasuna",
     "Rosier": "Osasuna",
@@ -4655,6 +4657,13 @@
       }
     ],
     "courtois": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "rudiger": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
