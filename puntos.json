@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 21:31:16",
+  "actualizado_en": "13/12 21:32:43",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -203,7 +203,7 @@
     "Mbappé": 6,
     "Vinícius Júnior": 1,
     "Sergio Herrera": 1,
-    "Boyomo": 0,
+    "Boyomo": 1,
     "Rosier": 0,
     "Catena": 0,
     "Herrando": -2,
@@ -4686,6 +4686,13 @@
     "sergio herrera": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "boyomo": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
