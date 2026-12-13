@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 17:24:36",
+  "actualizado_en": "13/12 17:26:35",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -120,16 +120,16 @@
     "Miguel Rodríguez": 1,
     "Aitor Mañas": 1,
     "Alfonso Herrero": -5,
-    "Ángel Recio": -2,
     "Carlos Puga": -5,
     "Juan Berrocal": -3,
+    "Ángel Recio": -2,
     "Oscar González": 0,
     "Juan Cruz": 0,
     "Dani Lorenzo": 0,
-    "Rafa Rodríguez": 1,
     "Pablo Martínez": 2,
-    "Chupe": 2,
+    "Rafa Rodríguez": 1,
     "Adrián Niño": 2,
+    "Chupe": 2,
     "Joaquín Muñoz": -1,
     "David Larrubia": 2,
     "Cajuste": 1,
@@ -334,16 +334,16 @@
     "Miguel Rodríguez": "Alavés",
     "Aitor Mañas": "Alavés",
     "Alfonso Herrero": "Málaga",
-    "Ángel Recio": "Málaga",
     "Carlos Puga": "Málaga",
     "Juan Berrocal": "Málaga",
+    "Ángel Recio": "Málaga",
     "Oscar González": "Málaga",
     "Juan Cruz": "Málaga",
     "Dani Lorenzo": "Málaga",
-    "Rafa Rodríguez": "Málaga",
     "Pablo Martínez": "Málaga",
-    "Chupe": "Málaga",
+    "Rafa Rodríguez": "Málaga",
     "Adrián Niño": "Málaga",
+    "Chupe": "Málaga",
     "Joaquín Muñoz": "Málaga",
     "David Larrubia": "Málaga",
     "Cajuste": "Málaga",
@@ -2670,23 +2670,6 @@
         "dazn": false
       }
     ],
-    "angel recio": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-6",
-        "dazn": false
-      }
-    ],
     "carlos puga": [
       {
         "concepto": "Minutos Jugados",
@@ -2731,6 +2714,23 @@
         "dazn": false
       }
     ],
+    "angel recio": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-6",
+        "dazn": false
+      }
+    ],
     "juan cruz": [
       {
         "concepto": "Minutos Jugados",
@@ -2752,6 +2752,28 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "pablo martinez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -2782,25 +2804,20 @@
         "dazn": false
       }
     ],
-    "pablo martinez": [
+    "adrian nino": [
       {
         "concepto": "Minutos Jugados",
         "puntos": "2",
         "dazn": false
       },
       {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Regates",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -2829,23 +2846,6 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
-      }
-    ],
-    "adrian nino": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Asistencias sin gol",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
       }
     ],
     "joaquin munoz": [
