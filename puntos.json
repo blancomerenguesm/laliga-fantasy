@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 17:08:47",
+  "actualizado_en": "13/12 17:10:54",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -9,9 +9,9 @@
     "Grimaldo": 10,
     "Kang-In Lee": 5,
     "Giuliano Simeone": -1,
-    "Johnny Cardoso": 1,
     "Koke": 4,
     "Pablo Barrios": 1,
+    "Johnny Cardoso": 1,
     "Jonathan David": -1,
     "Arnau Ortiz": 3,
     "Le Normand": 4,
@@ -223,9 +223,9 @@
     "Grimaldo": "Atleti",
     "Kang-In Lee": "Atleti",
     "Giuliano Simeone": "Atleti",
-    "Johnny Cardoso": "Atleti",
     "Koke": "Atleti",
     "Pablo Barrios": "Atleti",
+    "Johnny Cardoso": "Atleti",
     "Jonathan David": "Atleti",
     "Arnau Ortiz": "Atleti",
     "Le Normand": "Atleti",
@@ -620,28 +620,6 @@
         "dazn": false
       }
     ],
-    "johnny cardoso": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
     "koke": [
       {
         "concepto": "Minutos Jugados",
@@ -694,6 +672,28 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "johnny cardoso": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "jonathan david": [
