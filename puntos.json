@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 01:58:34",
+  "actualizado_en": "13/12 02:01:25",
   "jugadores": {
     "Matías Dituro": 12,
     "Buba Sangaré": 10,
@@ -3779,20 +3779,8 @@
   },
   "partidos": [
     {
-      "local": "Atleti",
-      "visitante": "Valencia"
-    },
-    {
-      "local": "Deportivo",
-      "visitante": "Athletic"
-    },
-    {
       "local": "Elche",
       "visitante": "Sevilla"
-    },
-    {
-      "local": "Espanyol",
-      "visitante": "Celta"
     },
     {
       "local": "Levante",
@@ -3805,14 +3793,6 @@
     {
       "local": "Betis",
       "visitante": "Racing"
-    },
-    {
-      "local": "Real Madrid",
-      "visitante": "Osasuna"
-    },
-    {
-      "local": "Real Sociedad",
-      "visitante": "Getafe"
     },
     {
       "local": "Villarreal",
