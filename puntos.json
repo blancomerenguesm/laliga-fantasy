@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:58:40",
+  "actualizado_en": "13/12 20:01:58",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -191,7 +191,7 @@
     "Hugo Pérez Sañudo": 0,
     "Villalibre": 2,
     "Sainz-Maza": 2,
-    "Alex Remiro": 1,
+    "Alex Remiro": 2,
     "Jon Aramburu": 0,
     "Jon Martín": 1,
     "Mamadou Sarr": -2,
@@ -199,23 +199,24 @@
     "Kubo": 0,
     "Gorrotxategi": 0,
     "Carlos Soler": 5,
-    "Oyarzabal": 0,
+    "Oyarzabal": 4,
     "Oskarsson": 3,
     "Ochieng": 0,
     "Jon Pacheco": 0,
     "Yangel Herrera": 0,
-    "David Soria": 0,
-    "Andrés García": 1,
-    "Zaid Romero": -1,
-    "Johan Mojica": 0,
+    "Pablo Marín": 0,
+    "David Soria": -2,
+    "Andrés García": -1,
+    "Zaid Romero": -4,
+    "Johan Mojica": -2,
     "Ramón Terrats": 0,
-    "Gudelj": 4,
-    "Francho Serrano": 0,
-    "Mario Martín": -1,
-    "Enes Ünal": 1,
-    "Satriano": 0,
-    "Iván Azón": 0,
-    "Davinchi": 0,
+    "Gudelj": 3,
+    "Francho Serrano": -1,
+    "Mario Martín": -2,
+    "Enes Ünal": 0,
+    "Satriano": -1,
+    "Iván Azón": -1,
+    "Davinchi": -2,
     "Luiz Junior": 10,
     "Alex Freeman": 14,
     "Santiago Mouriño": 8,
@@ -452,6 +453,7 @@
     "Ochieng": "Real Sociedad",
     "Jon Pacheco": "Real Sociedad",
     "Yangel Herrera": "Real Sociedad",
+    "Pablo Marín": "Real Sociedad",
     "David Soria": "Getafe",
     "Andrés García": "Getafe",
     "Zaid Romero": "Getafe",
@@ -4585,6 +4587,11 @@
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "jon aramburu": [
@@ -4674,6 +4681,13 @@
         "dazn": false
       }
     ],
+    "oyarzabal": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      }
+    ],
     "oskarsson": [
       {
         "concepto": "Asistencias de gol",
@@ -4688,6 +4702,11 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -4697,6 +4716,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -4717,6 +4741,16 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -4728,6 +4762,13 @@
       },
       {
         "concepto": "Penaltis cometidos",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "johan mojica": [
+      {
+        "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
       }
@@ -4745,11 +4786,28 @@
       },
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "francho serrano": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
     "mario martin": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
@@ -4761,9 +4819,19 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "satriano": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -4772,6 +4840,20 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ivan azon": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "davinchi": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
