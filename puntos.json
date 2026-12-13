@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "13/12 19:56:34",
+  "actualizado_en": "13/12 19:58:40",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -203,9 +203,10 @@
     "Oskarsson": 3,
     "Ochieng": 0,
     "Jon Pacheco": 0,
+    "Yangel Herrera": 0,
     "David Soria": 0,
     "Andrés García": 1,
-    "Zaid Romero": 1,
+    "Zaid Romero": -1,
     "Johan Mojica": 0,
     "Ramón Terrats": 0,
     "Gudelj": 4,
@@ -450,6 +451,7 @@
     "Oskarsson": "Real Sociedad",
     "Ochieng": "Real Sociedad",
     "Jon Pacheco": "Real Sociedad",
+    "Yangel Herrera": "Real Sociedad",
     "David Soria": "Getafe",
     "Andrés García": "Getafe",
     "Zaid Romero": "Getafe",
@@ -4722,6 +4724,11 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Penaltis cometidos",
+        "puntos": "-2",
         "dazn": false
       }
     ],
