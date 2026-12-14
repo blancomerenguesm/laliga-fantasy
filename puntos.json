@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:21:07",
+  "actualizado_en": "14/12 22:22:53",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -97,7 +97,7 @@
     "Ejuke": 2,
     "Peque": 2,
     "Fortuño": 0,
-    "Riedel": 3,
+    "Riedel": 2,
     "Drkusic": 3,
     "Hartman": 0,
     "Roger Hinojo": 0,
@@ -118,6 +118,8 @@
     "Hugo Álvarez": 0,
     "Ferran Jutglà": 0,
     "Pablo Durán": 0,
+    "Sergio Carreira": 0,
+    "Swedberg": 0,
     "Ryan": -2,
     "Nacho Pérez": 8,
     "Aïssa Mandi": 1,
@@ -426,6 +428,8 @@
     "Hugo Álvarez": "Celta",
     "Ferran Jutglà": "Celta",
     "Pablo Durán": "Celta",
+    "Sergio Carreira": "Celta",
+    "Swedberg": "Celta",
     "Ryan": "Levante",
     "Nacho Pérez": "Levante",
     "Aïssa Mandi": "Levante",
@@ -2630,8 +2634,18 @@
         "dazn": false
       },
       {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
