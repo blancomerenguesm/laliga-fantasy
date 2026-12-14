@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:26:46",
+  "actualizado_en": "14/12 22:28:41",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -96,11 +96,11 @@
     "Guridi": 2,
     "Ejuke": 2,
     "Peque": 2,
-    "Fortuño": 0,
+    "Fortuño": -1,
     "Riedel": 2,
     "Drkusic": 3,
     "Hartman": 0,
-    "Roger Hinojo": 0,
+    "Roger Hinojo": 1,
     "Alejandro Santiago": 1,
     "Javier Hernández": 6,
     "Edu Expósito": 0,
@@ -115,7 +115,7 @@
     "Javi Galán": 1,
     "Hugo Burcio": 0,
     "Aleix Febas": 1,
-    "Hugo Álvarez": -1,
+    "Hugo Álvarez": 0,
     "Ferran Jutglà": 0,
     "Pablo Durán": 0,
     "Sergio Carreira": 0,
@@ -2627,6 +2627,13 @@
         "dazn": true
       }
     ],
+    "fortuno": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "riedel": [
       {
         "concepto": "Despejes",
@@ -2655,6 +2662,13 @@
         "puntos": "2",
         "dazn": false
       },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "roger hinojo": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -2786,6 +2800,11 @@
       }
     ],
     "hugo alvarez": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
