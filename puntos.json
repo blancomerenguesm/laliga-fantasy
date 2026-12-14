@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:24:40",
+  "actualizado_en": "14/12 22:26:46",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -115,7 +115,7 @@
     "Javi Galán": 1,
     "Hugo Burcio": 0,
     "Aleix Febas": 1,
-    "Hugo Álvarez": 0,
+    "Hugo Álvarez": -1,
     "Ferran Jutglà": 0,
     "Pablo Durán": 0,
     "Sergio Carreira": 0,
@@ -2782,6 +2782,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "hugo alvarez": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
