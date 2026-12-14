@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:46:42",
+  "actualizado_en": "14/12 22:48:44",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -123,7 +123,7 @@
     "Ferran Jutglà": -1,
     "Pablo Durán": 1,
     "Sergio Carreira": 1,
-    "Swedberg": 0,
+    "Swedberg": 3,
     "Ilaix Moriba": 5,
     "Ryan": -2,
     "Nacho Pérez": 8,
@@ -2871,6 +2871,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "swedberg": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
         "dazn": false
       }
     ],
