@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 21:36:46",
+  "actualizado_en": "14/12 21:38:41",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -97,7 +97,7 @@
     "Ejuke": 2,
     "Peque": 2,
     "Fortuño": 0,
-    "Riedel": 0,
+    "Riedel": 1,
     "Drkusic": 3,
     "Hartman": 0,
     "Roger Hinojo": 0,
@@ -2621,6 +2621,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "riedel": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "drkusic": [
