@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 21:23:42",
+  "actualizado_en": "14/12 21:24:38",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -98,7 +98,7 @@
     "Peque": 2,
     "Fortuño": 0,
     "Riedel": 0,
-    "Drkusic": 1,
+    "Drkusic": 2,
     "Hartman": 0,
     "Roger Hinojo": 0,
     "Alejandro Santiago": 0,
@@ -2626,6 +2626,11 @@
     "drkusic": [
       {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
