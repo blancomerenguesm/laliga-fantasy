@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 21:14:43",
+  "actualizado_en": "14/12 21:16:39",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -98,7 +98,7 @@
     "Peque": 2,
     "Fortuño": 0,
     "Riedel": 0,
-    "Drkusic": 0,
+    "Drkusic": 1,
     "Hartman": 0,
     "Roger Hinojo": 0,
     "Alejandro Santiago": 0,
@@ -112,7 +112,7 @@
     "Javi Rodríguez": 0,
     "Yoel Lago": 0,
     "Marcos Alonso": 0,
-    "Javi Galán": 0,
+    "Javi Galán": 1,
     "Hugo Burcio": 0,
     "Aleix Febas": 0,
     "Hugo Álvarez": 0,
@@ -2621,6 +2621,20 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "drkusic": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "javi galan": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "ryan": [
