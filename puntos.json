@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 21:34:42",
+  "actualizado_en": "14/12 21:36:46",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -114,7 +114,7 @@
     "Marcos Alonso": 0,
     "Javi Galán": 1,
     "Hugo Burcio": 0,
-    "Aleix Febas": 0,
+    "Aleix Febas": 1,
     "Hugo Álvarez": 0,
     "Ferran Jutglà": 0,
     "Pablo Durán": 0,
@@ -2675,6 +2675,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "aleix febas": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
