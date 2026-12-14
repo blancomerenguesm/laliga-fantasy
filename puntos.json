@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 21:28:45",
+  "actualizado_en": "14/12 21:31:28",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -117,7 +117,7 @@
     "Aleix Febas": 0,
     "Hugo Álvarez": 0,
     "Ferran Jutglà": 0,
-    "Pablo Durán": 1,
+    "Pablo Durán": 0,
     "Ryan": -2,
     "Nacho Pérez": 8,
     "Aïssa Mandi": 1,
@@ -2662,13 +2662,6 @@
       },
       {
         "concepto": "Balones al área",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
-    "pablo duran": [
-      {
-        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
