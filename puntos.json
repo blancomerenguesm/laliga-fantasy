@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:54:47",
+  "actualizado_en": "14/12 22:56:50",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -105,21 +105,21 @@
     "Javier Hernández": 6,
     "Edu Expósito": 1,
     "Bryan Zaragoza": 1,
-    "Roberto Fernández": 2,
+    "Roberto Fernández": 4,
     "Marcos Fernández": -1,
     "Pol Lozano": 0,
     "Jofre Carreras": 0,
     "Leandro Cabrera": 0,
     "Tyrhys Dolan": 0,
     "Javi Puado": 0,
-    "Radu": 2,
+    "Radu": 8,
     "Javi Rueda": -1,
     "Javi Rodríguez": -1,
     "Yoel Lago": 2,
     "Marcos Alonso": 2,
     "Javi Galán": 1,
     "Hugo Burcio": 1,
-    "Aleix Febas": 1,
+    "Aleix Febas": 0,
     "Hugo Álvarez": 0,
     "Ferran Jutglà": -1,
     "Pablo Durán": 1,
@@ -2761,6 +2761,11 @@
         "dazn": false
       },
       {
+        "concepto": "Penaltis provados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -2775,8 +2780,13 @@
     ],
     "radu": [
       {
+        "concepto": "Penaltis parados",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
         "concepto": "Paradas",
-        "puntos": "1",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -2853,6 +2863,11 @@
       }
     ],
     "aleix febas": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
