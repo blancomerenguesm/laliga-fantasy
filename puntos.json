@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:38:47",
+  "actualizado_en": "14/12 22:41:05",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -97,7 +97,7 @@
     "Ejuke": 2,
     "Peque": 2,
     "Fortuño": 0,
-    "Riedel": 2,
+    "Riedel": 3,
     "Drkusic": 3,
     "Hartman": 0,
     "Roger Hinojo": 1,
@@ -122,6 +122,7 @@
     "Pablo Durán": 0,
     "Sergio Carreira": 0,
     "Swedberg": 0,
+    "Ilaix Moriba": 0,
     "Ryan": -2,
     "Nacho Pérez": 8,
     "Aïssa Mandi": 1,
@@ -434,6 +435,7 @@
     "Pablo Durán": "Celta",
     "Sergio Carreira": "Celta",
     "Swedberg": "Celta",
+    "Ilaix Moriba": "Celta",
     "Ryan": "Levante",
     "Nacho Pérez": "Levante",
     "Aïssa Mandi": "Levante",
@@ -2646,7 +2648,7 @@
     "riedel": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
