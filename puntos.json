@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:41:05",
+  "actualizado_en": "14/12 22:42:44",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -96,7 +96,7 @@
     "Guridi": 2,
     "Ejuke": 2,
     "Peque": 2,
-    "Fortuño": 0,
+    "Fortuño": 1,
     "Riedel": 3,
     "Drkusic": 3,
     "Hartman": 0,
@@ -113,12 +113,12 @@
     "Javi Rueda": -1,
     "Javi Rodríguez": -1,
     "Yoel Lago": 2,
-    "Marcos Alonso": 2,
+    "Marcos Alonso": 1,
     "Javi Galán": 1,
-    "Hugo Burcio": 0,
+    "Hugo Burcio": 1,
     "Aleix Febas": 1,
     "Hugo Álvarez": 0,
-    "Ferran Jutglà": 0,
+    "Ferran Jutglà": -1,
     "Pablo Durán": 0,
     "Sergio Carreira": 0,
     "Swedberg": 0,
@@ -2635,6 +2635,11 @@
     ],
     "fortuno": [
       {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -2794,6 +2799,11 @@
         "concepto": "Despejes",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "javi galan": [
@@ -2818,6 +2828,13 @@
         "dazn": false
       }
     ],
+    "hugo burcio": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "aleix febas": [
       {
         "concepto": "Balones recuperados",
@@ -2831,6 +2848,13 @@
         "puntos": "1",
         "dazn": false
       },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "ferran jutgla": [
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
