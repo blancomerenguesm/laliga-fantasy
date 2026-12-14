@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 23:11:05",
+  "actualizado_en": "14/12 23:12:42",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -126,7 +126,7 @@
     "Sergio Carreira": 4,
     "Swedberg": 6,
     "Ilaix Moriba": 9,
-    "Hugo González": 2,
+    "Hugo González": 1,
     "Driouech": 1,
     "Ryan": -2,
     "Nacho Pérez": 8,
@@ -3238,11 +3238,6 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
       }
     ],
     "driouech": [
