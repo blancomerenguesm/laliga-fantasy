@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 21:24:38",
+  "actualizado_en": "14/12 21:26:42",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -102,7 +102,7 @@
     "Hartman": 0,
     "Roger Hinojo": 0,
     "Alejandro Santiago": 0,
-    "Javier Hernández": 5,
+    "Javier Hernández": 6,
     "Edu Expósito": 0,
     "Bryan Zaragoza": 0,
     "Roberto Fernández": 3,
@@ -112,12 +112,12 @@
     "Javi Rodríguez": 0,
     "Yoel Lago": 0,
     "Marcos Alonso": 0,
-    "Javi Galán": 1,
+    "Javi Galán": 2,
     "Hugo Burcio": 0,
     "Aleix Febas": 0,
     "Hugo Álvarez": 0,
     "Ferran Jutglà": 0,
-    "Pablo Durán": 0,
+    "Pablo Durán": 1,
     "Ryan": -2,
     "Nacho Pérez": 8,
     "Aïssa Mandi": 1,
@@ -2640,6 +2640,11 @@
         "concepto": "Goles",
         "puntos": "5",
         "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "roberto fernandez": [
@@ -2652,6 +2657,18 @@
     "javi galan": [
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "pablo duran": [
+      {
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
