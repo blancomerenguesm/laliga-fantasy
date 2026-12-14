@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 21:31:28",
+  "actualizado_en": "14/12 21:32:48",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -109,7 +109,7 @@
     "Marcos Fernández": 0,
     "Radu": 0,
     "Javi Rueda": 0,
-    "Javi Rodríguez": 0,
+    "Javi Rodríguez": -1,
     "Yoel Lago": 0,
     "Marcos Alonso": 0,
     "Javi Galán": 2,
@@ -2651,6 +2651,13 @@
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      }
+    ],
+    "javi rodriguez": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
