@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:34:50",
+  "actualizado_en": "14/12 22:36:43",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -102,14 +102,14 @@
     "Hartman": 0,
     "Roger Hinojo": 1,
     "Alejandro Santiago": 1,
-    "Javier Hernández": 5,
+    "Javier Hernández": 6,
     "Edu Expósito": 0,
     "Bryan Zaragoza": 1,
     "Roberto Fernández": 3,
     "Marcos Fernández": -1,
     "Pol Lozano": 0,
     "Jofre Carreras": 0,
-    "Radu": 1,
+    "Radu": 2,
     "Javi Rueda": -1,
     "Javi Rodríguez": -1,
     "Yoel Lago": 1,
@@ -2699,7 +2699,7 @@
       },
       {
         "concepto": "Asistencias sin gol",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
