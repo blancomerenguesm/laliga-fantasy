@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:44:58",
+  "actualizado_en": "14/12 22:46:42",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -115,16 +115,16 @@
     "Javi Rueda": -1,
     "Javi Rodríguez": -1,
     "Yoel Lago": 2,
-    "Marcos Alonso": 1,
+    "Marcos Alonso": 2,
     "Javi Galán": 1,
     "Hugo Burcio": 1,
     "Aleix Febas": 1,
     "Hugo Álvarez": 0,
     "Ferran Jutglà": -1,
-    "Pablo Durán": 0,
-    "Sergio Carreira": 0,
+    "Pablo Durán": 1,
+    "Sergio Carreira": 1,
     "Swedberg": 0,
-    "Ilaix Moriba": 0,
+    "Ilaix Moriba": 5,
     "Ryan": -2,
     "Nacho Pérez": 8,
     "Aïssa Mandi": 1,
@@ -2803,11 +2803,6 @@
         "concepto": "Despejes",
         "puntos": "2",
         "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
       }
     ],
     "javi galan": [
@@ -2862,6 +2857,27 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "pablo duran": [
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "sergio carreira": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ilaix moriba": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
         "dazn": false
       }
     ],
