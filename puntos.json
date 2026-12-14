@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:58:53",
+  "actualizado_en": "14/12 23:01:37",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -100,33 +100,33 @@
     "Riedel": 3,
     "Drkusic": 3,
     "Hartman": 0,
-    "Roger Hinojo": 0,
+    "Roger Hinojo": 2,
     "Alejandro Santiago": 1,
     "Javier Hernández": 6,
     "Edu Expósito": 1,
-    "Bryan Zaragoza": 1,
-    "Roberto Fernández": 4,
+    "Bryan Zaragoza": 3,
+    "Roberto Fernández": 7,
     "Marcos Fernández": -1,
     "Pol Lozano": 0,
     "Jofre Carreras": 0,
     "Leandro Cabrera": 0,
     "Tyrhys Dolan": 0,
     "Javi Puado": -2,
-    "Radu": 8,
+    "Radu": 5,
     "Javi Rueda": -1,
     "Javi Rodríguez": -1,
     "Yoel Lago": 2,
     "Marcos Alonso": 2,
-    "Javi Galán": 1,
+    "Javi Galán": 4,
     "Hugo Burcio": 1,
     "Aleix Febas": -3,
     "Hugo Álvarez": 0,
-    "Ferran Jutglà": -1,
-    "Pablo Durán": 1,
-    "Sergio Carreira": 1,
+    "Ferran Jutglà": 0,
+    "Pablo Durán": 2,
+    "Sergio Carreira": 3,
     "Swedberg": 3,
     "Ilaix Moriba": 5,
-    "Hugo González": 0,
+    "Hugo González": 1,
     "Driouech": 0,
     "Ryan": -2,
     "Nacho Pérez": 8,
@@ -2704,6 +2704,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "alejandro santiago": [
@@ -2752,6 +2757,11 @@
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "roberto fernandez": [
@@ -2769,6 +2779,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "marcos fernandez": [
@@ -2787,13 +2802,8 @@
     ],
     "radu": [
       {
-        "concepto": "Penaltis parados",
-        "puntos": "5",
-        "dazn": false
-      },
-      {
         "concepto": "Paradas",
-        "puntos": "3",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -2805,6 +2815,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "javi rueda": [
@@ -2860,6 +2875,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "hugo burcio": [
@@ -2903,6 +2923,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "pablo duran": [
@@ -2910,6 +2935,11 @@
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "sergio carreira": [
@@ -2917,6 +2947,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "swedberg": [
@@ -2931,6 +2966,13 @@
         "concepto": "Goles",
         "puntos": "5",
         "dazn": false
+      }
+    ],
+    "hugo gonzalez": [
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "ryan": [
