@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:36:43",
+  "actualizado_en": "14/12 22:38:47",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -105,14 +105,14 @@
     "Javier Hernández": 6,
     "Edu Expósito": 0,
     "Bryan Zaragoza": 1,
-    "Roberto Fernández": 3,
+    "Roberto Fernández": 2,
     "Marcos Fernández": -1,
     "Pol Lozano": 0,
     "Jofre Carreras": 0,
     "Radu": 2,
     "Javi Rueda": -1,
     "Javi Rodríguez": -1,
-    "Yoel Lago": 1,
+    "Yoel Lago": 2,
     "Marcos Alonso": 2,
     "Javi Galán": 1,
     "Hugo Burcio": 0,
@@ -2730,6 +2730,11 @@
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "marcos fernandez": [
@@ -2771,6 +2776,11 @@
       }
     ],
     "yoel lago": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
