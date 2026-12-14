@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 08:40:51",
+  "actualizado_en": "14/12 08:42:38",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -10,8 +10,8 @@
     "Giuliano Simeone": -1,
     "Johnny Cardoso": 1,
     "Koke": 4,
-    "Pablo Barrios": 1,
     "Kang-In Lee": 5,
+    "Pablo Barrios": 1,
     "Jonathan David": -1,
     "Arnau Ortiz": 3,
     "Le Normand": 4,
@@ -296,8 +296,8 @@
     "Giuliano Simeone": "Atleti",
     "Johnny Cardoso": "Atleti",
     "Koke": "Atleti",
-    "Pablo Barrios": "Atleti",
     "Kang-In Lee": "Atleti",
+    "Pablo Barrios": "Atleti",
     "Jonathan David": "Atleti",
     "Arnau Ortiz": "Atleti",
     "Le Normand": "Atleti",
@@ -775,38 +775,6 @@
         "dazn": true
       }
     ],
-    "pablo barrios": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Tarjetas amarillas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
     "kang-in lee": [
       {
         "concepto": "Minutos Jugados",
@@ -841,6 +809,38 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "pablo barrios": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
         "dazn": true
       }
     ],
