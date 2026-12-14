@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 21:46:49",
+  "actualizado_en": "14/12 21:48:38",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -97,12 +97,12 @@
     "Ejuke": 2,
     "Peque": 2,
     "Fortuño": 0,
-    "Riedel": 1,
+    "Riedel": 2,
     "Drkusic": 3,
     "Hartman": 0,
     "Roger Hinojo": 0,
     "Alejandro Santiago": 0,
-    "Javier Hernández": 6,
+    "Javier Hernández": 7,
     "Edu Expósito": 0,
     "Bryan Zaragoza": 0,
     "Roberto Fernández": 3,
@@ -112,7 +112,7 @@
     "Javi Rodríguez": -1,
     "Yoel Lago": 0,
     "Marcos Alonso": 0,
-    "Javi Galán": 2,
+    "Javi Galán": 1,
     "Hugo Burcio": 0,
     "Aleix Febas": 1,
     "Hugo Álvarez": 0,
@@ -2628,6 +2628,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "drkusic": [
@@ -2650,6 +2655,11 @@
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
@@ -2693,7 +2703,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
