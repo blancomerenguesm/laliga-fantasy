@@ -44,7 +44,7 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 39,
+      "total": 90,
       "players": [
         {
           "n": "Matías Dituro",
@@ -61,7 +61,7 @@
         {
           "n": "Huijsen",
           "t": "Real Madrid",
-          "p": "",
+          "p": 10,
           "c": false
         },
         {
@@ -73,7 +73,7 @@
         {
           "n": "Bellingham",
           "t": "Real Madrid",
-          "p": "",
+          "p": 14,
           "c": true
         },
         {
@@ -109,7 +109,7 @@
         {
           "n": "Vinícius Júnior",
           "t": "Real Madrid",
-          "p": "",
+          "p": 13,
           "c": false
         }
       ],
@@ -124,7 +124,7 @@
     },
     {
       "manager": "Álex",
-      "total": 47,
+      "total": 55,
       "players": [
         {
           "n": "Radu",
@@ -135,7 +135,7 @@
         {
           "n": "Jon Martín",
           "t": "Real Sociedad",
-          "p": 1,
+          "p": 9,
           "c": false
         },
         {
@@ -209,7 +209,7 @@
         {
           "n": "Lunin",
           "t": "Real Madrid",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -284,7 +284,7 @@
     },
     {
       "manager": "Humanes",
-      "total": 27,
+      "total": 32,
       "players": [
         {
           "n": "Ryan",
@@ -337,7 +337,7 @@
         {
           "n": "Ochieng",
           "t": "Real Sociedad",
-          "p": 0,
+          "p": 5,
           "c": false
         },
         {
@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 53,
+      "total": 91,
       "players": [
         {
           "n": "Van Oevelen",
@@ -375,7 +375,7 @@
         {
           "n": "Mamadou Sarr",
           "t": "Real Sociedad",
-          "p": -2,
+          "p": 1,
           "c": false
         },
         {
@@ -417,7 +417,7 @@
         {
           "n": "Mbappé",
           "t": "Real Madrid",
-          "p": "",
+          "p": 15,
           "c": true
         },
         {
@@ -436,7 +436,7 @@
       "coach": {
         "n": "Mourinho",
         "t": "Real Madrid",
-        "p": ""
+        "p": 5
       },
       "historicPoints": 967,
       "debt": 10.166666666666666,
@@ -444,12 +444,12 @@
     },
     {
       "manager": "Javi",
-      "total": 41,
+      "total": 87,
       "players": [
         {
           "n": "Sergio Herrera",
           "t": "Osasuna",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
@@ -491,7 +491,7 @@
         {
           "n": "Arda Güler",
           "t": "Real Madrid",
-          "p": "",
+          "p": 22,
           "c": true
         },
         {
@@ -604,7 +604,7 @@
     },
     {
       "manager": "Poty",
-      "total": 54,
+      "total": 71,
       "players": [
         {
           "n": "Joan García",
@@ -633,7 +633,7 @@
         {
           "n": "Gorrotxategi",
           "t": "Real Sociedad",
-          "p": 0,
+          "p": 6,
           "c": false
         },
         {
@@ -657,7 +657,7 @@
         {
           "n": "Oyarzabal",
           "t": "Real Sociedad",
-          "p": 0,
+          "p": 12,
           "c": false
         },
         {
@@ -667,9 +667,9 @@
           "c": false
         },
         {
-          "n": "Diomande",
-          "t": "Real Madrid",
-          "p": "",
+          "n": "Raúl Moro",
+          "t": "Osasuna",
+          "p": -1,
           "c": false
         }
       ],
@@ -684,7 +684,7 @@
     },
     {
       "manager": "Alberto",
-      "total": 71,
+      "total": 94,
       "players": [
         {
           "n": "Leo Román",
@@ -719,7 +719,7 @@
         {
           "n": "Bernardo Silva",
           "t": "Real Madrid",
-          "p": "",
+          "p": 13,
           "c": false
         },
         {
@@ -731,13 +731,13 @@
         {
           "n": "Camavinga",
           "t": "Real Madrid",
-          "p": "",
+          "p": 8,
           "c": false
         },
         {
           "n": "Jon Moncayola",
           "t": "Osasuna",
-          "p": "",
+          "p": 2,
           "c": false
         },
         {
