@@ -1,6 +1,6 @@
 {
   "jornada": "16",
-  "actualizado_en": "14/12 22:28:41",
+  "actualizado_en": "14/12 22:31:32",
   "jugadores": {
     "Oblak": 2,
     "Marcos Llorente": 0,
@@ -96,22 +96,24 @@
     "Guridi": 2,
     "Ejuke": 2,
     "Peque": 2,
-    "Fortuño": -1,
+    "Fortuño": 0,
     "Riedel": 2,
     "Drkusic": 3,
     "Hartman": 0,
     "Roger Hinojo": 1,
     "Alejandro Santiago": 1,
-    "Javier Hernández": 6,
+    "Javier Hernández": 5,
     "Edu Expósito": 0,
     "Bryan Zaragoza": 1,
     "Roberto Fernández": 3,
     "Marcos Fernández": -1,
+    "Pol Lozano": 0,
+    "Jofre Carreras": 0,
     "Radu": 1,
     "Javi Rueda": -1,
     "Javi Rodríguez": -1,
     "Yoel Lago": 1,
-    "Marcos Alonso": 1,
+    "Marcos Alonso": 2,
     "Javi Galán": 1,
     "Hugo Burcio": 0,
     "Aleix Febas": 1,
@@ -417,6 +419,8 @@
     "Bryan Zaragoza": "Espanyol",
     "Roberto Fernández": "Espanyol",
     "Marcos Fernández": "Espanyol",
+    "Pol Lozano": "Espanyol",
+    "Jofre Carreras": "Espanyol",
     "Radu": "Celta",
     "Javi Rueda": "Celta",
     "Javi Rodríguez": "Celta",
@@ -2629,6 +2633,11 @@
     ],
     "fortuno": [
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -2702,6 +2711,11 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "bryan zaragoza": [
@@ -2766,7 +2780,7 @@
     "marcos alonso": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
