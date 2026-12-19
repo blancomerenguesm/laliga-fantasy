@@ -1,12 +1,12 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 21:44:43",
+  "actualizado_en": "19/12 21:46:37",
   "jugadores": {
     "Joan García": 0,
     "Kounde": 1,
     "Cubarsí": 0,
     "Eric García": 0,
-    "Gerard Martín": -1,
+    "Gerard Martín": -3,
     "Fermín López": 0,
     "Rodri Hernández": 4,
     "Dani Olmo": 1,
@@ -257,8 +257,8 @@
     ],
     "gerard martin": [
       {
-        "concepto": "Tarjetas amarillas",
-        "puntos": "-1",
+        "concepto": "Tarjetas rojas",
+        "puntos": "-3",
         "dazn": false
       }
     ],
