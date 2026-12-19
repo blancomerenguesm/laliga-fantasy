@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 23:01:14",
+  "actualizado_en": "19/12 23:02:41",
   "jugadores": {
     "Joan García": 1,
     "Kounde": 1,
@@ -109,8 +109,8 @@
     "Ugrinic": 5,
     "Umar Sadiq": 1,
     "Danjuma": 2,
-    "Otorbi": 2,
     "Arnau Martínez": 2,
+    "Otorbi": 2,
     "Pepelu": 1,
     "Jesús Vázquez": 1,
     "Harvey Elliot": 2,
@@ -239,8 +239,8 @@
     "Ugrinic": "Valencia",
     "Umar Sadiq": "Valencia",
     "Danjuma": "Valencia",
-    "Otorbi": "Valencia",
     "Arnau Martínez": "Valencia",
+    "Otorbi": "Valencia",
     "Pepelu": "Valencia",
     "Jesús Vázquez": "Valencia",
     "Harvey Elliot": "Valencia",
@@ -2256,18 +2256,6 @@
         "dazn": true
       }
     ],
-    "otorbi": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
     "arnau martinez": [
       {
         "concepto": "Minutos Jugados",
@@ -2281,6 +2269,18 @@
       },
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "otorbi": [
+      {
+        "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
       },
