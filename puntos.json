@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 16:26:34",
+  "actualizado_en": "19/12 16:28:35",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -112,8 +112,8 @@
   "entrenadores": {
     "Sevilla": 5,
     "Racing": 0,
-    "Valencia": 2,
-    "Espanyol": 2
+    "Valencia": 0,
+    "Espanyol": 5
   },
   "desgloses": {
     "vlachodimos": [
