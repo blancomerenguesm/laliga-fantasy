@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 22:34:59",
+  "actualizado_en": "19/12 22:36:42",
   "jugadores": {
     "Joan García": 1,
     "Kounde": 1,
@@ -17,11 +17,11 @@
     "Livakovic": 0,
     "Alex Remiro": 1,
     "Héctor Fort": -2,
-    "Jon Martín": -1,
+    "Jon Martín": -2,
     "Mamadou Sarr": -1,
     "Sergio Gómez": -2,
     "Kubo": 0,
-    "Sucic": -1,
+    "Sucic": 0,
     "Beñat Turrientes": -1,
     "Gorrotxategi": -1,
     "Oyarzabal": -1,
@@ -397,6 +397,11 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "mamadou sarr": [
@@ -434,6 +439,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       }
     ],
