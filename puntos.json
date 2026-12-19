@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 17:58:38",
+  "actualizado_en": "19/12 18:01:20",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -62,7 +62,8 @@
     "González de Zárate": 0,
     "Alejandro Santiago": 0,
     "Pere Milla": 0,
-    "Marcos Fernández": 0
+    "Marcos Fernández": 0,
+    "Leandro Cabrera": 0
   },
   "jugadores_equipos": {
     "Vlachodimos": "Sevilla",
@@ -125,7 +126,8 @@
     "González de Zárate": "Espanyol",
     "Alejandro Santiago": "Espanyol",
     "Pere Milla": "Espanyol",
-    "Marcos Fernández": "Espanyol"
+    "Marcos Fernández": "Espanyol",
+    "Leandro Cabrera": "Espanyol"
   },
   "entrenadores": {
     "Sevilla": 5,
