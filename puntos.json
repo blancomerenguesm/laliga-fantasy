@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 19:16:41",
+  "actualizado_en": "19/12 19:18:38",
   "jugadores": {
     "Sergio Herrera": -2,
     "Rosier": -2,
@@ -9,11 +9,11 @@
     "Diego Rico": -3,
     "Rubén García": 1,
     "Jon Moncayola": -1,
-    "Aimar Oroz": 4,
+    "Aimar Oroz": 5,
     "Moi Gómez": -1,
     "Raúl Moro": 0,
     "Budimir": -2,
-    "Luiz Junior": 0,
+    "Luiz Junior": 2,
     "Alex Freeman": -1,
     "Santiago Mouriño": 0,
     "Logan Costa": -1,
@@ -261,6 +261,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "moi gomez": [
@@ -291,6 +296,18 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "luiz junior": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
