@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 16:44:37",
+  "actualizado_en": "19/12 16:46:37",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -43,7 +43,7 @@
     "Ugrinic": 1,
     "Umar Sadiq": 0,
     "Danjuma": 0,
-    "Fortuño": 0,
+    "Fortuño": 1,
     "Omar El Hilali": 0,
     "Riedel": 0,
     "Drkusic": 0,
@@ -854,6 +854,13 @@
     "ugrinic": [
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "fortuno": [
+      {
+        "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
       }
