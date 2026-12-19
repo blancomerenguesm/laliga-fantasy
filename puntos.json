@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 18:50:51",
+  "actualizado_en": "19/12 18:52:51",
   "jugadores": {
     "Sergio Herrera": 0,
     "Rosier": 0,
@@ -12,7 +12,7 @@
     "Aimar Oroz": 5,
     "Moi Gómez": 0,
     "Raúl Moro": 1,
-    "Budimir": 0,
+    "Budimir": -1,
     "Luiz Junior": 0,
     "Alex Freeman": 0,
     "Santiago Mouriño": 0,
@@ -193,6 +193,13 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "budimir": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
