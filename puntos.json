@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 16:38:36",
+  "actualizado_en": "19/12 16:40:54",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -40,7 +40,7 @@
     "Luis Rioja": 0,
     "Javier Guerra": 0,
     "Guido Rodríguez": 0,
-    "Ugrinic": 0,
+    "Ugrinic": 1,
     "Umar Sadiq": 0,
     "Danjuma": 0,
     "Fortuño": 0,
@@ -847,6 +847,13 @@
     "juan carlos arana": [
       {
         "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ugrinic": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
