@@ -1,13 +1,13 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 21:54:35",
+  "actualizado_en": "19/12 21:56:35",
   "jugadores": {
     "Joan García": 0,
     "Kounde": 1,
     "Cubarsí": 1,
     "Eric García": 0,
     "Gerard Martín": -3,
-    "Fermín López": 0,
+    "Fermín López": 1,
     "Rodri Hernández": 4,
     "Dani Olmo": 1,
     "Adeyemi": 1,
@@ -266,6 +266,13 @@
       {
         "concepto": "Tarjetas rojas",
         "puntos": "-3",
+        "dazn": false
+      }
+    ],
+    "fermin lopez": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
