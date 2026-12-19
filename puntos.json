@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 17:56:35",
+  "actualizado_en": "19/12 17:58:38",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -60,7 +60,9 @@
     "Bryan Zaragoza": 5,
     "Roberto Fernández": 5,
     "González de Zárate": 0,
-    "Alejandro Santiago": 0
+    "Alejandro Santiago": 0,
+    "Pere Milla": 0,
+    "Marcos Fernández": 0
   },
   "jugadores_equipos": {
     "Vlachodimos": "Sevilla",
@@ -121,7 +123,9 @@
     "Bryan Zaragoza": "Espanyol",
     "Roberto Fernández": "Espanyol",
     "González de Zárate": "Espanyol",
-    "Alejandro Santiago": "Espanyol"
+    "Alejandro Santiago": "Espanyol",
+    "Pere Milla": "Espanyol",
+    "Marcos Fernández": "Espanyol"
   },
   "entrenadores": {
     "Sevilla": 5,
