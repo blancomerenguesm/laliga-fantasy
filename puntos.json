@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 19:06:41",
+  "actualizado_en": "19/12 19:08:42",
   "jugadores": {
     "Sergio Herrera": -2,
     "Rosier": -2,
@@ -189,10 +189,36 @@
         "dazn": false
       }
     ],
+    "rosier": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "boyomo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "catena": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "diego rico": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -200,6 +226,11 @@
       {
         "concepto": "Balones al área",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -215,9 +246,26 @@
         "concepto": "Goles",
         "puntos": "5",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "moi gomez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "raul moro": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
@@ -225,6 +273,11 @@
       }
     ],
     "budimir": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -256,6 +309,25 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "nicolas pepe": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "mikautadze": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ],
