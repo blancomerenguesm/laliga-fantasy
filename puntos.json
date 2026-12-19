@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 21:48:51",
+  "actualizado_en": "19/12 21:50:49",
   "jugadores": {
     "Joan García": 0,
     "Kounde": 1,
@@ -16,7 +16,7 @@
     "Alex Remiro": -1,
     "Héctor Fort": -2,
     "Jon Martín": -2,
-    "Mamadou Sarr": -2,
+    "Mamadou Sarr": -1,
     "Sergio Gómez": -2,
     "Kubo": 0,
     "Sucic": -1,
@@ -337,6 +337,11 @@
       }
     ],
     "mamadou sarr": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
