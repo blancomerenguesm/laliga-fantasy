@@ -1,40 +1,40 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 23:10:52",
+  "actualizado_en": "19/12 23:12:36",
   "jugadores": {
-    "Joan García": 7,
-    "Kounde": 6,
-    "Cubarsí": 7,
-    "Eric García": 7,
-    "Gerard Martín": -2,
-    "Fermín López": 5,
-    "Rodri Hernández": 9,
-    "Dani Olmo": 4,
-    "Adeyemi": 2,
-    "Raphinha": 17,
-    "Gordon": 4,
-    "Joao Cancelo": 6,
-    "Livakovic": 2,
-    "Pedri": 1,
-    "Xavi Espart": 1,
-    "Gabriel Jesús": 1,
+    "Joan García": 9,
+    "Kounde": 9,
+    "Cubarsí": 9,
+    "Eric García": 11,
+    "Gerard Martín": -1,
+    "Fermín López": 7,
+    "Rodri Hernández": 13,
+    "Dani Olmo": 7,
+    "Adeyemi": 4,
+    "Raphinha": 21,
+    "Gordon": 6,
+    "Joao Cancelo": 10,
+    "Livakovic": 4,
+    "Pedri": 3,
+    "Xavi Espart": 2,
+    "Gabriel Jesús": 2,
     "Gavi": 1,
-    "Alex Remiro": 3,
-    "Héctor Fort": -1,
+    "Alex Remiro": 4,
+    "Héctor Fort": 0,
     "Jon Martín": 0,
-    "Mamadou Sarr": 2,
-    "Sergio Gómez": -1,
+    "Mamadou Sarr": 3,
+    "Sergio Gómez": 0,
     "Kubo": 1,
-    "Sucic": 2,
+    "Sucic": 4,
     "Beñat Turrientes": 1,
     "Gorrotxategi": 0,
-    "Oyarzabal": 1,
-    "Guedes": 2,
+    "Oyarzabal": 2,
+    "Guedes": 4,
     "Yangel Herrera": 1,
-    "Oskarsson": 1,
-    "Zakharyan": 1,
+    "Oskarsson": 2,
+    "Zakharyan": 2,
     "Dani Díaz": 0,
-    "Jon Aramburu": 1,
+    "Jon Aramburu": 2,
     "Ibai Aguirre": 0,
     "Sergio Herrera": 4,
     "Rosier": 5,
@@ -287,6 +287,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "kounde": [
@@ -304,6 +309,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "cubarsi": [
@@ -321,6 +331,11 @@
         "concepto": "Goles en contra",
         "puntos": "3",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "eric garcia": [
@@ -353,6 +368,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "gerard martin": [
@@ -365,6 +385,11 @@
         "concepto": "Tarjetas rojas",
         "puntos": "-3",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "fermin lopez": [
@@ -382,6 +407,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "rodri hernandez": [
@@ -409,6 +439,11 @@
         "concepto": "Goles en contra",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "dani olmo": [
@@ -431,6 +466,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "adeyemi": [
@@ -443,6 +483,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "raphinha": [
@@ -480,6 +525,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "gordon": [
@@ -497,6 +547,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "joao cancelo": [
@@ -514,6 +569,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "livakovic": [
@@ -526,6 +586,11 @@
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "pedri": [
@@ -533,6 +598,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "xavi espart": [
@@ -540,6 +610,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "gabriel jesus": [
@@ -547,6 +622,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "gavi": [
@@ -576,6 +656,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "hector fort": [
@@ -593,6 +678,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "jon martin": [
@@ -637,6 +727,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "sergio gomez": [
@@ -654,6 +749,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "kubo": [
@@ -693,6 +793,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "benat turrientes": [
@@ -729,6 +834,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "guedes": [
@@ -746,6 +856,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "yangel herrera": [
@@ -760,6 +875,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "zakharyan": [
@@ -767,6 +887,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "jon aramburu": [
@@ -774,6 +899,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "sergio herrera": [
