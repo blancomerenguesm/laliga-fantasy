@@ -1,11 +1,11 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 22:38:36",
+  "actualizado_en": "19/12 22:41:01",
   "jugadores": {
     "Joan García": 1,
     "Kounde": 1,
     "Cubarsí": 1,
-    "Eric García": 1,
+    "Eric García": 2,
     "Gerard Martín": -3,
     "Fermín López": 1,
     "Rodri Hernández": 4,
@@ -15,10 +15,12 @@
     "Gordon": 0,
     "Joao Cancelo": 6,
     "Livakovic": 0,
+    "Pedri": 0,
+    "Xavi Espart": 0,
     "Alex Remiro": 1,
     "Héctor Fort": -2,
     "Jon Martín": -2,
-    "Mamadou Sarr": -1,
+    "Mamadou Sarr": 0,
     "Sergio Gómez": -3,
     "Kubo": 0,
     "Sucic": 0,
@@ -28,6 +30,7 @@
     "Guedes": -1,
     "Yangel Herrera": 0,
     "Oskarsson": 0,
+    "Zakharyan": 0,
     "Sergio Herrera": 4,
     "Rosier": 5,
     "Boyomo": -3,
@@ -137,6 +140,8 @@
     "Gordon": "Barcelona",
     "Joao Cancelo": "Barcelona",
     "Livakovic": "Barcelona",
+    "Pedri": "Barcelona",
+    "Xavi Espart": "Barcelona",
     "Alex Remiro": "Real Sociedad",
     "Héctor Fort": "Real Sociedad",
     "Jon Martín": "Real Sociedad",
@@ -150,6 +155,7 @@
     "Guedes": "Real Sociedad",
     "Yangel Herrera": "Real Sociedad",
     "Oskarsson": "Real Sociedad",
+    "Zakharyan": "Real Sociedad",
     "Sergio Herrera": "Osasuna",
     "Rosier": "Osasuna",
     "Boyomo": "Osasuna",
@@ -278,6 +284,11 @@
       }
     ],
     "eric garcia": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
@@ -413,6 +424,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
