@@ -1,34 +1,34 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 15:50:57",
+  "actualizado_en": "19/12 15:52:38",
   "jugadores": {
     "Vlachodimos": 2,
     "Juan Iglesias": 1,
-    "Andrés Castrín": 2,
-    "Kike Salas": 1,
-    "Gabriel Suazo": 0,
-    "Rubén Vargas": 4,
-    "Fofana": 1,
-    "Guridi": 5,
-    "Agoumé": 1,
-    "Félix Correia": 0,
+    "Andrés Castrín": 5,
+    "Kike Salas": 0,
+    "Gabriel Suazo": 1,
+    "Rubén Vargas": 5,
+    "Fofana": 3,
+    "Guridi": 6,
+    "Agoumé": -1,
+    "Félix Correia": 1,
     "Robbie Ure": 4,
     "Isaac Romero": 0,
-    "Giorgi Kochorashvili": 0,
-    "Ejuke": 0,
+    "Giorgi Kochorashvili": 5,
+    "Ejuke": 4,
     "Manu Bueno": 0,
-    "Agirrezabala": -2,
+    "Agirrezabala": 2,
     "Jorge Salinas": -3,
-    "Pedro Felipe": -2,
+    "Pedro Felipe": -4,
     "Facu González": -2,
-    "Belocian": -3,
-    "Iván Martín": -1,
-    "Canales": -1,
-    "Íñigo Vicente": -2,
+    "Belocian": -1,
+    "Iván Martín": -2,
+    "Canales": -2,
+    "Íñigo Vicente": -3,
     "André Almeida": -1,
     "Iker Luque": -1,
-    "Zabiri": -1,
-    "Aarón Martín": 0,
+    "Zabiri": 0,
+    "Aarón Martín": -1,
     "Villalibre": 0,
     "Prati": 0,
     "Juan Carlos Arana": 0
@@ -78,7 +78,12 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -86,6 +91,16 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -97,6 +112,11 @@
       },
       {
         "concepto": "Despejes",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
@@ -106,6 +126,28 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "gabriel suazo": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "ruben vargas": [
@@ -113,11 +155,26 @@
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "fofana": [
       {
         "concepto": "Regates",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
@@ -130,7 +187,7 @@
       },
       {
         "concepto": "Asistencias sin gol",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -144,6 +201,33 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "felix correia": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "robbie ure": [
@@ -153,15 +237,51 @@
         "dazn": false
       }
     ],
+    "isaac romero": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "giorgi kochorashvili": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      }
+    ],
+    "ejuke": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "agirrezabala": [
       {
         "concepto": "Paradas",
-        "puntos": "1",
+        "puntos": "3",
         "dazn": false
       },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -177,8 +297,13 @@
         "dazn": false
       },
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -186,6 +311,16 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -208,6 +343,11 @@
     ],
     "belocian": [
       {
+        "concepto": "Despejes",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
@@ -223,6 +363,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "canales": [
@@ -230,11 +375,21 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "inigo vicente": [
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       },
@@ -249,6 +404,16 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "iker luque": [
@@ -261,6 +426,18 @@
     "zabiri": [
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "aaron martin": [
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
