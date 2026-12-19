@@ -1,10 +1,267 @@
 {
   "jornada": "17",
-  "actualizado_en": "15/12 19:48:28",
-  "jugadores": {},
-  "jugadores_equipos": {},
-  "entrenadores": {},
-  "desgloses": {},
+  "actualizado_en": "19/12 15:42:53",
+  "jugadores": {
+    "Vlachodimos": 2,
+    "Juan Iglesias": 1,
+    "Andrés Castrín": 2,
+    "Kike Salas": 1,
+    "Gabriel Suazo": 0,
+    "Rubén Vargas": 4,
+    "Fofana": 1,
+    "Guridi": 5,
+    "Agoumé": 1,
+    "Félix Correia": 0,
+    "Robbie Ure": 4,
+    "Isaac Romero": 0,
+    "Giorgi Kochorashvili": 0,
+    "Ejuke": 0,
+    "Agirrezabala": -2,
+    "Jorge Salinas": -3,
+    "Pedro Felipe": -2,
+    "Facu González": -2,
+    "Belocian": -3,
+    "Iván Martín": -1,
+    "Canales": -1,
+    "Íñigo Vicente": -2,
+    "André Almeida": -1,
+    "Iker Luque": -1,
+    "Zabiri": -1,
+    "Aarón Martín": 0,
+    "Villalibre": 0,
+    "Prati": 0
+  },
+  "jugadores_equipos": {
+    "Vlachodimos": "Sevilla",
+    "Juan Iglesias": "Sevilla",
+    "Andrés Castrín": "Sevilla",
+    "Kike Salas": "Sevilla",
+    "Gabriel Suazo": "Sevilla",
+    "Rubén Vargas": "Sevilla",
+    "Fofana": "Sevilla",
+    "Guridi": "Sevilla",
+    "Agoumé": "Sevilla",
+    "Félix Correia": "Sevilla",
+    "Robbie Ure": "Sevilla",
+    "Isaac Romero": "Sevilla",
+    "Giorgi Kochorashvili": "Sevilla",
+    "Ejuke": "Sevilla",
+    "Agirrezabala": "Racing",
+    "Jorge Salinas": "Racing",
+    "Pedro Felipe": "Racing",
+    "Facu González": "Racing",
+    "Belocian": "Racing",
+    "Iván Martín": "Racing",
+    "Canales": "Racing",
+    "Íñigo Vicente": "Racing",
+    "André Almeida": "Racing",
+    "Iker Luque": "Racing",
+    "Zabiri": "Racing",
+    "Aarón Martín": "Racing",
+    "Villalibre": "Racing",
+    "Prati": "Racing"
+  },
+  "entrenadores": {
+    "Sevilla": 5,
+    "Racing": 0
+  },
+  "desgloses": {
+    "vlachodimos": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "juan iglesias": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "andres castrin": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "kike salas": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "ruben vargas": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "fofana": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "guridi": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "agoume": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "robbie ure": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "agirrezabala": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "jorge salinas": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "pedro felipe": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "facu gonzalez": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "belocian": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "ivan martin": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "canales": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "inigo vicente": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "andre almeida": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "iker luque": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "zabiri": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ]
+  },
   "partidos": [
     {
       "local": "Athletic",
