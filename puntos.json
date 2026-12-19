@@ -1,11 +1,11 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 22:32:49",
+  "actualizado_en": "19/12 22:34:59",
   "jugadores": {
     "Joan García": 1,
     "Kounde": 1,
     "Cubarsí": 1,
-    "Eric García": 0,
+    "Eric García": 1,
     "Gerard Martín": -3,
     "Fermín López": 1,
     "Rodri Hernández": 4,
@@ -273,6 +273,13 @@
     "cubarsi": [
       {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "eric garcia": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
