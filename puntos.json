@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 17:48:50",
+  "actualizado_en": "19/12 17:51:09",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -56,7 +56,8 @@
     "Edu Expósito": 0,
     "Pol Lozano": 1,
     "Bryan Zaragoza": 5,
-    "Roberto Fernández": 5
+    "Roberto Fernández": 5,
+    "González de Zárate": 0
   },
   "jugadores_equipos": {
     "Vlachodimos": "Sevilla",
@@ -113,7 +114,8 @@
     "Edu Expósito": "Espanyol",
     "Pol Lozano": "Espanyol",
     "Bryan Zaragoza": "Espanyol",
-    "Roberto Fernández": "Espanyol"
+    "Roberto Fernández": "Espanyol",
+    "González de Zárate": "Espanyol"
   },
   "entrenadores": {
     "Sevilla": 5,
