@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 19:22:38",
+  "actualizado_en": "19/12 19:24:35",
   "jugadores": {
     "Sergio Herrera": -2,
     "Rosier": -2,
@@ -8,22 +8,22 @@
     "Catena": -1,
     "Diego Rico": -3,
     "Rubén García": 1,
-    "Jon Moncayola": 4,
+    "Jon Moncayola": -1,
     "Aimar Oroz": 4,
     "Moi Gómez": -1,
     "Raúl Moro": 0,
     "Budimir": -2,
-    "Luiz Junior": 0,
-    "Alex Freeman": -2,
-    "Santiago Mouriño": -1,
-    "Logan Costa": -3,
-    "Carlos Romero": 4,
-    "Sergi Cardona": 2,
-    "Alberto Moleiro": -1,
-    "Comesaña": -2,
-    "Pape Gueye": -1,
-    "Nicolas Pépé": 3,
-    "Mikautadze": 8,
+    "Luiz Junior": 2,
+    "Alex Freeman": 0,
+    "Santiago Mouriño": 1,
+    "Logan Costa": -1,
+    "Carlos Romero": 6,
+    "Sergi Cardona": 4,
+    "Alberto Moleiro": 0,
+    "Comesaña": -1,
+    "Pape Gueye": 0,
+    "Nicolas Pépé": 4,
+    "Mikautadze": 9,
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
     "Andrés Castrín": 13,
@@ -246,11 +246,6 @@
     ],
     "jon moncayola": [
       {
-        "concepto": "Goles",
-        "puntos": "5",
-        "dazn": false
-      },
-      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -316,22 +311,12 @@
         "dazn": false
       },
       {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      },
-      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
     ],
     "alex freeman": [
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -348,19 +333,9 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
       }
     ],
     "logan costa": [
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -371,11 +346,6 @@
       {
         "concepto": "Goles",
         "puntos": "6",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -389,35 +359,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      }
-    ],
-    "alberto moleiro": [
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
       }
     ],
     "comesana": [
       {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
         "concepto": "Tarjetas amarillas",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
-    "pape gueye": [
-      {
-        "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
@@ -432,22 +378,12 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
       }
     ],
     "mikautadze": [
       {
         "concepto": "Goles",
         "puntos": "8",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
         "dazn": false
       },
       {
