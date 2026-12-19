@@ -1,29 +1,29 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 19:04:34",
+  "actualizado_en": "19/12 19:06:41",
   "jugadores": {
-    "Sergio Herrera": 0,
-    "Rosier": 0,
-    "Boyomo": 1,
-    "Catena": 0,
-    "Diego Rico": 0,
-    "Rubén García": 2,
-    "Jon Moncayola": 0,
-    "Aimar Oroz": 5,
-    "Moi Gómez": 0,
-    "Raúl Moro": 1,
-    "Budimir": -1,
+    "Sergio Herrera": -2,
+    "Rosier": -2,
+    "Boyomo": -1,
+    "Catena": -2,
+    "Diego Rico": -2,
+    "Rubén García": 1,
+    "Jon Moncayola": -1,
+    "Aimar Oroz": 4,
+    "Moi Gómez": -1,
+    "Raúl Moro": 0,
+    "Budimir": -2,
     "Luiz Junior": 0,
     "Alex Freeman": -1,
     "Santiago Mouriño": 0,
-    "Logan Costa": 0,
+    "Logan Costa": -1,
     "Carlos Romero": 6,
     "Sergi Cardona": 0,
     "Alberto Moleiro": 0,
     "Comesaña": -1,
     "Pape Gueye": 0,
-    "Nicolas Pépé": 0,
-    "Mikautadze": 0,
+    "Nicolas Pépé": 4,
+    "Mikautadze": 4,
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
     "Andrés Castrín": 13,
@@ -182,6 +182,13 @@
     "Espanyol": 5
   },
   "desgloses": {
+    "sergio herrera": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "boyomo": [
       {
         "concepto": "Balones recuperados",
@@ -193,6 +200,13 @@
       {
         "concepto": "Balones al área",
         "puntos": "2",
+        "dazn": false
+      }
+    ],
+    "jon moncayola": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -220,6 +234,13 @@
     "alex freeman": [
       {
         "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "logan costa": [
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
