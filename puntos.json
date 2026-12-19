@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 17:08:34",
+  "actualizado_en": "19/12 17:10:53",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -32,17 +32,17 @@
     "Villalibre": 1,
     "Prati": 0,
     "Juan Carlos Arana": 1,
-    "Dimitrievski": 1,
-    "Maffeo": -2,
-    "César Tárrega": -1,
+    "Dimitrievski": -1,
+    "Maffeo": -1,
+    "César Tárrega": -2,
     "Copete": -3,
     "Gayà": -2,
-    "Luis Rioja": -1,
-    "Javier Guerra": 0,
+    "Luis Rioja": -2,
+    "Javier Guerra": -1,
     "Guido Rodríguez": -1,
     "Ugrinic": 0,
     "Umar Sadiq": -2,
-    "Danjuma": 0,
+    "Danjuma": -1,
     "Fortuño": 1,
     "Omar El Hilali": 1,
     "Riedel": 0,
@@ -856,6 +856,11 @@
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
       }
     ],
     "maffeo": [
@@ -863,9 +868,24 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "cesar tarrega": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -898,6 +918,11 @@
     ],
     "luis rioja": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
@@ -907,6 +932,11 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
         "dazn": false
       },
       {
@@ -942,6 +972,13 @@
       },
       {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "danjuma": [
+      {
+        "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
