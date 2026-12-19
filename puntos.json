@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 21:52:36",
+  "actualizado_en": "19/12 21:54:35",
   "jugadores": {
     "Joan García": 0,
     "Kounde": 1,
@@ -15,7 +15,7 @@
     "Gordon": 0,
     "Alex Remiro": 1,
     "Héctor Fort": -2,
-    "Jon Martín": -2,
+    "Jon Martín": -1,
     "Mamadou Sarr": -1,
     "Sergio Gómez": -2,
     "Kubo": 0,
@@ -342,6 +342,11 @@
       }
     ],
     "jon martin": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
