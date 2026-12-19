@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 19:28:35",
+  "actualizado_en": "19/12 19:31:09",
   "jugadores": {
     "Sergio Herrera": -2,
     "Rosier": -2,
@@ -8,7 +8,7 @@
     "Catena": -1,
     "Diego Rico": -3,
     "Rubén García": 1,
-    "Jon Moncayola": -1,
+    "Jon Moncayola": -2,
     "Aimar Oroz": 4,
     "Moi Gómez": -1,
     "Raúl Moro": 0,
@@ -252,6 +252,11 @@
     "jon moncayola": [
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
