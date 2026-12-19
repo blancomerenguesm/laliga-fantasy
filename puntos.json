@@ -1,13 +1,13 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 18:52:51",
+  "actualizado_en": "19/12 18:54:36",
   "jugadores": {
     "Sergio Herrera": 0,
     "Rosier": 0,
     "Boyomo": 0,
     "Catena": 0,
     "Diego Rico": 0,
-    "Rubén García": 0,
+    "Rubén García": 1,
     "Jon Moncayola": 0,
     "Aimar Oroz": 5,
     "Moi Gómez": 0,
@@ -20,7 +20,7 @@
     "Carlos Romero": 6,
     "Sergi Cardona": 0,
     "Alberto Moleiro": 0,
-    "Comesaña": 0,
+    "Comesaña": -1,
     "Pape Gueye": 0,
     "Nicolas Pépé": 0,
     "Mikautadze": 0,
@@ -182,6 +182,13 @@
     "Espanyol": 5
   },
   "desgloses": {
+    "ruben garcia": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "aimar oroz": [
       {
         "concepto": "Goles",
@@ -207,6 +214,13 @@
       {
         "concepto": "Goles",
         "puntos": "6",
+        "dazn": false
+      }
+    ],
+    "comesana": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
