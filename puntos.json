@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 16:52:34",
+  "actualizado_en": "19/12 16:54:32",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -34,7 +34,7 @@
     "Juan Carlos Arana": 1,
     "Dimitrievski": 0,
     "Maffeo": 0,
-    "César Tárrega": 0,
+    "César Tárrega": -1,
     "Copete": 0,
     "Gayà": 0,
     "Luis Rioja": 0,
@@ -848,6 +848,13 @@
       {
         "concepto": "Minutos Jugados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "cesar tarrega": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
