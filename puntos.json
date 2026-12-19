@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 21:11:06",
+  "actualizado_en": "19/12 21:12:39",
   "jugadores": {
     "Joan García": 0,
     "Kounde": 0,
@@ -8,22 +8,22 @@
     "Eric García": 0,
     "Gerard Martín": 0,
     "Fermín López": 0,
-    "Rodri Hernández": 0,
+    "Rodri Hernández": 4,
     "Dani Olmo": 0,
     "Adeyemi": 0,
-    "Raphinha": 0,
+    "Raphinha": 4,
     "Gordon": 0,
-    "Alex Remiro": 0,
-    "Héctor Fort": 0,
-    "Jon Martín": 0,
-    "Mamadou Sarr": 0,
-    "Sergio Gómez": 0,
-    "Kubo": 0,
-    "Sucic": 0,
-    "Beñat Turrientes": 0,
-    "Gorrotxategi": 0,
-    "Oyarzabal": 0,
-    "Guedes": 0,
+    "Alex Remiro": -2,
+    "Héctor Fort": -2,
+    "Jon Martín": -2,
+    "Mamadou Sarr": -2,
+    "Sergio Gómez": -2,
+    "Kubo": -1,
+    "Sucic": -1,
+    "Beñat Turrientes": -1,
+    "Gorrotxategi": -1,
+    "Oyarzabal": -1,
+    "Guedes": -1,
     "Sergio Herrera": 4,
     "Rosier": 5,
     "Boyomo": -3,
@@ -248,6 +248,102 @@
     "Espanyol": 5
   },
   "desgloses": {
+    "rodri hernandez": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "raphinha": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "alex remiro": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "hector fort": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "jon martin": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "mamadou sarr": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "sergio gomez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "kubo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "sucic": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "benat turrientes": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "gorrotxategi": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "oyarzabal": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "guedes": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "sergio herrera": [
       {
         "concepto": "Minutos Jugados",
