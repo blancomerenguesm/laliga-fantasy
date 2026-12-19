@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 16:46:37",
+  "actualizado_en": "19/12 16:48:38",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -38,7 +38,7 @@
     "Copete": 0,
     "Gayà": 0,
     "Luis Rioja": 0,
-    "Javier Guerra": 0,
+    "Javier Guerra": 1,
     "Guido Rodríguez": 0,
     "Ugrinic": 1,
     "Umar Sadiq": 0,
@@ -53,7 +53,7 @@
     "Edu Expósito": 0,
     "Pol Lozano": 0,
     "Bryan Zaragoza": 4,
-    "Roberto Fernández": 4
+    "Roberto Fernández": 5
   },
   "jugadores_equipos": {
     "Vlachodimos": "Sevilla",
@@ -851,6 +851,13 @@
         "dazn": false
       }
     ],
+    "javier guerra": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "ugrinic": [
       {
         "concepto": "Regates",
@@ -881,6 +888,11 @@
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ]
