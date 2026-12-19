@@ -1,15 +1,15 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 21:42:38",
+  "actualizado_en": "19/12 21:44:43",
   "jugadores": {
     "Joan García": 0,
     "Kounde": 1,
     "Cubarsí": 0,
     "Eric García": 0,
-    "Gerard Martín": 0,
+    "Gerard Martín": -1,
     "Fermín López": 0,
     "Rodri Hernández": 4,
-    "Dani Olmo": 0,
+    "Dani Olmo": 1,
     "Adeyemi": 0,
     "Raphinha": 11,
     "Gordon": 0,
@@ -18,7 +18,7 @@
     "Jon Martín": -2,
     "Mamadou Sarr": -2,
     "Sergio Gómez": -2,
-    "Kubo": -1,
+    "Kubo": 0,
     "Sucic": -1,
     "Beñat Turrientes": -1,
     "Gorrotxategi": -1,
@@ -255,6 +255,13 @@
         "dazn": false
       }
     ],
+    "gerard martin": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "rodri hernandez": [
       {
         "concepto": "Asistencias de gol",
@@ -263,6 +270,13 @@
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "dani olmo": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
@@ -333,6 +347,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
