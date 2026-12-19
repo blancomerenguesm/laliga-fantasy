@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 16:48:38",
+  "actualizado_en": "19/12 16:50:52",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -51,7 +51,7 @@
     "Roger Hinojo": 0,
     "Javier Hernández": 0,
     "Edu Expósito": 0,
-    "Pol Lozano": 0,
+    "Pol Lozano": 1,
     "Bryan Zaragoza": 4,
     "Roberto Fernández": 5
   },
@@ -868,6 +868,13 @@
     "fortuno": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "pol lozano": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
