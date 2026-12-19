@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 15:44:42",
+  "actualizado_en": "19/12 15:46:37",
   "jugadores": {
     "Vlachodimos": 2,
     "Juan Iglesias": 1,
@@ -29,7 +29,8 @@
     "Zabiri": -1,
     "Aarón Martín": 0,
     "Villalibre": 0,
-    "Prati": 0
+    "Prati": 0,
+    "Juan Carlos Arana": 0
   },
   "jugadores_equipos": {
     "Vlachodimos": "Sevilla",
@@ -59,7 +60,8 @@
     "Zabiri": "Racing",
     "Aarón Martín": "Racing",
     "Villalibre": "Racing",
-    "Prati": "Racing"
+    "Prati": "Racing",
+    "Juan Carlos Arana": "Racing"
   },
   "entrenadores": {
     "Sevilla": 5,
