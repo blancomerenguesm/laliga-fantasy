@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 16:54:32",
+  "actualizado_en": "19/12 16:56:35",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -32,7 +32,7 @@
     "Villalibre": 1,
     "Prati": 0,
     "Juan Carlos Arana": 1,
-    "Dimitrievski": 0,
+    "Dimitrievski": 2,
     "Maffeo": 0,
     "César Tárrega": -1,
     "Copete": 0,
@@ -44,7 +44,7 @@
     "Umar Sadiq": 0,
     "Danjuma": 0,
     "Fortuño": 1,
-    "Omar El Hilali": 0,
+    "Omar El Hilali": 1,
     "Riedel": 0,
     "Drkusic": 0,
     "Hartman": 0,
@@ -851,6 +851,13 @@
         "dazn": false
       }
     ],
+    "dimitrievski": [
+      {
+        "concepto": "Paradas",
+        "puntos": "2",
+        "dazn": false
+      }
+    ],
     "cesar tarrega": [
       {
         "concepto": "Tarjetas amarillas",
@@ -875,6 +882,13 @@
     "fortuno": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "omar el hilali": [
+      {
+        "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
       }
