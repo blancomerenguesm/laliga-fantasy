@@ -1,11 +1,11 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 19:14:36",
+  "actualizado_en": "19/12 19:16:41",
   "jugadores": {
     "Sergio Herrera": -2,
     "Rosier": -2,
     "Boyomo": -1,
-    "Catena": -2,
+    "Catena": -1,
     "Diego Rico": -3,
     "Rubén García": 1,
     "Jon Moncayola": -1,
@@ -209,6 +209,11 @@
       }
     ],
     "catena": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
