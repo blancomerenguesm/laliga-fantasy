@@ -1,8 +1,8 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 22:20:56",
+  "actualizado_en": "19/12 22:22:34",
   "jugadores": {
-    "Joan García": 0,
+    "Joan García": 1,
     "Kounde": 1,
     "Cubarsí": 1,
     "Eric García": 0,
@@ -13,7 +13,7 @@
     "Adeyemi": 1,
     "Raphinha": 11,
     "Gordon": 0,
-    "Joao Cancelo": 0,
+    "Joao Cancelo": 6,
     "Alex Remiro": 1,
     "Héctor Fort": -2,
     "Jon Martín": -1,
@@ -252,6 +252,13 @@
     "Espanyol": 5
   },
   "desgloses": {
+    "joan garcia": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "kounde": [
       {
         "concepto": "Balones recuperados",
@@ -325,6 +332,13 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "joao cancelo": [
+      {
+        "concepto": "Goles",
+        "puntos": "6",
         "dazn": false
       }
     ],
