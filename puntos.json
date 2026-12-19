@@ -1,12 +1,12 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 19:44:34",
+  "actualizado_en": "19/12 19:46:35",
   "jugadores": {
-    "Sergio Herrera": -2,
+    "Sergio Herrera": -1,
     "Rosier": -2,
     "Boyomo": -4,
     "Catena": -1,
-    "Diego Rico": -3,
+    "Diego Rico": -2,
     "Rubén García": 1,
     "Jon Moncayola": -2,
     "Aimar Oroz": 4,
@@ -15,7 +15,7 @@
     "Budimir": -2,
     "Herrando": 0,
     "Luiz Junior": 2,
-    "Alex Freeman": 0,
+    "Alex Freeman": 1,
     "Santiago Mouriño": 1,
     "Logan Costa": -1,
     "Carlos Romero": 6,
@@ -24,7 +24,7 @@
     "Comesaña": -1,
     "Pape Gueye": 0,
     "Nicolas Pépé": 3,
-    "Mikautadze": 9,
+    "Mikautadze": 10,
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
     "Andrés Castrín": 13,
@@ -189,6 +189,11 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "rosier": [
@@ -231,6 +236,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -330,6 +340,11 @@
     ],
     "alex freeman": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -405,7 +420,7 @@
       },
       {
         "concepto": "Tiros a puerta",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
