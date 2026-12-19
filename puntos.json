@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 22:58:40",
+  "actualizado_en": "19/12 23:01:14",
   "jugadores": {
     "Joan García": 1,
     "Kounde": 1,
@@ -13,7 +13,7 @@
     "Adeyemi": 1,
     "Raphinha": 14,
     "Gordon": 1,
-    "Joao Cancelo": 6,
+    "Joao Cancelo": 5,
     "Livakovic": 1,
     "Pedri": 0,
     "Xavi Espart": 0,
@@ -403,6 +403,11 @@
       {
         "concepto": "Goles",
         "puntos": "6",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
