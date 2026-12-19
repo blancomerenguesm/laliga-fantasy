@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 19:32:34",
+  "actualizado_en": "19/12 19:34:41",
   "jugadores": {
     "Sergio Herrera": -2,
     "Rosier": -2,
@@ -174,8 +174,8 @@
     "Leandro Cabrera": "Espanyol"
   },
   "entrenadores": {
-    "Osasuna": 2,
-    "Villarreal": 2,
+    "Osasuna": 0,
+    "Villarreal": 5,
     "Sevilla": 5,
     "Racing": 0,
     "Valencia": 0,
