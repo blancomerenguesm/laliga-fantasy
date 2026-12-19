@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 21:50:49",
+  "actualizado_en": "19/12 21:52:36",
   "jugadores": {
     "Joan García": 0,
     "Kounde": 1,
@@ -10,10 +10,10 @@
     "Fermín López": 0,
     "Rodri Hernández": 4,
     "Dani Olmo": 1,
-    "Adeyemi": 0,
+    "Adeyemi": 1,
     "Raphinha": 11,
     "Gordon": 0,
-    "Alex Remiro": -1,
+    "Alex Remiro": 1,
     "Héctor Fort": -2,
     "Jon Martín": -2,
     "Mamadou Sarr": -1,
@@ -288,6 +288,13 @@
         "dazn": false
       }
     ],
+    "adeyemi": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "raphinha": [
       {
         "concepto": "Goles",
@@ -311,6 +318,11 @@
       }
     ],
     "alex remiro": [
+      {
+        "concepto": "Paradas",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
