@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 16:56:35",
+  "actualizado_en": "19/12 16:58:35",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -35,13 +35,13 @@
     "Dimitrievski": 2,
     "Maffeo": 0,
     "César Tárrega": -1,
-    "Copete": 0,
+    "Copete": 1,
     "Gayà": 0,
     "Luis Rioja": 0,
     "Javier Guerra": 1,
     "Guido Rodríguez": 0,
     "Ugrinic": 1,
-    "Umar Sadiq": 0,
+    "Umar Sadiq": -1,
     "Danjuma": 0,
     "Fortuño": 1,
     "Omar El Hilali": 1,
@@ -49,7 +49,7 @@
     "Drkusic": 0,
     "Hartman": 0,
     "Roger Hinojo": 1,
-    "Javier Hernández": 0,
+    "Javier Hernández": 1,
     "Edu Expósito": 0,
     "Pol Lozano": 1,
     "Bryan Zaragoza": 4,
@@ -865,6 +865,13 @@
         "dazn": false
       }
     ],
+    "copete": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "javier guerra": [
       {
         "concepto": "Asistencias sin gol",
@@ -876,6 +883,13 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "umar sadiq": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -896,6 +910,13 @@
     "roger hinojo": [
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "javier hernandez": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
