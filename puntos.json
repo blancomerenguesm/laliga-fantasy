@@ -1,9 +1,9 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 21:28:33",
+  "actualizado_en": "19/12 21:31:08",
   "jugadores": {
     "Joan García": 0,
-    "Kounde": 0,
+    "Kounde": 1,
     "Cubarsí": 0,
     "Eric García": 0,
     "Gerard Martín": 0,
@@ -11,7 +11,7 @@
     "Rodri Hernández": 4,
     "Dani Olmo": 0,
     "Adeyemi": 0,
-    "Raphinha": 9,
+    "Raphinha": 10,
     "Gordon": 0,
     "Alex Remiro": -2,
     "Héctor Fort": -2,
@@ -248,6 +248,13 @@
     "Espanyol": 5
   },
   "desgloses": {
+    "kounde": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "rodri hernandez": [
       {
         "concepto": "Asistencias de gol",
@@ -268,6 +275,11 @@
       },
       {
         "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
