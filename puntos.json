@@ -1,8 +1,8 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 19:48:44",
+  "actualizado_en": "19/12 19:50:56",
   "jugadores": {
-    "Sergio Herrera": -1,
+    "Sergio Herrera": 0,
     "Rosier": -2,
     "Boyomo": -4,
     "Catena": -1,
@@ -185,6 +185,11 @@
   },
   "desgloses": {
     "sergio herrera": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
