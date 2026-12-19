@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 17:06:58",
+  "actualizado_en": "19/12 17:08:34",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -33,15 +33,15 @@
     "Prati": 0,
     "Juan Carlos Arana": 1,
     "Dimitrievski": 1,
-    "Maffeo": 0,
+    "Maffeo": -2,
     "César Tárrega": -1,
-    "Copete": 1,
-    "Gayà": 0,
+    "Copete": -3,
+    "Gayà": -2,
     "Luis Rioja": -1,
     "Javier Guerra": 0,
-    "Guido Rodríguez": 0,
-    "Ugrinic": 1,
-    "Umar Sadiq": -1,
+    "Guido Rodríguez": -1,
+    "Ugrinic": 0,
+    "Umar Sadiq": -2,
     "Danjuma": 0,
     "Fortuño": 1,
     "Omar El Hilali": 1,
@@ -858,6 +858,13 @@
         "dazn": false
       }
     ],
+    "maffeo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
     "cesar tarrega": [
       {
         "concepto": "Tarjetas amarillas",
@@ -869,6 +876,23 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles propia puerta",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "gaya": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -891,7 +915,19 @@
         "dazn": false
       }
     ],
+    "guido rodriguez": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "ugrinic": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
@@ -899,6 +935,11 @@
       }
     ],
     "umar sadiq": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
