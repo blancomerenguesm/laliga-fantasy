@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 17:10:53",
+  "actualizado_en": "19/12 17:12:37",
   "jugadores": {
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -34,7 +34,7 @@
     "Juan Carlos Arana": 1,
     "Dimitrievski": -1,
     "Maffeo": -1,
-    "César Tárrega": -2,
+    "César Tárrega": -3,
     "Copete": -3,
     "Gayà": -2,
     "Luis Rioja": -2,
@@ -876,11 +876,6 @@
       }
     ],
     "cesar tarrega": [
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
