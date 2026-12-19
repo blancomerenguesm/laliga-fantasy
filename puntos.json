@@ -1,11 +1,11 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 22:50:57",
+  "actualizado_en": "19/12 22:52:42",
   "jugadores": {
     "Joan García": 1,
     "Kounde": 1,
     "Cubarsí": 1,
-    "Eric García": 1,
+    "Eric García": 2,
     "Gerard Martín": -3,
     "Fermín López": 1,
     "Rodri Hernández": 5,
@@ -17,17 +17,18 @@
     "Livakovic": 1,
     "Pedri": 0,
     "Xavi Espart": 0,
+    "Gabriel Jesús": 0,
     "Alex Remiro": 1,
     "Héctor Fort": -3,
     "Jon Martín": -2,
     "Mamadou Sarr": 0,
     "Sergio Gómez": -3,
     "Kubo": 0,
-    "Sucic": 0,
+    "Sucic": 1,
     "Beñat Turrientes": -1,
     "Gorrotxategi": -1,
     "Oyarzabal": -1,
-    "Guedes": -1,
+    "Guedes": 0,
     "Yangel Herrera": 0,
     "Oskarsson": 0,
     "Zakharyan": 0,
@@ -143,6 +144,7 @@
     "Livakovic": "Barcelona",
     "Pedri": "Barcelona",
     "Xavi Espart": "Barcelona",
+    "Gabriel Jesús": "Barcelona",
     "Alex Remiro": "Real Sociedad",
     "Héctor Fort": "Real Sociedad",
     "Jon Martín": "Real Sociedad",
@@ -288,6 +290,11 @@
     "eric garcia": [
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       },
@@ -495,7 +502,7 @@
       },
       {
         "concepto": "Tiros a puerta",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -521,6 +528,11 @@
       }
     ],
     "guedes": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
