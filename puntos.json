@@ -1,10 +1,10 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 21:46:37",
+  "actualizado_en": "19/12 21:48:51",
   "jugadores": {
     "Joan García": 0,
     "Kounde": 1,
-    "Cubarsí": 0,
+    "Cubarsí": 1,
     "Eric García": 0,
     "Gerard Martín": -3,
     "Fermín López": 0,
@@ -251,6 +251,13 @@
     "kounde": [
       {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "cubarsi": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
