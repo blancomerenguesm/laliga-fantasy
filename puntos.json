@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 21:32:33",
+  "actualizado_en": "19/12 21:34:34",
   "jugadores": {
     "Joan García": 0,
     "Kounde": 1,
@@ -11,9 +11,9 @@
     "Rodri Hernández": 4,
     "Dani Olmo": 0,
     "Adeyemi": 0,
-    "Raphinha": 10,
+    "Raphinha": 11,
     "Gordon": 0,
-    "Alex Remiro": -2,
+    "Alex Remiro": -1,
     "Héctor Fort": -2,
     "Jon Martín": -2,
     "Mamadou Sarr": -2,
@@ -274,6 +274,11 @@
         "dazn": false
       },
       {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
@@ -288,6 +293,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
