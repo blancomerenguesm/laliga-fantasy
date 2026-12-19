@@ -1,13 +1,13 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 18:56:33",
+  "actualizado_en": "19/12 18:58:53",
   "jugadores": {
     "Sergio Herrera": 0,
     "Rosier": 0,
     "Boyomo": 0,
     "Catena": 0,
     "Diego Rico": 0,
-    "Rubén García": 1,
+    "Rubén García": 2,
     "Jon Moncayola": 0,
     "Aimar Oroz": 5,
     "Moi Gómez": 0,
@@ -185,7 +185,7 @@
     "ruben garcia": [
       {
         "concepto": "Balones al área",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
