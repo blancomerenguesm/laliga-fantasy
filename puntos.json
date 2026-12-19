@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 22:22:34",
+  "actualizado_en": "19/12 22:24:39",
   "jugadores": {
     "Joan García": 1,
     "Kounde": 1,
@@ -9,9 +9,9 @@
     "Gerard Martín": -3,
     "Fermín López": 1,
     "Rodri Hernández": 4,
-    "Dani Olmo": 1,
+    "Dani Olmo": 0,
     "Adeyemi": 1,
-    "Raphinha": 11,
+    "Raphinha": 14,
     "Gordon": 0,
     "Joao Cancelo": 6,
     "Alex Remiro": 1,
@@ -26,6 +26,7 @@
     "Oyarzabal": -1,
     "Guedes": -1,
     "Yangel Herrera": 0,
+    "Oskarsson": 0,
     "Sergio Herrera": 4,
     "Rosier": 5,
     "Boyomo": -3,
@@ -146,6 +147,7 @@
     "Oyarzabal": "Real Sociedad",
     "Guedes": "Real Sociedad",
     "Yangel Herrera": "Real Sociedad",
+    "Oskarsson": "Real Sociedad",
     "Sergio Herrera": "Osasuna",
     "Rosier": "Osasuna",
     "Boyomo": "Osasuna",
@@ -304,6 +306,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "adeyemi": [
@@ -317,6 +324,11 @@
       {
         "concepto": "Goles",
         "puntos": "8",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
         "dazn": false
       },
       {
