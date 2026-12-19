@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "19/12 18:36:36",
+  "actualizado_en": "19/12 18:38:33",
   "jugadores": {
     "Sergio Herrera": 0,
     "Rosier": 0,
@@ -9,9 +9,9 @@
     "Diego Rico": 0,
     "Rubén García": 0,
     "Jon Moncayola": 0,
-    "Aimar Oroz": 0,
+    "Aimar Oroz": 5,
     "Moi Gómez": 0,
-    "Raúl Moro": 0,
+    "Raúl Moro": 1,
     "Budimir": 0,
     "Luiz Junior": 0,
     "Alex Freeman": 0,
@@ -174,14 +174,28 @@
     "Leandro Cabrera": "Espanyol"
   },
   "entrenadores": {
-    "Osasuna": 2,
-    "Villarreal": 2,
+    "Osasuna": 5,
+    "Villarreal": 0,
     "Sevilla": 5,
     "Racing": 0,
     "Valencia": 0,
     "Espanyol": 5
   },
   "desgloses": {
+    "aimar oroz": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      }
+    ],
+    "raul moro": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "vlachodimos": [
       {
         "concepto": "Minutos Jugados",
