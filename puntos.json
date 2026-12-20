@@ -1,8 +1,8 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 18:18:39",
+  "actualizado_en": "20/12 18:20:56",
   "jugadores": {
-    "Radu": 3,
+    "Radu": 4,
     "Javi Rueda": 4,
     "Javi Rodríguez": 2,
     "Starfelt": 2,
@@ -416,6 +416,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
