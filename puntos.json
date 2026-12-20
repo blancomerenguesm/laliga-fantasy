@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 21:04:43",
+  "actualizado_en": "20/12 21:06:46",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -85,7 +85,7 @@
     "Bellingham": 0,
     "Camavinga": 0,
     "Mbappé": 0,
-    "Diomande": 0,
+    "Diomande": 2,
     "Joan García": 9,
     "Kounde": 9,
     "Cubarsí": 9,
@@ -1929,6 +1929,18 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "diomande": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "joan garcia": [
