@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:41:00",
+  "actualizado_en": "20/12 22:42:48",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -67,7 +67,7 @@
     "Leo Román": 0,
     "Adriá Altimira": -2,
     "Lucas Noubi": 0,
-    "Loureiro": 0,
+    "Loureiro": 1,
     "Quagliata": 0,
     "Mella": -1,
     "Amatucci": 0,
@@ -86,8 +86,8 @@
     "Cucurella": 1,
     "Fede Valverde": 0,
     "Tchouaméni": 0,
-    "Arda Güler": 7,
-    "Bellingham": 1,
+    "Arda Güler": 8,
+    "Bellingham": 7,
     "Camavinga": -1,
     "Mbappé": 12,
     "Diomande": 4,
@@ -2169,6 +2169,11 @@
         "dazn": false
       },
       {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -2180,6 +2185,16 @@
       }
     ],
     "bellingham": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "1",
