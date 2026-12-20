@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 16:48:38",
+  "actualizado_en": "20/12 16:50:54",
   "jugadores": {
     "Radu": 0,
     "Javi Rueda": 1,
@@ -18,7 +18,7 @@
     "Cristian Romero": 0,
     "Hancko": 0,
     "Grimaldo": 0,
-    "Giuliano Simeone": 0,
+    "Giuliano Simeone": 1,
     "Kang-In Lee": 0,
     "Johnny Cardoso": 0,
     "Koke": 0,
@@ -403,6 +403,13 @@
     "oblak": [
       {
         "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "giuliano simeone": [
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
