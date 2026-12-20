@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:53:12",
+  "actualizado_en": "20/12 22:54:57",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -64,38 +64,38 @@
     "Abiel Osorio": 2,
     "Ezequiel Ponce": 0,
     "Josan": 2,
-    "Leo Román": 0,
-    "Adriá Altimira": -2,
-    "Lucas Noubi": 0,
-    "Loureiro": -1,
-    "Quagliata": 1,
-    "Mella": -1,
-    "Amatucci": 0,
-    "Villares": 0,
-    "Mario Soriano": 0,
-    "Aubameyang": -1,
-    "Nsongo": 0,
-    "Luismi Cruz": -1,
-    "Adama Traoré": 0,
+    "Leo Román": 2,
+    "Adriá Altimira": 0,
+    "Lucas Noubi": 2,
+    "Loureiro": 1,
+    "Quagliata": 3,
+    "Mella": 1,
+    "Amatucci": 2,
+    "Villares": 2,
+    "Mario Soriano": 2,
+    "Aubameyang": 1,
+    "Nsongo": 2,
+    "Luismi Cruz": 0,
+    "Adama Traoré": 1,
     "Marc Casadó": -1,
-    "Riki Rodríguez": 0,
-    "Yeremay": 0,
-    "Courtois": 2,
-    "Konaté": 4,
-    "Rüdiger": 1,
-    "Cucurella": 1,
-    "Fede Valverde": 1,
+    "Riki Rodríguez": 1,
+    "Yeremay": 1,
+    "Courtois": 8,
+    "Konaté": 9,
+    "Rüdiger": 6,
+    "Cucurella": 6,
+    "Fede Valverde": 5,
     "Tchouaméni": 0,
-    "Arda Güler": 8,
-    "Bellingham": 7,
-    "Camavinga": -1,
-    "Mbappé": 11,
+    "Arda Güler": 12,
+    "Bellingham": 11,
+    "Camavinga": 0,
+    "Mbappé": 14,
     "Diomande": 3,
-    "Bernardo Silva": 1,
-    "Vinícius Júnior": 0,
+    "Bernardo Silva": 2,
+    "Vinícius Júnior": 1,
     "Endrick": 0,
-    "Alexander-Arnold": 0,
-    "Dumfries": 0,
+    "Alexander-Arnold": 1,
+    "Dumfries": 1,
     "Joan García": 9,
     "Kounde": 9,
     "Cubarsí": 9,
@@ -1953,6 +1953,11 @@
     ],
     "leo roman": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Paradas",
         "puntos": "1",
         "dazn": false
@@ -1969,6 +1974,11 @@
       }
     ],
     "adria altimira": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
@@ -1992,6 +2002,11 @@
     ],
     "lucas noubi": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
@@ -2008,6 +2023,11 @@
       }
     ],
     "loureiro": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "2",
@@ -2035,6 +2055,11 @@
       }
     ],
     "quagliata": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "1",
@@ -2068,6 +2093,11 @@
     ],
     "mella": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -2079,6 +2109,11 @@
       }
     ],
     "amatucci": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
@@ -2092,6 +2127,11 @@
     ],
     "villares": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
@@ -2103,6 +2143,11 @@
       }
     ],
     "mario soriano": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "1",
@@ -2116,12 +2161,22 @@
     ],
     "aubameyang": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "nsongo": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
@@ -2135,8 +2190,20 @@
     ],
     "luismi cruz": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "adama traore": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -2147,10 +2214,34 @@
         "dazn": false
       }
     ],
+    "riki rodriguez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "yeremay": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "courtois": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Paradas",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -2161,7 +2252,17 @@
     ],
     "konate": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
         "puntos": "3",
         "dazn": false
       },
@@ -2173,26 +2274,61 @@
     ],
     "rudiger": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       }
     ],
     "cucurella": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       }
     ],
     "fede valverde": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       }
     ],
     "arda guler": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
@@ -2206,6 +2342,11 @@
       {
         "concepto": "Balones al área",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -2226,8 +2367,18 @@
     ],
     "bellingham": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -2243,12 +2394,22 @@
     ],
     "camavinga": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
     ],
     "mbappe": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "8",
@@ -2257,6 +2418,11 @@
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -2299,7 +2465,33 @@
     ],
     "bernardo silva": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "vinicius junior": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "alexander-arnold": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "dumfries": [
+      {
+        "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
       }
