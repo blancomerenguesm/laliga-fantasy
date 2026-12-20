@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 21:31:09",
+  "actualizado_en": "20/12 21:32:40",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -77,12 +77,12 @@
     "Nsongo": 1,
     "Courtois": 2,
     "Konaté": 0,
-    "Rüdiger": 0,
+    "Rüdiger": 1,
     "Cucurella": 0,
     "Fede Valverde": 0,
     "Tchouaméni": 0,
-    "Arda Güler": 0,
-    "Bellingham": 0,
+    "Arda Güler": 1,
+    "Bellingham": 1,
     "Camavinga": -1,
     "Mbappé": 5,
     "Diomande": 2,
@@ -1961,6 +1961,27 @@
       {
         "concepto": "Paradas",
         "puntos": "2",
+        "dazn": false
+      }
+    ],
+    "rudiger": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "arda guler": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "bellingham": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       }
     ],
