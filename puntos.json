@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 20:02:57",
+  "actualizado_en": "20/12 20:04:56",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -36,7 +36,7 @@
     "Jonny": 1,
     "Nahuel Tenaglia": -1,
     "Ville Koski": 1,
-    "Ángel Pérez": 0,
+    "Ángel Pérez": 4,
     "Pablo Ibáñez": 0,
     "Antonio Blanco": 1,
     "Denis Suárez": 0,
@@ -45,18 +45,18 @@
     "Lucas Boyé": 2,
     "Miguel Rodríguez": 0,
     "Aleñá": 0,
-    "Matías Dituro": 2,
-    "Buba Sangaré": 0,
+    "Matías Dituro": 0,
+    "Buba Sangaré": -2,
     "Víctor Chust": 3,
     "Bigas": 3,
-    "Roy Revivo": -1,
-    "Tete Morente": -1,
+    "Roy Revivo": -3,
+    "Tete Morente": -2,
     "Javi Morcillo": 0,
-    "Marc Aguado": 0,
-    "Germán Valera": 0,
-    "Martim Neto": 1,
+    "Marc Aguado": -1,
+    "Germán Valera": -1,
+    "Martim Neto": 0,
     "Fernando Niño": 0,
-    "Lomonaco": 1,
+    "Lomonaco": -1,
     "Diangana": 0,
     "Abiel Osorio": 0,
     "Joan García": 9,
@@ -101,7 +101,7 @@
     "Zaid Romero": 1,
     "Johan Mojica": -2,
     "Gudelj": 0,
-    "Mario Martín": -1,
+    "Mario Martín": 0,
     "Iván Azón": 0,
     "Satriano": 0,
     "Enes Ünal": 0,
@@ -116,7 +116,7 @@
     "Olasagasti": -1,
     "Ratkov": 0,
     "Iván Romero": 2,
-    "Brugui": 0,
+    "Brugui": -1,
     "Etta Eyong": 0,
     "Sergio Herrera": 4,
     "Rosier": 5,
@@ -1208,6 +1208,16 @@
     ],
     "angel perez": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones al área",
         "puntos": "1",
         "dazn": false
@@ -1298,6 +1308,11 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -1305,6 +1320,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "buba sangare": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -1327,14 +1349,43 @@
         "dazn": false
       }
     ],
-    "tete morente": [
+    "roy revivo": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
     ],
+    "tete morente": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "marc aguado": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "german valera": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -1348,6 +1399,11 @@
     ],
     "martim neto": [
       {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -1357,6 +1413,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -2075,6 +2136,11 @@
     ],
     "mario martin": [
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -2151,6 +2217,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "brugui": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
