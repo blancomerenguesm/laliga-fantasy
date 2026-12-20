@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 19:50:56",
+  "actualizado_en": "20/12 19:52:48",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -40,8 +40,8 @@
     "Pablo Ibáñez": 0,
     "Antonio Blanco": 1,
     "Denis Suárez": 0,
-    "Abde Rebbach": 1,
-    "Toni Martínez": 1,
+    "Abde Rebbach": 5,
+    "Toni Martínez": 6,
     "Lucas Boyé": 1,
     "Matías Dituro": 2,
     "Buba Sangaré": 0,
@@ -91,7 +91,7 @@
     "Ibai Aguirre": 0,
     "David Soria": 2,
     "Carvajal": 0,
-    "Andrés García": 2,
+    "Andrés García": 1,
     "Boselli": 0,
     "Djené": -1,
     "Zaid Romero": 1,
@@ -1208,6 +1208,16 @@
     ],
     "abde rebbach": [
       {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -1215,7 +1225,17 @@
     ],
     "toni martinez": [
       {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
@@ -1940,6 +1960,11 @@
       }
     ],
     "andres garcia": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Regates",
         "puntos": "2",
