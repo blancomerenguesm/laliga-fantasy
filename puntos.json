@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 16:22:40",
+  "actualizado_en": "20/12 16:26:45",
   "jugadores": {
     "Radu": 0,
     "Javi Rueda": 0,
@@ -9,7 +9,7 @@
     "Yoel Lago": 0,
     "Sergio Carreira": 0,
     "Hugo Álvarez": 0,
-    "Hugo Burcio": 0,
+    "Hugo Burcio": 1,
     "Ilaix Moriba": 0,
     "Ángel Arcos": 0,
     "Pablo Durán": 0,
@@ -386,6 +386,13 @@
     "Espanyol": 5
   },
   "desgloses": {
+    "hugo burcio": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "joan garcia": [
       {
         "concepto": "Minutos Jugados",
