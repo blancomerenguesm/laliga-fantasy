@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 21:18:40",
+  "actualizado_en": "20/12 21:21:07",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -68,14 +68,14 @@
     "Adriá Altimira": 0,
     "Lucas Noubi": 0,
     "Loureiro": 0,
-    "Quagliata": 0,
+    "Quagliata": 1,
     "Mella": 0,
     "Amatucci": 0,
     "Villares": 0,
     "Mario Soriano": 0,
     "Aubameyang": 0,
     "Nsongo": 0,
-    "Courtois": 0,
+    "Courtois": 1,
     "Konaté": 0,
     "Rüdiger": 0,
     "Cucurella": 0,
@@ -1929,6 +1929,20 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "quagliata": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "courtois": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "camavinga": [
