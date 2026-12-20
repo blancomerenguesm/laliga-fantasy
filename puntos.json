@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 18:41:00",
+  "actualizado_en": "20/12 18:42:50",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -43,7 +43,7 @@
     "Abde Rebbach": 0,
     "Toni Martínez": 0,
     "Lucas Boyé": 0,
-    "Matías Dituro": 0,
+    "Matías Dituro": 1,
     "Buba Sangaré": 0,
     "Víctor Chust": 0,
     "Bigas": 1,
@@ -1150,6 +1150,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "matias dituro": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "bigas": [
