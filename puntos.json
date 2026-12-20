@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 19:42:57",
+  "actualizado_en": "20/12 19:44:59",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -32,7 +32,7 @@
     "Marc Pubill": 2,
     "Jonathan David": 9,
     "Le Normand": 2,
-    "Adrián Rodríguez": 0,
+    "Adrián Rodríguez": 1,
     "Jonny": 1,
     "Nahuel Tenaglia": 1,
     "Ville Koski": 0,
@@ -43,7 +43,7 @@
     "Abde Rebbach": 1,
     "Toni Martínez": 1,
     "Lucas Boyé": 1,
-    "Matías Dituro": 2,
+    "Matías Dituro": 1,
     "Buba Sangaré": 0,
     "Víctor Chust": 1,
     "Bigas": 3,
@@ -52,7 +52,7 @@
     "Javi Morcillo": 0,
     "Marc Aguado": 0,
     "Germán Valera": 1,
-    "Martim Neto": 0,
+    "Martim Neto": 1,
     "Fernando Niño": 0,
     "Lomonaco": 0,
     "Joan García": 9,
@@ -102,7 +102,7 @@
     "Satriano": 0,
     "Ryan": 1,
     "Nacho Pérez": -2,
-    "Adrián de la Fuente": 1,
+    "Adrián de la Fuente": 2,
     "Aïssa Mandi": 0,
     "Marc Santos": 0,
     "Bardeli": 0,
@@ -1154,6 +1154,13 @@
         "dazn": true
       }
     ],
+    "adrian rodriguez": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "jonny": [
       {
         "concepto": "Despejes",
@@ -1213,6 +1220,11 @@
         "concepto": "Paradas",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "victor chust": [
@@ -1230,6 +1242,13 @@
       }
     ],
     "german valera": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "martim neto": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -1962,6 +1981,11 @@
       {
         "concepto": "Despejes",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
