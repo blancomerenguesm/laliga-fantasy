@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:14:44",
+  "actualizado_en": "20/12 22:16:43",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -65,10 +65,10 @@
     "Ezequiel Ponce": 0,
     "Josan": 2,
     "Leo Román": 1,
-    "Adriá Altimira": 0,
+    "Adriá Altimira": 1,
     "Lucas Noubi": 1,
     "Loureiro": 2,
-    "Quagliata": 1,
+    "Quagliata": 2,
     "Mella": -2,
     "Amatucci": 1,
     "Villares": 1,
@@ -86,7 +86,7 @@
     "Camavinga": -1,
     "Mbappé": 5,
     "Diomande": 2,
-    "Bernardo Silva": 0,
+    "Bernardo Silva": 1,
     "Joan García": 9,
     "Kounde": 9,
     "Cubarsí": 9,
@@ -1940,6 +1940,13 @@
         "dazn": false
       }
     ],
+    "adria altimira": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "lucas noubi": [
       {
         "concepto": "Despejes",
@@ -1960,6 +1967,11 @@
       }
     ],
     "quagliata": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Tiros a puerta",
         "puntos": "1",
@@ -2093,6 +2105,13 @@
       },
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "bernardo silva": [
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
