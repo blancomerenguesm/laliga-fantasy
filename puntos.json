@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 18:48:59",
+  "actualizado_en": "20/12 18:50:58",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -42,7 +42,7 @@
     "Denis Suárez": 0,
     "Abde Rebbach": 0,
     "Toni Martínez": 0,
-    "Lucas Boyé": 0,
+    "Lucas Boyé": 1,
     "Matías Dituro": 1,
     "Buba Sangaré": 0,
     "Víctor Chust": 0,
@@ -1150,6 +1150,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "lucas boye": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "matias dituro": [
