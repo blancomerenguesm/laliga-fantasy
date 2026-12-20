@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 21:36:39",
+  "actualizado_en": "20/12 21:38:44",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -68,7 +68,7 @@
     "Adriá Altimira": 0,
     "Lucas Noubi": 0,
     "Loureiro": 1,
-    "Quagliata": 2,
+    "Quagliata": 1,
     "Mella": -2,
     "Amatucci": 0,
     "Villares": 0,
@@ -1947,6 +1947,11 @@
       {
         "concepto": "Regates",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
