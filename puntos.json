@@ -1,9 +1,9 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 16:38:39",
+  "actualizado_en": "20/12 16:40:55",
   "jugadores": {
     "Radu": 0,
-    "Javi Rueda": 0,
+    "Javi Rueda": 1,
     "Javi Rodríguez": 0,
     "Starfelt": 0,
     "Yoel Lago": 0,
@@ -386,6 +386,13 @@
     "Espanyol": 5
   },
   "desgloses": {
+    "javi rueda": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "hugo burcio": [
       {
         "concepto": "Asistencias sin gol",
