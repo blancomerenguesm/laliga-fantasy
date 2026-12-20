@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 14:48:35",
+  "actualizado_en": "20/12 14:50:56",
   "jugadores": {
     "Joan García": 9,
     "Kounde": 9,
@@ -70,7 +70,7 @@
     "Juan Foyth": 2,
     "Emil Audero": 1,
     "Ratiu": 0,
-    "Sadick": -1,
+    "Sadick": 0,
     "Adrià Pedrosa": 0,
     "Jorge de Frutos": 0,
     "Isi Palazón": 0,
@@ -86,7 +86,7 @@
     "Oscar González": 0,
     "David Larrubia": 0,
     "Rafa Rodríguez": -1,
-    "Pablo Martínez": 1,
+    "Pablo Martínez": 2,
     "Joaquín Muñoz": 6,
     "Adrián Niño": 5,
     "Chupe": 0,
@@ -1651,6 +1651,11 @@
     ],
     "sadick": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
@@ -1697,6 +1702,11 @@
       }
     ],
     "pablo martinez": [
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Despejes",
         "puntos": "1",
