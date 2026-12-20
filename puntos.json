@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 14:06:41",
+  "actualizado_en": "20/12 14:08:37",
   "jugadores": {
     "Joan García": 9,
     "Kounde": 9,
@@ -87,7 +87,7 @@
     "David Larrubia": 0,
     "Rafa Rodríguez": 0,
     "Pablo Martínez": 0,
-    "Joaquín Muñoz": 0,
+    "Joaquín Muñoz": 4,
     "Adrián Niño": 0,
     "Chupe": 0,
     "Vlachodimos": 11,
@@ -1618,6 +1618,18 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "joaquin munoz": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "vlachodimos": [
