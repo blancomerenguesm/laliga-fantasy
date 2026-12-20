@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 21:24:44",
+  "actualizado_en": "20/12 21:26:48",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -68,14 +68,14 @@
     "Adriá Altimira": 0,
     "Lucas Noubi": 0,
     "Loureiro": 0,
-    "Quagliata": 1,
+    "Quagliata": 2,
     "Mella": -2,
     "Amatucci": 0,
     "Villares": 0,
     "Mario Soriano": 0,
     "Aubameyang": 0,
     "Nsongo": 1,
-    "Courtois": 1,
+    "Courtois": 2,
     "Konaté": 0,
     "Rüdiger": 0,
     "Cucurella": 0,
@@ -1933,7 +1933,12 @@
     ],
     "quagliata": [
       {
-        "concepto": "Balones al área",
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
         "puntos": "1",
         "dazn": false
       }
@@ -1955,7 +1960,7 @@
     "courtois": [
       {
         "concepto": "Paradas",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
