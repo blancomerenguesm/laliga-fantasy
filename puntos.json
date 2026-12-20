@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 16:50:54",
+  "actualizado_en": "20/12 16:54:40",
   "jugadores": {
     "Radu": 0,
     "Javi Rueda": 1,
@@ -15,11 +15,11 @@
     "Pablo Durán": 0,
     "Oblak": 1,
     "Marcos Llorente": 0,
-    "Cristian Romero": 0,
+    "Cristian Romero": 1,
     "Hancko": 0,
     "Grimaldo": 0,
     "Giuliano Simeone": 1,
-    "Kang-In Lee": 0,
+    "Kang-In Lee": 1,
     "Johnny Cardoso": 0,
     "Koke": 0,
     "Pablo Barrios": 0,
@@ -398,6 +398,16 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "oblak": [
@@ -407,7 +417,21 @@
         "dazn": false
       }
     ],
+    "cristian romero": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "giuliano simeone": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "kang-in lee": [
       {
         "concepto": "Regates",
         "puntos": "1",
