@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 18:16:37",
+  "actualizado_en": "20/12 18:18:39",
   "jugadores": {
     "Radu": 3,
     "Javi Rueda": 4,
@@ -12,7 +12,7 @@
     "Hugo Burcio": 4,
     "Ilaix Moriba": 2,
     "Ángel Arcos": 0,
-    "Pablo Durán": 2,
+    "Pablo Durán": 3,
     "Marcos Alonso": 4,
     "Antañón": 3,
     "Ferran Jutglà": 2,
@@ -584,6 +584,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       },
       {
