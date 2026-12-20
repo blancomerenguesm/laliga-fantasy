@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 19:12:51",
+  "actualizado_en": "20/12 19:14:42",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -51,9 +51,10 @@
     "Tete Morente": 0,
     "Javi Morcillo": 0,
     "Marc Aguado": 0,
-    "Germán Valera": 0,
+    "Germán Valera": 1,
     "Martim Neto": 0,
     "Fernando Niño": 0,
+    "Lomonaco": 0,
     "Joan García": 9,
     "Kounde": 9,
     "Cubarsí": 9,
@@ -93,7 +94,7 @@
     "Andrés García": 1,
     "Boselli": 0,
     "Djené": 0,
-    "Zaid Romero": 0,
+    "Zaid Romero": 1,
     "Johan Mojica": -2,
     "Gudelj": 0,
     "Mario Martín": 0,
@@ -101,14 +102,14 @@
     "Satriano": 0,
     "Ryan": 1,
     "Nacho Pérez": -1,
-    "Adrián de la Fuente": 0,
+    "Adrián de la Fuente": 1,
     "Aïssa Mandi": 0,
     "Marc Santos": 0,
     "Bardeli": 0,
     "Hugo Sotelo": 0,
     "Olasagasti": 0,
     "Ratkov": 0,
-    "Iván Romero": 1,
+    "Iván Romero": 2,
     "Brugui": 0,
     "Sergio Herrera": 4,
     "Rosier": 5,
@@ -291,6 +292,7 @@
     "Germán Valera": "Elche",
     "Martim Neto": "Elche",
     "Fernando Niño": "Elche",
+    "Lomonaco": "Elche",
     "Joan García": "Barcelona",
     "Kounde": "Barcelona",
     "Cubarsí": "Barcelona",
@@ -1201,6 +1203,13 @@
         "dazn": false
       }
     ],
+    "german valera": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "joan garcia": [
       {
         "concepto": "Minutos Jugados",
@@ -1866,6 +1875,13 @@
         "dazn": false
       }
     ],
+    "zaid romero": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "johan mojica": [
       {
         "concepto": "Tarjetas amarillas",
@@ -1895,7 +1911,7 @@
     "adrian de la fuente": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -1907,6 +1923,11 @@
     "ivan romero": [
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
