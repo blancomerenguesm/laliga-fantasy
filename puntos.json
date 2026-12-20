@@ -1,16 +1,16 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 16:56:51",
+  "actualizado_en": "20/12 17:01:15",
   "jugadores": {
-    "Radu": 0,
+    "Radu": 1,
     "Javi Rueda": 1,
-    "Javi Rodríguez": 0,
+    "Javi Rodríguez": 1,
     "Starfelt": 0,
     "Yoel Lago": 0,
     "Sergio Carreira": 0,
     "Hugo Álvarez": 0,
     "Hugo Burcio": 1,
-    "Ilaix Moriba": 0,
+    "Ilaix Moriba": -1,
     "Ángel Arcos": 0,
     "Pablo Durán": 0,
     "Oblak": 1,
@@ -23,7 +23,7 @@
     "Johnny Cardoso": 0,
     "Koke": 0,
     "Pablo Barrios": 0,
-    "Arnau Ortiz": 0,
+    "Arnau Ortiz": 1,
     "Joan García": 9,
     "Kounde": 9,
     "Cubarsí": 9,
@@ -386,7 +386,21 @@
     "Espanyol": 5
   },
   "desgloses": {
+    "radu": [
+      {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "javi rueda": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "javi rodriguez": [
       {
         "concepto": "Despejes",
         "puntos": "1",
@@ -404,6 +418,13 @@
         "puntos": "1",
         "dazn": false
       },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "ilaix moriba": [
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -434,6 +455,13 @@
     "kang-in lee": [
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "arnau ortiz": [
+      {
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
