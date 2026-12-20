@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:46:47",
+  "actualizado_en": "20/12 22:48:43",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -93,6 +93,9 @@
     "Diomande": 3,
     "Bernardo Silva": 1,
     "Vinícius Júnior": 0,
+    "Endrick": 0,
+    "Alexander-Arnold": 0,
+    "Dumfries": 0,
     "Joan García": 9,
     "Kounde": 9,
     "Cubarsí": 9,
@@ -376,6 +379,9 @@
     "Diomande": "Real Madrid",
     "Bernardo Silva": "Real Madrid",
     "Vinícius Júnior": "Real Madrid",
+    "Endrick": "Real Madrid",
+    "Alexander-Arnold": "Real Madrid",
+    "Dumfries": "Real Madrid",
     "Joan García": "Barcelona",
     "Kounde": "Barcelona",
     "Cubarsí": "Barcelona",
@@ -1970,7 +1976,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -1999,7 +2005,7 @@
     "loureiro": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -2008,8 +2014,18 @@
         "dazn": false
       },
       {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -2251,6 +2267,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
