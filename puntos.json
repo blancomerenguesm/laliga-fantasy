@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 17:12:58",
+  "actualizado_en": "20/12 17:14:42",
   "jugadores": {
     "Radu": 1,
     "Javi Rueda": 1,
@@ -15,7 +15,7 @@
     "Pablo Durán": 0,
     "Oblak": 1,
     "Marcos Llorente": 6,
-    "Cristian Romero": 4,
+    "Cristian Romero": 5,
     "Hancko": -1,
     "Grimaldo": 0,
     "Giuliano Simeone": 1,
@@ -456,6 +456,11 @@
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       },
       {
