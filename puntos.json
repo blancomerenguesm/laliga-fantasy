@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:12:42",
+  "actualizado_en": "20/12 22:14:44",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -67,15 +67,15 @@
     "Leo Román": 1,
     "Adriá Altimira": 0,
     "Lucas Noubi": 1,
-    "Loureiro": 1,
+    "Loureiro": 2,
     "Quagliata": 1,
     "Mella": -2,
     "Amatucci": 1,
     "Villares": 1,
-    "Mario Soriano": 0,
+    "Mario Soriano": 1,
     "Aubameyang": 0,
     "Nsongo": 1,
-    "Courtois": 2,
+    "Courtois": 3,
     "Konaté": 2,
     "Rüdiger": 1,
     "Cucurella": 0,
@@ -1952,6 +1952,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "quagliata": [
@@ -1992,6 +1997,13 @@
         "dazn": false
       }
     ],
+    "mario soriano": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "nsongo": [
       {
         "concepto": "Tiros a puerta",
@@ -2002,7 +2014,7 @@
     "courtois": [
       {
         "concepto": "Paradas",
-        "puntos": "2",
+        "puntos": "3",
         "dazn": false
       }
     ],
