@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 19:02:50",
+  "actualizado_en": "20/12 19:04:50",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -45,7 +45,7 @@
     "Lucas Boyé": 1,
     "Matías Dituro": 2,
     "Buba Sangaré": 0,
-    "Víctor Chust": 0,
+    "Víctor Chust": 1,
     "Bigas": 1,
     "Roy Revivo": 0,
     "Tete Morente": 0,
@@ -88,13 +88,13 @@
     "Dani Díaz": 0,
     "Jon Aramburu": 2,
     "Ibai Aguirre": 0,
-    "David Soria": 0,
+    "David Soria": 1,
     "Carvajal": -1,
-    "Andrés García": 0,
+    "Andrés García": 2,
     "Boselli": 0,
     "Djené": 0,
     "Zaid Romero": 0,
-    "Johan Mojica": -1,
+    "Johan Mojica": -2,
     "Gudelj": 0,
     "Mario Martín": 0,
     "Iván Azón": 0,
@@ -1173,6 +1173,13 @@
         "dazn": false
       }
     ],
+    "victor chust": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "bigas": [
       {
         "concepto": "Despejes",
@@ -1814,6 +1821,13 @@
         "dazn": true
       }
     ],
+    "david soria": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "carvajal": [
       {
         "concepto": "Tarjetas amarillas",
@@ -1821,9 +1835,26 @@
         "dazn": false
       }
     ],
+    "andres garcia": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "johan mojica": [
       {
         "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
       }
