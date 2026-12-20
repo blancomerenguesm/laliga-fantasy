@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 19:47:04",
+  "actualizado_en": "20/12 19:48:41",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -54,7 +54,7 @@
     "Germán Valera": 1,
     "Martim Neto": 1,
     "Fernando Niño": 0,
-    "Lomonaco": 0,
+    "Lomonaco": 1,
     "Joan García": 9,
     "Kounde": 9,
     "Cubarsí": 9,
@@ -104,10 +104,10 @@
     "Nacho Pérez": -2,
     "Adrián de la Fuente": 2,
     "Aïssa Mandi": 0,
-    "Marc Santos": 0,
+    "Marc Santos": -1,
     "Bardeli": 0,
     "Hugo Sotelo": 0,
-    "Olasagasti": 0,
+    "Olasagasti": -1,
     "Ratkov": 0,
     "Iván Romero": 3,
     "Brugui": 0,
@@ -480,8 +480,8 @@
   "entrenadores": {
     "Celta": 0,
     "Atleti": 5,
-    "Alavés": 2,
-    "Elche": 2,
+    "Alavés": 5,
+    "Elche": 0,
     "Barcelona": 5,
     "Real Sociedad": 0,
     "Getafe": 2,
@@ -1279,6 +1279,13 @@
         "dazn": false
       }
     ],
+    "lomonaco": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "joan garcia": [
       {
         "concepto": "Minutos Jugados",
@@ -2012,6 +2019,20 @@
         "puntos": "1",
         "dazn": false
       },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "marc santos": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "olasagasti": [
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
