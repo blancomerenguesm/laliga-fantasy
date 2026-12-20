@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 18:20:56",
+  "actualizado_en": "20/12 18:22:40",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -25,7 +25,7 @@
     "Grimaldo": 7,
     "Giuliano Simeone": 6,
     "Kang-In Lee": 6,
-    "Johnny Cardoso": 6,
+    "Johnny Cardoso": 5,
     "Koke": 9,
     "Pablo Barrios": 9,
     "Arnau Ortiz": 6,
@@ -919,7 +919,7 @@
       },
       {
         "concepto": "Puntos DAZN",
-        "puntos": "2",
+        "puntos": "1",
         "dazn": true
       }
     ],
