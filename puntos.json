@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:42:48",
+  "actualizado_en": "20/12 22:44:47",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -84,7 +84,7 @@
     "Konaté": 4,
     "Rüdiger": 1,
     "Cucurella": 1,
-    "Fede Valverde": 0,
+    "Fede Valverde": 1,
     "Tchouaméni": 0,
     "Arda Güler": 8,
     "Bellingham": 7,
@@ -2146,6 +2146,13 @@
       }
     ],
     "cucurella": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "fede valverde": [
       {
         "concepto": "Despejes",
         "puntos": "1",
