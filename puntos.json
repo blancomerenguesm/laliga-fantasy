@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 20:27:01",
+  "actualizado_en": "20/12 20:31:38",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -32,16 +32,16 @@
     "Marc Pubill": 2,
     "Jonathan David": 9,
     "Le Normand": 2,
-    "Adrián Rodríguez": 2,
-    "Jonny": 0,
-    "Nahuel Tenaglia": -1,
+    "Adrián Rodríguez": 8,
+    "Jonny": 5,
+    "Nahuel Tenaglia": 4,
     "Ville Koski": 7,
-    "Ángel Pérez": 4,
+    "Ángel Pérez": 8,
     "Pablo Ibáñez": 4,
     "Antonio Blanco": 6,
     "Denis Suárez": 4,
     "Abde Rebbach": 7,
-    "Toni Martínez": 5,
+    "Toni Martínez": 8,
     "Lucas Boyé": 9,
     "Miguel Rodríguez": 1,
     "Aleñá": 1,
@@ -49,7 +49,7 @@
     "Oláiz": 1,
     "Mariano Díaz": 1,
     "Matías Dituro": 3,
-    "Buba Sangaré": -3,
+    "Buba Sangaré": -1,
     "Víctor Chust": 2,
     "Bigas": 4,
     "Roy Revivo": -2,
@@ -58,7 +58,7 @@
     "Marc Aguado": 1,
     "Germán Valera": 1,
     "Martim Neto": 2,
-    "Fernando Niño": 0,
+    "Fernando Niño": 2,
     "Lomonaco": 0,
     "Diangana": 1,
     "Abiel Osorio": 1,
@@ -100,7 +100,7 @@
     "Ibai Aguirre": 0,
     "David Soria": 2,
     "Carvajal": 0,
-    "Andrés García": 0,
+    "Andrés García": -1,
     "Boselli": 0,
     "Djené": 0,
     "Zaid Romero": 1,
@@ -1188,8 +1188,18 @@
     ],
     "adrian rodriguez": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Paradas",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -1205,8 +1215,18 @@
     ],
     "jonny": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
         "dazn": false
       },
       {
@@ -1216,6 +1236,16 @@
       }
     ],
     "nahuel tenaglia": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
@@ -1256,6 +1286,11 @@
     ],
     "angel perez": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias de gol",
         "puntos": "3",
         "dazn": false
@@ -1268,6 +1303,11 @@
       {
         "concepto": "Balones al área",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -1376,12 +1416,22 @@
     ],
     "toni martinez": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Goles",
         "puntos": "4",
         "dazn": false
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
         "puntos": "1",
         "dazn": false
       },
@@ -1486,6 +1536,11 @@
       }
     ],
     "buba sangare": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
@@ -1625,6 +1680,13 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "fernando nino": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -2359,7 +2421,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-2",
+        "puntos": "-3",
         "dazn": false
       }
     ],
