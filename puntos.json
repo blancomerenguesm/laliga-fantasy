@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 21:49:02",
+  "actualizado_en": "20/12 21:52:51",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -71,7 +71,7 @@
     "Quagliata": 1,
     "Mella": -2,
     "Amatucci": 0,
-    "Villares": 0,
+    "Villares": 1,
     "Mario Soriano": 0,
     "Aubameyang": 0,
     "Nsongo": 1,
@@ -81,7 +81,7 @@
     "Cucurella": 0,
     "Fede Valverde": 0,
     "Tchouaméni": 0,
-    "Arda Güler": 2,
+    "Arda Güler": 3,
     "Bellingham": 1,
     "Camavinga": 0,
     "Mbappé": 5,
@@ -1976,6 +1976,13 @@
         "dazn": false
       }
     ],
+    "villares": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "nsongo": [
       {
         "concepto": "Tiros a puerta",
@@ -2012,6 +2019,11 @@
       },
       {
         "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
