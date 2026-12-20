@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 18:04:46",
+  "actualizado_en": "20/12 18:06:56",
   "jugadores": {
     "Radu": 1,
     "Javi Rueda": 0,
@@ -150,10 +150,10 @@
     "Pedro Felipe": -3,
     "Facu González": -1,
     "Belocian": -1,
-    "André Almeida": 1,
     "Canales": 0,
     "Íñigo Vicente": 0,
     "Iván Martín": 0,
+    "André Almeida": 1,
     "Iker Luque": 1,
     "Zabiri": 3,
     "Aarón Martín": -1,
@@ -167,8 +167,8 @@
     "Copete": 0,
     "Gayà": 2,
     "Luis Rioja": 0,
-    "Javier Guerra": 3,
     "Guido Rodríguez": 2,
+    "Javier Guerra": 3,
     "Ugrinic": 5,
     "Umar Sadiq": 1,
     "Danjuma": 2,
@@ -180,13 +180,13 @@
     "Fortuño": 13,
     "Omar El Hilali": 8,
     "Riedel": 7,
+    "Roger Hinojo": 8,
     "Drkusic": 6,
     "Hartman": 10,
-    "Roger Hinojo": 8,
-    "Javier Hernández": 8,
     "Edu Expósito": 10,
-    "Pol Lozano": 7,
     "Bryan Zaragoza": 14,
+    "Pol Lozano": 7,
+    "Javier Hernández": 8,
     "Roberto Fernández": 11,
     "González de Zárate": 1,
     "Alejandro Santiago": 2,
@@ -343,10 +343,10 @@
     "Pedro Felipe": "Racing",
     "Facu González": "Racing",
     "Belocian": "Racing",
-    "André Almeida": "Racing",
     "Canales": "Racing",
     "Íñigo Vicente": "Racing",
     "Iván Martín": "Racing",
+    "André Almeida": "Racing",
     "Iker Luque": "Racing",
     "Zabiri": "Racing",
     "Aarón Martín": "Racing",
@@ -360,8 +360,8 @@
     "Copete": "Valencia",
     "Gayà": "Valencia",
     "Luis Rioja": "Valencia",
-    "Javier Guerra": "Valencia",
     "Guido Rodríguez": "Valencia",
+    "Javier Guerra": "Valencia",
     "Ugrinic": "Valencia",
     "Umar Sadiq": "Valencia",
     "Danjuma": "Valencia",
@@ -373,13 +373,13 @@
     "Fortuño": "Espanyol",
     "Omar El Hilali": "Espanyol",
     "Riedel": "Espanyol",
+    "Roger Hinojo": "Espanyol",
     "Drkusic": "Espanyol",
     "Hartman": "Espanyol",
-    "Roger Hinojo": "Espanyol",
-    "Javier Hernández": "Espanyol",
     "Edu Expósito": "Espanyol",
-    "Pol Lozano": "Espanyol",
     "Bryan Zaragoza": "Espanyol",
+    "Pol Lozano": "Espanyol",
+    "Javier Hernández": "Espanyol",
     "Roberto Fernández": "Espanyol",
     "González de Zárate": "Espanyol",
     "Alejandro Santiago": "Espanyol",
@@ -3092,33 +3092,6 @@
         "dazn": false
       }
     ],
-    "andre almeida": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
     "canales": [
       {
         "concepto": "Minutos Jugados",
@@ -3177,6 +3150,33 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "andre almeida": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -3471,6 +3471,33 @@
         "dazn": false
       }
     ],
+    "guido rodriguez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
     "javier guerra": [
       {
         "concepto": "Minutos Jugados",
@@ -3510,33 +3537,6 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "2",
-        "dazn": true
-      }
-    ],
-    "guido rodriguez": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
         "dazn": true
       }
     ],
@@ -3767,6 +3767,33 @@
         "dazn": true
       }
     ],
+    "roger hinojo": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
+      }
+    ],
     "drkusic": [
       {
         "concepto": "Minutos Jugados",
@@ -3826,65 +3853,6 @@
         "dazn": true
       }
     ],
-    "roger hinojo": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "3",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "3",
-        "dazn": true
-      }
-    ],
-    "javier hernandez": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Regates",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "3",
-        "dazn": true
-      }
-    ],
     "edu exposito": [
       {
         "concepto": "Minutos Jugados",
@@ -3919,33 +3887,6 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "4",
-        "dazn": true
-      }
-    ],
-    "pol lozano": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Posesiones perdidas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "2",
         "dazn": true
       }
     ],
@@ -3988,6 +3929,65 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "4",
+        "dazn": true
+      }
+    ],
+    "pol lozano": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
+    "javier hernandez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
         "dazn": true
       }
     ],
