@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 21:44:37",
+  "actualizado_en": "20/12 21:46:41",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -83,7 +83,7 @@
     "Tchouaméni": 0,
     "Arda Güler": 0,
     "Bellingham": 1,
-    "Camavinga": -1,
+    "Camavinga": 0,
     "Mbappé": 5,
     "Diomande": 2,
     "Joan García": 9,
@@ -2020,6 +2020,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
