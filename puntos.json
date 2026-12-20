@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 20:21:00",
+  "actualizado_en": "20/12 20:22:51",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -52,7 +52,7 @@
     "Buba Sangaré": -2,
     "Víctor Chust": 0,
     "Bigas": 3,
-    "Roy Revivo": -3,
+    "Roy Revivo": -4,
     "Tete Morente": -2,
     "Javi Morcillo": 0,
     "Marc Aguado": -1,
@@ -115,7 +115,7 @@
     "Ryan": 2,
     "Nacho Pérez": -2,
     "Adrián de la Fuente": 1,
-    "Aïssa Mandi": 1,
+    "Aïssa Mandi": 0,
     "Marc Santos": 0,
     "Bardeli": 0,
     "Hugo Sotelo": 1,
@@ -514,8 +514,8 @@
     "Elche": 0,
     "Barcelona": 5,
     "Real Sociedad": 0,
-    "Getafe": 2,
-    "Levante": 2,
+    "Getafe": 5,
+    "Levante": 0,
     "Osasuna": 0,
     "Villarreal": 5,
     "Rayo": 5,
@@ -1408,7 +1408,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -2255,13 +2255,6 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
-        "dazn": false
-      }
-    ],
-    "aissa mandi": [
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
         "dazn": false
       }
     ],
