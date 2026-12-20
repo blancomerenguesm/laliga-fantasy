@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 18:34:41",
+  "actualizado_en": "20/12 18:36:54",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -94,14 +94,14 @@
     "Boselli": 0,
     "Djené": 0,
     "Zaid Romero": 0,
-    "Johan Mojica": 0,
+    "Johan Mojica": -1,
     "Gudelj": 0,
     "Mario Martín": 0,
     "Iván Azón": 0,
     "Satriano": 0,
     "Ryan": 0,
     "Nacho Pérez": 0,
-    "Adrián de la Fuente": 0,
+    "Adrián de la Fuente": 1,
     "Aïssa Mandi": 0,
     "Marc Santos": 0,
     "Bardeli": 0,
@@ -1784,6 +1784,20 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "johan mojica": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "adrian de la fuente": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "sergio herrera": [
