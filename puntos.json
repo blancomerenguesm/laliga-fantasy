@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:54:57",
+  "actualizado_en": "20/12 22:56:41",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -77,7 +77,7 @@
     "Nsongo": 2,
     "Luismi Cruz": 0,
     "Adama Traoré": 1,
-    "Marc Casadó": -1,
+    "Marc Casadó": 0,
     "Riki Rodríguez": 1,
     "Yeremay": 1,
     "Courtois": 8,
@@ -85,15 +85,15 @@
     "Rüdiger": 6,
     "Cucurella": 6,
     "Fede Valverde": 5,
-    "Tchouaméni": 0,
+    "Tchouaméni": 4,
     "Arda Güler": 12,
     "Bellingham": 11,
     "Camavinga": 0,
     "Mbappé": 14,
-    "Diomande": 3,
+    "Diomande": 6,
     "Bernardo Silva": 2,
     "Vinícius Júnior": 1,
-    "Endrick": 0,
+    "Endrick": 1,
     "Alexander-Arnold": 1,
     "Dumfries": 1,
     "Joan García": 9,
@@ -2209,6 +2209,11 @@
     ],
     "marc casado": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
@@ -2315,6 +2320,18 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "2",
+        "dazn": false
+      }
+    ],
+    "tchouameni": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -2443,7 +2460,17 @@
     ],
     "diomande": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
         "puntos": "1",
         "dazn": false
       },
@@ -2476,6 +2503,13 @@
       }
     ],
     "vinicius junior": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "endrick": [
       {
         "concepto": "Minutos Jugados",
         "puntos": "1",
