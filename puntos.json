@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 14:08:37",
+  "actualizado_en": "20/12 14:11:14",
   "jugadores": {
     "Joan García": 9,
     "Kounde": 9,
@@ -88,7 +88,7 @@
     "Rafa Rodríguez": 0,
     "Pablo Martínez": 0,
     "Joaquín Muñoz": 4,
-    "Adrián Niño": 0,
+    "Adrián Niño": 4,
     "Chupe": 0,
     "Vlachodimos": 11,
     "Juan Iglesias": 9,
@@ -1629,6 +1629,13 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "adrian nino": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
         "dazn": false
       }
     ],
