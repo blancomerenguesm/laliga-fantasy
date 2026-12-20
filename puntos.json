@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 18:38:42",
+  "actualizado_en": "20/12 18:41:00",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -46,7 +46,7 @@
     "Matías Dituro": 0,
     "Buba Sangaré": 0,
     "Víctor Chust": 0,
-    "Bigas": 0,
+    "Bigas": 1,
     "Roy Revivo": 0,
     "Tete Morente": 0,
     "Javi Morcillo": 0,
@@ -1150,6 +1150,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "bigas": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "joan garcia": [
