@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:06:39",
+  "actualizado_en": "20/12 22:08:44",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -76,7 +76,7 @@
     "Aubameyang": 0,
     "Nsongo": 1,
     "Courtois": 2,
-    "Konaté": 1,
+    "Konaté": 2,
     "Rüdiger": 1,
     "Cucurella": 0,
     "Fede Valverde": 0,
@@ -2009,6 +2009,11 @@
     "konate": [
       {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
