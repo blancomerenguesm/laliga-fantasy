@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:51:03",
+  "actualizado_en": "20/12 22:53:12",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -65,10 +65,10 @@
     "Ezequiel Ponce": 0,
     "Josan": 2,
     "Leo Román": 0,
-    "Adriá Altimira": -1,
+    "Adriá Altimira": -2,
     "Lucas Noubi": 0,
     "Loureiro": -1,
-    "Quagliata": 0,
+    "Quagliata": 1,
     "Mella": -1,
     "Amatucci": 0,
     "Villares": 0,
@@ -1975,6 +1975,11 @@
         "dazn": false
       },
       {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "2",
         "dazn": false
@@ -2047,6 +2052,11 @@
       },
       {
         "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       },
