@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 14:32:36",
+  "actualizado_en": "20/12 14:34:56",
   "jugadores": {
     "Joan García": 9,
     "Kounde": 9,
@@ -69,7 +69,7 @@
     "Nizar": 3,
     "Juan Foyth": 2,
     "Emil Audero": 0,
-    "Ratiu": -1,
+    "Ratiu": -2,
     "Sadick": 0,
     "Adrià Pedrosa": 0,
     "Jorge de Frutos": 0,
@@ -1621,6 +1621,11 @@
       }
     ],
     "ratiu": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
