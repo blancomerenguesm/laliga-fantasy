@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 17:02:40",
+  "actualizado_en": "20/12 17:04:44",
   "jugadores": {
     "Radu": 1,
     "Javi Rueda": 1,
@@ -372,8 +372,8 @@
     "Leandro Cabrera": "Espanyol"
   },
   "entrenadores": {
-    "Celta": 2,
-    "Atleti": 2,
+    "Celta": 0,
+    "Atleti": 5,
     "Barcelona": 5,
     "Real Sociedad": 0,
     "Osasuna": 0,
