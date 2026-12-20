@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 20:08:51",
+  "actualizado_en": "20/12 20:11:00",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -33,18 +33,20 @@
     "Jonathan David": 9,
     "Le Normand": 2,
     "Adrián Rodríguez": 1,
-    "Jonny": 1,
+    "Jonny": 0,
     "Nahuel Tenaglia": -1,
     "Ville Koski": 2,
     "Ángel Pérez": 4,
     "Pablo Ibáñez": 0,
     "Antonio Blanco": 1,
     "Denis Suárez": 0,
-    "Abde Rebbach": 4,
+    "Abde Rebbach": 3,
     "Toni Martínez": 5,
     "Lucas Boyé": 6,
     "Miguel Rodríguez": 0,
     "Aleñá": 0,
+    "Benavidez": 0,
+    "Oláiz": 0,
     "Matías Dituro": 0,
     "Buba Sangaré": -2,
     "Víctor Chust": 1,
@@ -101,13 +103,14 @@
     "Boselli": -1,
     "Djené": 0,
     "Zaid Romero": 1,
-    "Johan Mojica": -2,
+    "Johan Mojica": -1,
     "Gudelj": 0,
     "Mario Martín": 0,
     "Iván Azón": 0,
     "Satriano": 0,
     "Enes Ünal": 0,
     "Ramón Terrats": 0,
+    "Francho Serrano": 0,
     "Ryan": 2,
     "Nacho Pérez": -2,
     "Adrián de la Fuente": 1,
@@ -294,6 +297,8 @@
     "Lucas Boyé": "Alavés",
     "Miguel Rodríguez": "Alavés",
     "Aleñá": "Alavés",
+    "Benavidez": "Alavés",
+    "Oláiz": "Alavés",
     "Matías Dituro": "Elche",
     "Buba Sangaré": "Elche",
     "Víctor Chust": "Elche",
@@ -357,6 +362,7 @@
     "Satriano": "Getafe",
     "Enes Ünal": "Getafe",
     "Ramón Terrats": "Getafe",
+    "Francho Serrano": "Getafe",
     "Ryan": "Levante",
     "Nacho Pérez": "Levante",
     "Adrián de la Fuente": "Levante",
@@ -1188,6 +1194,11 @@
         "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "nahuel tenaglia": [
@@ -1277,6 +1288,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -2164,6 +2180,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
