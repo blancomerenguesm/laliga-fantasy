@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 21:21:07",
+  "actualizado_en": "20/12 21:23:00",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -69,12 +69,12 @@
     "Lucas Noubi": 0,
     "Loureiro": 0,
     "Quagliata": 1,
-    "Mella": 0,
+    "Mella": -2,
     "Amatucci": 0,
     "Villares": 0,
     "Mario Soriano": 0,
     "Aubameyang": 0,
-    "Nsongo": 0,
+    "Nsongo": 1,
     "Courtois": 1,
     "Konaté": 0,
     "Rüdiger": 0,
@@ -558,8 +558,8 @@
     "Atleti": 5,
     "Alavés": 5,
     "Elche": 0,
-    "Deportivo": 2,
-    "Real Madrid": 2,
+    "Deportivo": 0,
+    "Real Madrid": 5,
     "Barcelona": 5,
     "Real Sociedad": 0,
     "Getafe": 5,
@@ -1934,6 +1934,20 @@
     "quagliata": [
       {
         "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "mella": [
+      {
+        "concepto": "Penaltis cometidos",
+        "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "nsongo": [
+      {
+        "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
       }
