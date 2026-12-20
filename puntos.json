@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 21:32:40",
+  "actualizado_en": "20/12 21:34:36",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -67,7 +67,7 @@
     "Leo Román": 0,
     "Adriá Altimira": 0,
     "Lucas Noubi": 0,
-    "Loureiro": 0,
+    "Loureiro": 1,
     "Quagliata": 2,
     "Mella": -2,
     "Amatucci": 0,
@@ -1929,6 +1929,13 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "loureiro": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "quagliata": [
