@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 20:14:52",
+  "actualizado_en": "20/12 20:16:48",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -32,7 +32,7 @@
     "Marc Pubill": 2,
     "Jonathan David": 9,
     "Le Normand": 2,
-    "Adrián Rodríguez": 1,
+    "Adrián Rodríguez": 2,
     "Jonny": 0,
     "Nahuel Tenaglia": -1,
     "Ville Koski": 2,
@@ -50,7 +50,7 @@
     "Mariano Díaz": 0,
     "Matías Dituro": 0,
     "Buba Sangaré": -2,
-    "Víctor Chust": 1,
+    "Víctor Chust": 0,
     "Bigas": 3,
     "Roy Revivo": -3,
     "Tete Morente": -2,
@@ -101,7 +101,7 @@
     "David Soria": 2,
     "Carvajal": 0,
     "Andrés García": 0,
-    "Boselli": -1,
+    "Boselli": 0,
     "Djené": 0,
     "Zaid Romero": 1,
     "Johan Mojica": -1,
@@ -119,7 +119,7 @@
     "Marc Santos": 0,
     "Bardeli": 0,
     "Hugo Sotelo": 1,
-    "Olasagasti": -1,
+    "Olasagasti": 0,
     "Ratkov": 0,
     "Iván Romero": 3,
     "Brugui": -1,
@@ -1186,6 +1186,11 @@
     ],
     "adrian rodriguez": [
       {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -1380,6 +1385,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -2149,6 +2159,11 @@
     ],
     "boselli": [
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
@@ -2263,6 +2278,11 @@
       }
     ],
     "olasagasti": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
