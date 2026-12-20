@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 13:42:33",
+  "actualizado_en": "20/12 13:44:35",
   "jugadores": {
     "Joan García": 9,
     "Kounde": 9,
@@ -41,10 +41,10 @@
     "Boyomo": -3,
     "Catena": 3,
     "Diego Rico": 2,
+    "Moi Gómez": 1,
     "Rubén García": 5,
     "Jon Moncayola": -1,
     "Aimar Oroz": 7,
-    "Moi Gómez": 1,
     "Raúl Moro": 3,
     "Budimir": 0,
     "Herrando": 2,
@@ -171,10 +171,10 @@
     "Boyomo": "Osasuna",
     "Catena": "Osasuna",
     "Diego Rico": "Osasuna",
+    "Moi Gómez": "Osasuna",
     "Rubén García": "Osasuna",
     "Jon Moncayola": "Osasuna",
     "Aimar Oroz": "Osasuna",
-    "Moi Gómez": "Osasuna",
     "Raúl Moro": "Osasuna",
     "Budimir": "Osasuna",
     "Herrando": "Osasuna",
@@ -1061,6 +1061,23 @@
         "dazn": true
       }
     ],
+    "moi gomez": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
     "ruben garcia": [
       {
         "concepto": "Minutos Jugados",
@@ -1139,23 +1156,6 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "2",
-        "dazn": true
-      }
-    ],
-    "moi gomez": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
         "dazn": true
       }
     ],
