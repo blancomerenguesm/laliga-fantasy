@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 19:16:44",
+  "actualizado_en": "20/12 19:18:44",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -34,20 +34,20 @@
     "Le Normand": 2,
     "Adrián Rodríguez": 0,
     "Jonny": 0,
-    "Nahuel Tenaglia": 0,
+    "Nahuel Tenaglia": 1,
     "Ville Koski": 0,
     "Ángel Pérez": 1,
     "Pablo Ibáñez": 0,
     "Antonio Blanco": 1,
     "Denis Suárez": 0,
-    "Abde Rebbach": 0,
+    "Abde Rebbach": 1,
     "Toni Martínez": 1,
     "Lucas Boyé": 1,
     "Matías Dituro": 2,
     "Buba Sangaré": 0,
     "Víctor Chust": 1,
     "Bigas": 3,
-    "Roy Revivo": 0,
+    "Roy Revivo": -1,
     "Tete Morente": 0,
     "Javi Morcillo": 0,
     "Marc Aguado": 0,
@@ -1154,6 +1154,13 @@
         "dazn": true
       }
     ],
+    "nahuel tenaglia": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "angel perez": [
       {
         "concepto": "Balones al área",
@@ -1162,6 +1169,13 @@
       }
     ],
     "antonio blanco": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "abde rebbach": [
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
