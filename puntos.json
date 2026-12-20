@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 20:07:03",
+  "actualizado_en": "20/12 20:08:51",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -59,6 +59,8 @@
     "Lomonaco": -1,
     "Diangana": 0,
     "Abiel Osorio": 0,
+    "Ezequiel Ponce": 0,
+    "Josan": 0,
     "Joan García": 9,
     "Kounde": 9,
     "Cubarsí": 9,
@@ -95,9 +97,9 @@
     "Ibai Aguirre": 0,
     "David Soria": 2,
     "Carvajal": 0,
-    "Andrés García": 1,
+    "Andrés García": 0,
     "Boselli": -1,
-    "Djené": -1,
+    "Djené": 0,
     "Zaid Romero": 1,
     "Johan Mojica": -2,
     "Gudelj": 0,
@@ -115,9 +117,11 @@
     "Hugo Sotelo": 1,
     "Olasagasti": -1,
     "Ratkov": 0,
-    "Iván Romero": 2,
+    "Iván Romero": 3,
     "Brugui": -1,
     "Etta Eyong": 0,
+    "Víctor García": 0,
+    "Thiago Fernández": 0,
     "Sergio Herrera": 4,
     "Rosier": 5,
     "Boyomo": -3,
@@ -304,6 +308,8 @@
     "Lomonaco": "Elche",
     "Diangana": "Elche",
     "Abiel Osorio": "Elche",
+    "Ezequiel Ponce": "Elche",
+    "Josan": "Elche",
     "Joan García": "Barcelona",
     "Kounde": "Barcelona",
     "Cubarsí": "Barcelona",
@@ -363,6 +369,8 @@
     "Iván Romero": "Levante",
     "Brugui": "Levante",
     "Etta Eyong": "Levante",
+    "Víctor García": "Levante",
+    "Thiago Fernández": "Levante",
     "Sergio Herrera": "Osasuna",
     "Rosier": "Osasuna",
     "Boyomo": "Osasuna",
@@ -2117,7 +2125,7 @@
       },
       {
         "concepto": "Posesiones perdidas",
-        "puntos": "-1",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -2129,6 +2137,11 @@
       }
     ],
     "djene": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
@@ -2246,7 +2259,7 @@
       },
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
