@@ -44,7 +44,7 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 24,
+      "total": 37,
       "players": [
         {
           "n": "Joan García",
@@ -55,7 +55,7 @@
         {
           "n": "Valentini",
           "t": "Alavés",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -79,7 +79,7 @@
         {
           "n": "Germán Valera",
           "t": "Elche",
-          "p": 0,
+          "p": 2,
           "c": false
         },
         {
@@ -91,13 +91,13 @@
         {
           "n": "Antonio Blanco",
           "t": "Alavés",
-          "p": 0,
+          "p": 8,
           "c": false
         },
         {
           "n": "Iván Romero",
           "t": "Levante",
-          "p": 0,
+          "p": 3,
           "c": false
         },
         {
@@ -124,7 +124,7 @@
     },
     {
       "manager": "Álex",
-      "total": 24,
+      "total": 38,
       "players": [
         {
           "n": "Radu",
@@ -141,7 +141,7 @@
         {
           "n": "Jonny",
           "t": "Alavés",
-          "p": 0,
+          "p": 7,
           "c": false
         },
         {
@@ -171,13 +171,13 @@
         {
           "n": "Denis Suárez",
           "t": "Alavés",
-          "p": 0,
+          "p": 6,
           "c": false
         },
         {
           "n": "Francho Serrano",
           "t": "Getafe",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -204,7 +204,7 @@
     },
     {
       "manager": "Roy",
-      "total": 109,
+      "total": 129,
       "players": [
         {
           "n": "Oblak",
@@ -215,7 +215,7 @@
         {
           "n": "Víctor Chust",
           "t": "Elche",
-          "p": 0,
+          "p": 4,
           "c": false
         },
         {
@@ -227,7 +227,7 @@
         {
           "n": "Andrés García",
           "t": "Getafe",
-          "p": 0,
+          "p": 4,
           "c": false
         },
         {
@@ -251,7 +251,7 @@
         {
           "n": "Ángel Pérez",
           "t": "Alavés",
-          "p": 0,
+          "p": 12,
           "c": false
         },
         {
@@ -284,12 +284,12 @@
     },
     {
       "manager": "Humanes",
-      "total": 14,
+      "total": 26,
       "players": [
         {
           "n": "Ryan",
           "t": "Levante",
-          "p": 0,
+          "p": 4,
           "c": false
         },
         {
@@ -313,7 +313,7 @@
         {
           "n": "Nahuel Tenaglia",
           "t": "Alavés",
-          "p": 0,
+          "p": 6,
           "c": false
         },
         {
@@ -325,7 +325,7 @@
         {
           "n": "Olasagasti",
           "t": "Levante",
-          "p": 0,
+          "p": 2,
           "c": false
         },
         {
@@ -343,7 +343,7 @@
         {
           "n": "Lucas Cepeda",
           "t": "Elche",
-          "p": "",
+          "p": 0,
           "c": false
         },
         {
@@ -364,7 +364,7 @@
     },
     {
       "manager": "Farma",
-      "total": 44,
+      "total": 66,
       "players": [
         {
           "n": "Emil Audero",
@@ -375,7 +375,7 @@
         {
           "n": "Gudelj ",
           "t": "Getafe",
-          "p": 0,
+          "p": 5,
           "c": false
         },
         {
@@ -411,7 +411,7 @@
         {
           "n": "Ibañez",
           "t": "Alavés",
-          "p": 0,
+          "p": 6,
           "c": false
         },
         {
@@ -429,7 +429,7 @@
         {
           "n": "Toni Martínez",
           "t": "Alavés",
-          "p": 0,
+          "p": 11,
           "c": false
         }
       ],
@@ -444,7 +444,7 @@
     },
     {
       "manager": "Javi",
-      "total": 34,
+      "total": 42,
       "players": [
         {
           "n": "Sergio Herrera",
@@ -461,7 +461,7 @@
         {
           "n": "Boselli",
           "t": "Getafe",
-          "p": 0,
+          "p": 5,
           "c": false
         },
         {
@@ -516,7 +516,7 @@
       "coach": {
         "n": "Sánchez Flores",
         "t": "Alavés",
-        "p": 2
+        "p": 5
       },
       "historicPoints": 1004,
       "debt": 7.666666666666667,
@@ -524,7 +524,7 @@
     },
     {
       "manager": "Puebla",
-      "total": 51,
+      "total": 49,
       "players": [
         {
           "n": "Fortuño",
@@ -541,13 +541,13 @@
         {
           "n": "Nacho Pérez",
           "t": "Levante",
-          "p": 0,
+          "p": -1,
           "c": false
         },
         {
           "n": "Roy Revivo",
           "t": "Elche",
-          "p": 0,
+          "p": -2,
           "c": false
         },
         {
@@ -559,7 +559,7 @@
         {
           "n": "Thiago Fernández",
           "t": "Levante",
-          "p": "",
+          "p": 1,
           "c": false
         },
         {
@@ -604,7 +604,7 @@
     },
     {
       "manager": "Poty",
-      "total": 42,
+      "total": 49,
       "players": [
         {
           "n": "Agirrezabala",
@@ -615,7 +615,7 @@
         {
           "n": "Adrián de la Fuente",
           "t": "Levante",
-          "p": 1,
+          "p": 4,
           "c": false
         },
         {
@@ -645,7 +645,7 @@
         {
           "n": "Mario Martín",
           "t": "Getafe",
-          "p": 0,
+          "p": 4,
           "c": false
         },
         {
@@ -684,7 +684,7 @@
     },
     {
       "manager": "Alberto",
-      "total": 31,
+      "total": 33,
       "players": [
         {
           "n": "Leo Román",
@@ -743,7 +743,7 @@
         {
           "n": "Tete Morente",
           "t": "Elche",
-          "p": 0,
+          "p": 1,
           "c": true
         },
         {
