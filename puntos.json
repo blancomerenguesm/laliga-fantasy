@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 19:04:50",
+  "actualizado_en": "20/12 19:06:55",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -36,9 +36,9 @@
     "Jonny": 0,
     "Nahuel Tenaglia": 0,
     "Ville Koski": 0,
-    "Ángel Pérez": 0,
+    "Ángel Pérez": 1,
     "Pablo Ibáñez": 0,
-    "Antonio Blanco": 0,
+    "Antonio Blanco": 1,
     "Denis Suárez": 0,
     "Abde Rebbach": 0,
     "Toni Martínez": 1,
@@ -46,7 +46,7 @@
     "Matías Dituro": 2,
     "Buba Sangaré": 0,
     "Víctor Chust": 1,
-    "Bigas": 1,
+    "Bigas": 2,
     "Roy Revivo": 0,
     "Tete Morente": 0,
     "Javi Morcillo": 0,
@@ -1152,6 +1152,20 @@
         "dazn": true
       }
     ],
+    "angel perez": [
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "antonio blanco": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "toni martinez": [
       {
         "concepto": "Asistencias sin gol",
@@ -1183,7 +1197,7 @@
     "bigas": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
