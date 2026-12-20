@@ -1,12 +1,12 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 17:18:40",
+  "actualizado_en": "20/12 17:20:53",
   "jugadores": {
     "Radu": 1,
-    "Javi Rueda": 1,
+    "Javi Rueda": 0,
     "Javi Rodríguez": 1,
     "Starfelt": 0,
-    "Yoel Lago": 1,
+    "Yoel Lago": 0,
     "Sergio Carreira": 0,
     "Hugo Álvarez": 0,
     "Hugo Burcio": 1,
@@ -14,6 +14,7 @@
     "Ángel Arcos": 0,
     "Pablo Durán": 0,
     "Marcos Alonso": 0,
+    "Antañón": 0,
     "Oblak": 1,
     "Marcos Llorente": 6,
     "Cristian Romero": 5,
@@ -200,6 +201,7 @@
     "Ángel Arcos": "Celta",
     "Pablo Durán": "Celta",
     "Marcos Alonso": "Celta",
+    "Antañón": "Celta",
     "Oblak": "Atleti",
     "Marcos Llorente": "Atleti",
     "Cristian Romero": "Atleti",
@@ -395,21 +397,7 @@
         "dazn": false
       }
     ],
-    "javi rueda": [
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
     "javi rodriguez": [
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
-    "yoel lago": [
       {
         "concepto": "Despejes",
         "puntos": "1",
