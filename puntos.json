@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 14:42:41",
+  "actualizado_en": "20/12 14:44:41",
   "jugadores": {
     "Joan García": 9,
     "Kounde": 9,
@@ -68,8 +68,8 @@
     "Carlos Macia": 1,
     "Nizar": 3,
     "Juan Foyth": 2,
-    "Emil Audero": 0,
-    "Ratiu": -1,
+    "Emil Audero": 1,
+    "Ratiu": 0,
     "Sadick": -1,
     "Adrià Pedrosa": 0,
     "Jorge de Frutos": 0,
@@ -81,11 +81,11 @@
     "Sergio Camello": 1,
     "Alfonso Herrero": -1,
     "Diego Murillo": 0,
-    "Calero": 0,
+    "Calero": 1,
     "Ángel Recio": 0,
     "Oscar González": 0,
     "David Larrubia": 0,
-    "Rafa Rodríguez": 0,
+    "Rafa Rodríguez": -1,
     "Pablo Martínez": 1,
     "Joaquín Muñoz": 4,
     "Adrián Niño": 4,
@@ -1620,6 +1620,13 @@
         "dazn": true
       }
     ],
+    "emil audero": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "ratiu": [
       {
         "concepto": "Despejes",
@@ -1629,6 +1636,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Regates",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -1667,6 +1679,20 @@
       {
         "concepto": "Goles propia puerta",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "calero": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "rafa rodriguez": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
