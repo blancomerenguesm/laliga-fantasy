@@ -1,12 +1,12 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 17:01:15",
+  "actualizado_en": "20/12 17:02:40",
   "jugadores": {
     "Radu": 1,
     "Javi Rueda": 1,
     "Javi Rodríguez": 1,
     "Starfelt": 0,
-    "Yoel Lago": 0,
+    "Yoel Lago": 1,
     "Sergio Carreira": 0,
     "Hugo Álvarez": 0,
     "Hugo Burcio": 1,
@@ -401,6 +401,13 @@
       }
     ],
     "javi rodriguez": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "yoel lago": [
       {
         "concepto": "Despejes",
         "puntos": "1",
