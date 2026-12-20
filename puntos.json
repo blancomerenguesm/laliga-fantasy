@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:34:40",
+  "actualizado_en": "20/12 22:36:57",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -78,6 +78,8 @@
     "Luismi Cruz": 0,
     "Adama Traoré": 0,
     "Marc Casadó": 0,
+    "Riki Rodríguez": 0,
+    "Yeremay": 0,
     "Courtois": 3,
     "Konaté": 3,
     "Rüdiger": 1,
@@ -87,7 +89,7 @@
     "Arda Güler": 7,
     "Bellingham": 1,
     "Camavinga": -1,
-    "Mbappé": 8,
+    "Mbappé": 9,
     "Diomande": 4,
     "Bernardo Silva": 1,
     "Joan García": 9,
@@ -358,6 +360,8 @@
     "Luismi Cruz": "Deportivo",
     "Adama Traoré": "Deportivo",
     "Marc Casadó": "Deportivo",
+    "Riki Rodríguez": "Deportivo",
+    "Yeremay": "Deportivo",
     "Courtois": "Real Madrid",
     "Konaté": "Real Madrid",
     "Rüdiger": "Real Madrid",
@@ -2178,7 +2182,7 @@
       },
       {
         "concepto": "Tiros a puerta",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
