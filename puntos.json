@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 14:34:56",
+  "actualizado_en": "20/12 14:36:37",
   "jugadores": {
     "Joan García": 9,
     "Kounde": 9,
@@ -69,8 +69,8 @@
     "Nizar": 3,
     "Juan Foyth": 2,
     "Emil Audero": 0,
-    "Ratiu": -2,
-    "Sadick": 0,
+    "Ratiu": -1,
+    "Sadick": -1,
     "Adrià Pedrosa": 0,
     "Jorge de Frutos": 0,
     "Isi Palazón": 0,
@@ -1622,12 +1622,24 @@
     ],
     "ratiu": [
       {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       },
       {
         "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "sadick": [
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       }
