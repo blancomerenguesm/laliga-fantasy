@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:48:43",
+  "actualizado_en": "20/12 22:51:03",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -77,7 +77,7 @@
     "Nsongo": 0,
     "Luismi Cruz": -1,
     "Adama Traoré": 0,
-    "Marc Casadó": 0,
+    "Marc Casadó": -1,
     "Riki Rodríguez": 0,
     "Yeremay": 0,
     "Courtois": 2,
@@ -89,7 +89,7 @@
     "Arda Güler": 8,
     "Bellingham": 7,
     "Camavinga": -1,
-    "Mbappé": 12,
+    "Mbappé": 11,
     "Diomande": 3,
     "Bernardo Silva": 1,
     "Vinícius Júnior": 0,
@@ -2130,6 +2130,13 @@
         "dazn": false
       }
     ],
+    "marc casado": [
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "courtois": [
       {
         "concepto": "Paradas",
@@ -2240,6 +2247,11 @@
       {
         "concepto": "Asistencias de gol",
         "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
         "dazn": false
       },
       {
