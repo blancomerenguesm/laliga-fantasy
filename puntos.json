@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 20:18:44",
+  "actualizado_en": "20/12 20:21:00",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -38,7 +38,7 @@
     "Ville Koski": 2,
     "Ángel Pérez": 4,
     "Pablo Ibáñez": 0,
-    "Antonio Blanco": 1,
+    "Antonio Blanco": 2,
     "Denis Suárez": 0,
     "Abde Rebbach": 3,
     "Toni Martínez": 5,
@@ -115,7 +115,7 @@
     "Ryan": 2,
     "Nacho Pérez": -2,
     "Adrián de la Fuente": 1,
-    "Aïssa Mandi": 0,
+    "Aïssa Mandi": 1,
     "Marc Santos": 0,
     "Bardeli": 0,
     "Hugo Sotelo": 1,
@@ -1272,7 +1272,7 @@
     "antonio blanco": [
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       }
     ],
@@ -2255,6 +2255,13 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-2",
+        "dazn": false
+      }
+    ],
+    "aissa mandi": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       }
     ],
