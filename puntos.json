@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 17:04:44",
+  "actualizado_en": "20/12 17:06:36",
   "jugadores": {
     "Radu": 1,
     "Javi Rueda": 1,
@@ -14,7 +14,7 @@
     "Ángel Arcos": 0,
     "Pablo Durán": 0,
     "Oblak": 1,
-    "Marcos Llorente": 0,
+    "Marcos Llorente": 6,
     "Cristian Romero": 1,
     "Hancko": 0,
     "Grimaldo": 0,
@@ -442,6 +442,13 @@
       {
         "concepto": "Paradas",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "marcos llorente": [
+      {
+        "concepto": "Goles",
+        "puntos": "6",
         "dazn": false
       }
     ],
