@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 20:31:38",
+  "actualizado_en": "20/12 20:32:52",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -32,38 +32,38 @@
     "Marc Pubill": 2,
     "Jonathan David": 9,
     "Le Normand": 2,
-    "Adrián Rodríguez": 8,
-    "Jonny": 5,
-    "Nahuel Tenaglia": 4,
-    "Ville Koski": 7,
-    "Ángel Pérez": 8,
-    "Pablo Ibáñez": 4,
-    "Antonio Blanco": 6,
-    "Denis Suárez": 4,
-    "Abde Rebbach": 7,
-    "Toni Martínez": 8,
-    "Lucas Boyé": 9,
-    "Miguel Rodríguez": 1,
-    "Aleñá": 1,
-    "Benavidez": 1,
-    "Oláiz": 1,
-    "Mariano Díaz": 1,
-    "Matías Dituro": 3,
-    "Buba Sangaré": -1,
-    "Víctor Chust": 2,
-    "Bigas": 4,
+    "Adrián Rodríguez": 12,
+    "Jonny": 7,
+    "Nahuel Tenaglia": 6,
+    "Ville Koski": 9,
+    "Ángel Pérez": 12,
+    "Pablo Ibáñez": 6,
+    "Antonio Blanco": 8,
+    "Denis Suárez": 6,
+    "Abde Rebbach": 11,
+    "Toni Martínez": 11,
+    "Lucas Boyé": 11,
+    "Miguel Rodríguez": 2,
+    "Aleñá": 2,
+    "Benavidez": 2,
+    "Oláiz": 2,
+    "Mariano Díaz": 2,
+    "Matías Dituro": 6,
+    "Buba Sangaré": 0,
+    "Víctor Chust": 4,
+    "Bigas": 6,
     "Roy Revivo": -2,
-    "Tete Morente": 0,
-    "Javi Morcillo": 2,
-    "Marc Aguado": 1,
-    "Germán Valera": 1,
-    "Martim Neto": 2,
-    "Fernando Niño": 2,
+    "Tete Morente": 1,
+    "Javi Morcillo": 3,
+    "Marc Aguado": 2,
+    "Germán Valera": 2,
+    "Martim Neto": 3,
+    "Fernando Niño": 3,
     "Lomonaco": 0,
-    "Diangana": 1,
-    "Abiel Osorio": 1,
+    "Diangana": 3,
+    "Abiel Osorio": 2,
     "Ezequiel Ponce": 0,
-    "Josan": 1,
+    "Josan": 2,
     "Joan García": 9,
     "Kounde": 9,
     "Cubarsí": 9,
@@ -98,33 +98,33 @@
     "Dani Díaz": 0,
     "Jon Aramburu": 2,
     "Ibai Aguirre": 0,
-    "David Soria": 2,
+    "David Soria": 8,
     "Carvajal": 0,
-    "Andrés García": -1,
-    "Boselli": 0,
+    "Andrés García": 4,
+    "Boselli": 5,
     "Djené": 0,
     "Zaid Romero": 1,
     "Johan Mojica": -1,
-    "Gudelj": 0,
+    "Gudelj": 5,
     "Mario Martín": 0,
-    "Iván Azón": 0,
+    "Iván Azón": 3,
     "Satriano": 0,
-    "Enes Ünal": 4,
+    "Enes Ünal": 5,
     "Ramón Terrats": 0,
-    "Francho Serrano": 0,
+    "Francho Serrano": 1,
     "Ryan": 2,
     "Nacho Pérez": -3,
     "Adrián de la Fuente": 1,
-    "Aïssa Mandi": 0,
-    "Marc Santos": 0,
+    "Aïssa Mandi": 3,
+    "Marc Santos": 2,
     "Bardeli": 0,
     "Hugo Sotelo": 1,
     "Olasagasti": 0,
     "Ratkov": 0,
     "Iván Romero": 1,
     "Brugui": -1,
-    "Etta Eyong": 0,
-    "Víctor García": 0,
+    "Etta Eyong": 1,
+    "Víctor García": 1,
     "Thiago Fernández": 0,
     "Musuayi": 0,
     "Sergio Herrera": 4,
@@ -1211,6 +1211,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "jonny": [
@@ -1233,6 +1238,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "nahuel tenaglia": [
@@ -1260,6 +1270,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "ville koski": [
@@ -1282,6 +1297,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "angel perez": [
@@ -1324,6 +1344,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "pablo ibanez": [
@@ -1336,6 +1361,11 @@
         "concepto": "Goles en contra",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "antonio blanco": [
@@ -1353,6 +1383,11 @@
         "concepto": "Balones recuperados",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "denis suarez": [
@@ -1375,6 +1410,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "abde rebbach": [
@@ -1412,6 +1452,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "4",
+        "dazn": true
       }
     ],
     "toni martinez": [
@@ -1444,6 +1489,11 @@
         "concepto": "Tiros a puerta",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "lucas boye": [
@@ -1471,6 +1521,11 @@
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "miguel rodriguez": [
@@ -1478,6 +1533,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "alena": [
@@ -1485,6 +1545,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "benavidez": [
@@ -1492,6 +1557,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "olaiz": [
@@ -1499,6 +1569,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "mariano diaz": [
@@ -1506,6 +1581,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "matias dituro": [
@@ -1533,6 +1613,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "3",
+        "dazn": true
       }
     ],
     "buba sangare": [
@@ -1550,6 +1635,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "victor chust": [
@@ -1577,6 +1667,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "bigas": [
@@ -1589,6 +1684,11 @@
         "concepto": "Despejes",
         "puntos": "3",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "roy revivo": [
@@ -1623,6 +1723,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "javi morcillo": [
@@ -1630,6 +1735,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "marc aguado": [
@@ -1642,6 +1752,11 @@
         "concepto": "Goles en contra",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "german valera": [
@@ -1664,6 +1779,11 @@
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "martim neto": [
@@ -1681,6 +1801,11 @@
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "fernando nino": [
@@ -1688,6 +1813,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "2",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "lomonaco": [
@@ -1712,6 +1842,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
       }
     ],
     "abiel osorio": [
@@ -1719,6 +1854,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "ezequiel ponce": [
@@ -1738,6 +1878,11 @@
         "concepto": "Minutos Jugados",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
       }
     ],
     "joan garcia": [
@@ -2376,8 +2521,18 @@
     ],
     "david soria": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
         "concepto": "Paradas",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "4",
         "dazn": false
       },
       {
@@ -2405,6 +2560,16 @@
     ],
     "andres garcia": [
       {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
@@ -2426,6 +2591,16 @@
       }
     ],
     "boselli": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -2452,7 +2627,12 @@
     "zaid romero": [
       {
         "concepto": "Balones recuperados",
-        "puntos": "1",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
@@ -2478,6 +2658,28 @@
         "dazn": false
       }
     ],
+    "gudelj": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones al área",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "mario martin": [
       {
         "concepto": "Balones recuperados",
@@ -2490,10 +2692,34 @@
         "dazn": false
       }
     ],
+    "ivan azon": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "enes unal": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
       {
         "concepto": "Goles",
         "puntos": "4",
+        "dazn": false
+      }
+    ],
+    "francho serrano": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -2538,7 +2764,24 @@
         "dazn": false
       }
     ],
+    "aissa mandi": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "marc santos": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
@@ -2595,6 +2838,20 @@
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "etta eyong": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "victor garcia": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
         "dazn": false
       }
     ],
