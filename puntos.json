@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 13:58:33",
+  "actualizado_en": "20/12 14:01:18",
   "jugadores": {
     "Joan García": 9,
     "Kounde": 9,
@@ -83,6 +83,7 @@
     "Giorgi Kochorashvili": 14,
     "Ejuke": 8,
     "Manu Bueno": 2,
+    "Marc Scuri": 0,
     "Agirrezabala": 3,
     "Jorge Salinas": -3,
     "Pedro Felipe": -3,
@@ -95,6 +96,7 @@
     "Iker Luque": 1,
     "Zabiri": 3,
     "Aarón Martín": -1,
+    "Jorge Castellanos": 0,
     "Villalibre": 1,
     "Prati": 0,
     "Juan Carlos Arana": 1,
@@ -213,6 +215,7 @@
     "Giorgi Kochorashvili": "Sevilla",
     "Ejuke": "Sevilla",
     "Manu Bueno": "Sevilla",
+    "Marc Scuri": "Sevilla",
     "Agirrezabala": "Racing",
     "Jorge Salinas": "Racing",
     "Pedro Felipe": "Racing",
@@ -225,6 +228,7 @@
     "Iker Luque": "Racing",
     "Zabiri": "Racing",
     "Aarón Martín": "Racing",
+    "Jorge Castellanos": "Racing",
     "Villalibre": "Racing",
     "Prati": "Racing",
     "Juan Carlos Arana": "Racing",
@@ -2267,6 +2271,18 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "jorge castellanos": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "villalibre": [
