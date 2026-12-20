@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 13:41:08",
+  "actualizado_en": "20/12 13:42:33",
   "jugadores": {
     "Joan García": 9,
     "Kounde": 9,
@@ -21,8 +21,8 @@
     "Gavi": 1,
     "Alex Remiro": 4,
     "Héctor Fort": 0,
-    "Jon Martín": 0,
     "Mamadou Sarr": 3,
+    "Jon Martín": 0,
     "Sergio Gómez": 0,
     "Kubo": 1,
     "Sucic": 4,
@@ -55,12 +55,12 @@
     "Luiz Junior": 8,
     "Alex Freeman": 4,
     "Santiago Mouriño": 7,
-    "Logan Costa": 4,
     "Carlos Romero": 9,
+    "Logan Costa": 4,
     "Sergi Cardona": 12,
-    "Alberto Moleiro": 2,
-    "Comesaña": 2,
     "Pape Gueye": 4,
+    "Comesaña": 2,
+    "Alberto Moleiro": 2,
     "Nicolas Pépé": 7,
     "Mikautadze": 15,
     "Gerard Moreno": 4,
@@ -88,10 +88,10 @@
     "Pedro Felipe": -3,
     "Facu González": -1,
     "Belocian": -1,
-    "Iván Martín": 0,
+    "André Almeida": 1,
     "Canales": 0,
     "Íñigo Vicente": 0,
-    "André Almeida": 1,
+    "Iván Martín": 0,
     "Iker Luque": 1,
     "Zabiri": 3,
     "Aarón Martín": -1,
@@ -151,8 +151,8 @@
     "Gavi": "Barcelona",
     "Alex Remiro": "Real Sociedad",
     "Héctor Fort": "Real Sociedad",
-    "Jon Martín": "Real Sociedad",
     "Mamadou Sarr": "Real Sociedad",
+    "Jon Martín": "Real Sociedad",
     "Sergio Gómez": "Real Sociedad",
     "Kubo": "Real Sociedad",
     "Sucic": "Real Sociedad",
@@ -185,12 +185,12 @@
     "Luiz Junior": "Villarreal",
     "Alex Freeman": "Villarreal",
     "Santiago Mouriño": "Villarreal",
-    "Logan Costa": "Villarreal",
     "Carlos Romero": "Villarreal",
+    "Logan Costa": "Villarreal",
     "Sergi Cardona": "Villarreal",
-    "Alberto Moleiro": "Villarreal",
-    "Comesaña": "Villarreal",
     "Pape Gueye": "Villarreal",
+    "Comesaña": "Villarreal",
+    "Alberto Moleiro": "Villarreal",
     "Nicolas Pépé": "Villarreal",
     "Mikautadze": "Villarreal",
     "Gerard Moreno": "Villarreal",
@@ -218,10 +218,10 @@
     "Pedro Felipe": "Racing",
     "Facu González": "Racing",
     "Belocian": "Racing",
-    "Iván Martín": "Racing",
+    "André Almeida": "Racing",
     "Canales": "Racing",
     "Íñigo Vicente": "Racing",
-    "André Almeida": "Racing",
+    "Iván Martín": "Racing",
     "Iker Luque": "Racing",
     "Zabiri": "Racing",
     "Aarón Martín": "Racing",
@@ -685,28 +685,6 @@
         "dazn": true
       }
     ],
-    "jon martin": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Despejes",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Tarjetas amarillas",
-        "puntos": "-1",
-        "dazn": false
-      }
-    ],
     "mamadou sarr": [
       {
         "concepto": "Minutos Jugados",
@@ -732,6 +710,28 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "jon martin": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "sergio gomez": [
@@ -1334,6 +1334,23 @@
         "dazn": true
       }
     ],
+    "carlos romero": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles",
+        "puntos": "6",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "2",
+        "dazn": true
+      }
+    ],
     "logan costa": [
       {
         "concepto": "Minutos Jugados",
@@ -1358,23 +1375,6 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "1",
-        "dazn": true
-      }
-    ],
-    "carlos romero": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles",
-        "puntos": "6",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "2",
         "dazn": true
       }
     ],
@@ -1410,30 +1410,6 @@
         "dazn": true
       }
     ],
-    "alberto moleiro": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      }
-    ],
-    "comesana": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "2",
-        "dazn": false
-      },
-      {
-        "concepto": "Tarjetas amarillas",
-        "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
     "pape gueye": [
       {
         "concepto": "Minutos Jugados",
@@ -1454,6 +1430,30 @@
         "concepto": "Puntos DAZN",
         "puntos": "2",
         "dazn": true
+      }
+    ],
+    "comesana": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
+        "dazn": true
+      }
+    ],
+    "alberto moleiro": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "2",
+        "dazn": false
       }
     ],
     "nicolas pepe": [
@@ -2110,7 +2110,7 @@
         "dazn": false
       }
     ],
-    "ivan martin": [
+    "andre almeida": [
       {
         "concepto": "Minutos Jugados",
         "puntos": "2",
@@ -2119,6 +2119,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
@@ -2181,7 +2186,7 @@
         "dazn": true
       }
     ],
-    "andre almeida": [
+    "ivan martin": [
       {
         "concepto": "Minutos Jugados",
         "puntos": "2",
@@ -2190,11 +2195,6 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
         "dazn": false
       },
       {
