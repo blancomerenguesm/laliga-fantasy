@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:20:54",
+  "actualizado_en": "20/12 22:22:51",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -69,14 +69,14 @@
     "Lucas Noubi": 1,
     "Loureiro": 2,
     "Quagliata": 2,
-    "Mella": -2,
+    "Mella": -1,
     "Amatucci": 1,
     "Villares": 1,
     "Mario Soriano": 1,
     "Aubameyang": 0,
     "Nsongo": 1,
     "Courtois": 3,
-    "Konaté": 2,
+    "Konaté": 3,
     "Rüdiger": 1,
     "Cucurella": 0,
     "Fede Valverde": 0,
@@ -85,7 +85,7 @@
     "Bellingham": 1,
     "Camavinga": -1,
     "Mbappé": 5,
-    "Diomande": 2,
+    "Diomande": 4,
     "Bernardo Silva": 1,
     "Joan García": 9,
     "Kounde": 9,
@@ -1990,6 +1990,11 @@
     ],
     "mella": [
       {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Penaltis cometidos",
         "puntos": "-2",
         "dazn": false
@@ -2033,7 +2038,7 @@
     "konate": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -2105,6 +2110,11 @@
       },
       {
         "concepto": "Regates",
+        "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
