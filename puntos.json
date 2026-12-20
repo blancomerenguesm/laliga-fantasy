@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:39:39",
+  "actualizado_en": "20/12 22:41:00",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -75,7 +75,7 @@
     "Mario Soriano": 0,
     "Aubameyang": -1,
     "Nsongo": 0,
-    "Luismi Cruz": 0,
+    "Luismi Cruz": -1,
     "Adama Traoré": 0,
     "Marc Casadó": 0,
     "Riki Rodríguez": 0,
@@ -89,9 +89,10 @@
     "Arda Güler": 7,
     "Bellingham": 1,
     "Camavinga": -1,
-    "Mbappé": 9,
+    "Mbappé": 12,
     "Diomande": 4,
     "Bernardo Silva": 1,
+    "Vinícius Júnior": 0,
     "Joan García": 9,
     "Kounde": 9,
     "Cubarsí": 9,
@@ -374,6 +375,7 @@
     "Mbappé": "Real Madrid",
     "Diomande": "Real Madrid",
     "Bernardo Silva": "Real Madrid",
+    "Vinícius Júnior": "Real Madrid",
     "Joan García": "Barcelona",
     "Kounde": "Barcelona",
     "Cubarsí": "Barcelona",
@@ -2105,6 +2107,13 @@
         "dazn": false
       }
     ],
+    "luismi cruz": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
     "courtois": [
       {
         "concepto": "Paradas",
@@ -2188,6 +2197,11 @@
       {
         "concepto": "Goles",
         "puntos": "8",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
         "dazn": false
       },
       {
