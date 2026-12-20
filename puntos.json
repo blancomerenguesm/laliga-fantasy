@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 22:02:52",
+  "actualizado_en": "20/12 22:04:38",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -70,7 +70,7 @@
     "Loureiro": 1,
     "Quagliata": 1,
     "Mella": -2,
-    "Amatucci": 0,
+    "Amatucci": 1,
     "Villares": 1,
     "Mario Soriano": 0,
     "Aubameyang": 0,
@@ -83,9 +83,10 @@
     "Tchouaméni": 0,
     "Arda Güler": 3,
     "Bellingham": 1,
-    "Camavinga": 0,
+    "Camavinga": -1,
     "Mbappé": 5,
     "Diomande": 2,
+    "Bernardo Silva": 0,
     "Joan García": 9,
     "Kounde": 9,
     "Cubarsí": 9,
@@ -362,6 +363,7 @@
     "Camavinga": "Real Madrid",
     "Mbappé": "Real Madrid",
     "Diomande": "Real Madrid",
+    "Bernardo Silva": "Real Madrid",
     "Joan García": "Barcelona",
     "Kounde": "Barcelona",
     "Cubarsí": "Barcelona",
@@ -1976,6 +1978,13 @@
         "dazn": false
       }
     ],
+    "amatucci": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "villares": [
       {
         "concepto": "Balones recuperados",
@@ -2044,11 +2053,6 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
         "dazn": false
       }
     ],
