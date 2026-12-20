@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 21:23:00",
+  "actualizado_en": "20/12 21:24:44",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -84,7 +84,7 @@
     "Arda Güler": 0,
     "Bellingham": 0,
     "Camavinga": -1,
-    "Mbappé": 0,
+    "Mbappé": 5,
     "Diomande": 2,
     "Joan García": 9,
     "Kounde": 9,
@@ -1963,6 +1963,18 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "mbappe": [
+      {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
         "dazn": false
       }
     ],
