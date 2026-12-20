@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 18:52:42",
+  "actualizado_en": "20/12 18:54:43",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -99,7 +99,7 @@
     "Mario Martín": 0,
     "Iván Azón": 0,
     "Satriano": 0,
-    "Ryan": 0,
+    "Ryan": 1,
     "Nacho Pérez": 0,
     "Adrián de la Fuente": 1,
     "Aïssa Mandi": 0,
@@ -1811,6 +1811,13 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "ryan": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
