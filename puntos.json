@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 01:58:34",
+  "actualizado_en": "20/12 02:01:38",
   "jugadores": {
     "Joan García": 9,
     "Kounde": 9,
@@ -3082,36 +3082,12 @@
   },
   "partidos": [
     {
-      "local": "Athletic",
-      "visitante": "Betis"
-    },
-    {
-      "local": "Celta",
-      "visitante": "Atleti"
-    },
-    {
-      "local": "Alavés",
-      "visitante": "Elche"
-    },
-    {
-      "local": "Deportivo",
-      "visitante": "Real Madrid"
-    },
-    {
       "local": "Barcelona",
       "visitante": "Real Sociedad"
     },
     {
-      "local": "Getafe",
-      "visitante": "Levante"
-    },
-    {
       "local": "Osasuna",
       "visitante": "Villarreal"
-    },
-    {
-      "local": "Rayo",
-      "visitante": "Málaga"
     },
     {
       "local": "Sevilla",
