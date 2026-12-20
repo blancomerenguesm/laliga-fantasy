@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 14:52:34",
+  "actualizado_en": "20/12 14:54:43",
   "jugadores": {
     "Joan García": 9,
     "Kounde": 9,
@@ -86,7 +86,7 @@
     "Oscar González": 0,
     "David Larrubia": 0,
     "Rafa Rodríguez": -1,
-    "Pablo Martínez": 2,
+    "Pablo Martínez": 3,
     "Joaquín Muñoz": 6,
     "Adrián Niño": 5,
     "Chupe": 0,
@@ -1709,6 +1709,11 @@
       },
       {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
