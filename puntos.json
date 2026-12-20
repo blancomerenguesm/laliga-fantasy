@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "20/12 19:40:58",
+  "actualizado_en": "20/12 19:42:57",
   "jugadores": {
     "Radu": 4,
     "Javi Rueda": 4,
@@ -90,10 +90,10 @@
     "Jon Aramburu": 2,
     "Ibai Aguirre": 0,
     "David Soria": 1,
-    "Carvajal": -1,
+    "Carvajal": 0,
     "Andrés García": 2,
     "Boselli": 0,
-    "Djené": 0,
+    "Djené": -1,
     "Zaid Romero": 1,
     "Johan Mojica": -2,
     "Gudelj": 0,
@@ -109,7 +109,7 @@
     "Hugo Sotelo": 0,
     "Olasagasti": 0,
     "Ratkov": 0,
-    "Iván Romero": 2,
+    "Iván Romero": 3,
     "Brugui": 0,
     "Sergio Herrera": 4,
     "Rosier": 5,
@@ -1882,6 +1882,11 @@
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "andres garcia": [
@@ -1895,6 +1900,13 @@
         "puntos": "1",
         "dazn": false
       },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
+        "dazn": false
+      }
+    ],
+    "djene": [
       {
         "concepto": "Posesiones perdidas",
         "puntos": "-1",
@@ -1961,7 +1973,7 @@
     "ivan romero": [
       {
         "concepto": "Regates",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
