@@ -1,32 +1,32 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 22:28:46",
+  "actualizado_en": "21/12 22:31:22",
   "jugadores": {
     "Unai Simón": 1,
     "Hugo Rincón": 0,
     "Daniel Vivian": 0,
-    "Laporte": -1,
+    "Laporte": 0,
     "Yuri Berchiche": -1,
     "Ruiz de Galarreta": 0,
     "Robert Navarro": 7,
     "Sancet": 4,
     "Gerenabarrena": 0,
     "Williams": -2,
-    "Nico Williams": 0,
+    "Nico Williams": 5,
     "Peio Canales": 0,
     "Beñat Prados": 0,
     "Jesús Areso": 0,
-    "Álvaro Valles": 3,
-    "Aitor Ruibal": 5,
+    "Álvaro Valles": 1,
+    "Aitor Ruibal": 3,
     "Héctor Bellerín": 0,
-    "Marc Bartra": 2,
-    "Natan": 1,
-    "Junior Firpo": 0,
-    "Nelson Deossa": 5,
+    "Marc Bartra": 0,
+    "Natan": -1,
+    "Junior Firpo": -2,
+    "Nelson Deossa": 4,
     "Isco": -1,
-    "Marc Roca": 2,
-    "Abde Ezzalzouli": 0,
-    "Cucho Hernández": -1,
+    "Marc Roca": 1,
+    "Abde Ezzalzouli": -1,
+    "Cucho Hernández": -2,
     "Álvaro Fidalgo": 0,
     "José Morante": 0,
     "Radu": 4,
@@ -628,8 +628,8 @@
     "Leandro Cabrera": "Espanyol"
   },
   "entrenadores": {
-    "Athletic": 2,
-    "Betis": 2,
+    "Athletic": 5,
+    "Betis": 0,
     "Celta": 0,
     "Atleti": 5,
     "Alavés": 5,
@@ -673,6 +673,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
@@ -736,6 +741,16 @@
     ],
     "nico williams": [
       {
+        "concepto": "Goles",
+        "puntos": "4",
+        "dazn": false
+      },
+      {
+        "concepto": "Tiros a puerta",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Regates",
         "puntos": "1",
         "dazn": false
@@ -758,6 +773,11 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -772,6 +792,11 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       },
       {
@@ -804,6 +829,11 @@
         "dazn": false
       },
       {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
         "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
@@ -813,6 +843,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
         "dazn": false
       }
     ],
@@ -843,6 +878,11 @@
       }
     ],
     "marc roca": [
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
       {
         "concepto": "Balones recuperados",
         "puntos": "2",
