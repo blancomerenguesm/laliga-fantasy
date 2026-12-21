@@ -36,8 +36,24 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add puntos.json telegram_notificados.json
-          if ! git diff --staged --quiet; then
-            git commit -m "Actualización automática de puntos"
-            git pull --rebase origin main
-            git push
+          if git diff --staged --quiet; then
+            echo "Sin cambios nuevos que subir."
+            exit 0
           fi
+
+          git commit -m "Actualización automática de puntos"
+
+          # Reintentos por si entra otro commit en main justo durante la ejecución
+          for i in 1 2 3; do
+            git fetch origin main
+            if git rebase -X theirs origin/main && git push origin HEAD:main; then
+              echo "Cambios subidos correctamente."
+              exit 0
+            fi
+            echo "Conflicto o rechazo al subir (intento $i/3). Reintentando..."
+            git rebase --abort || true
+            sleep 2
+          done
+
+          echo "No se pudo subir tras 3 intentos."
+          exit 1
