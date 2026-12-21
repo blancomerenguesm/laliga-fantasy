@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 21:26:40",
+  "actualizado_en": "21/12 21:28:41",
   "jugadores": {
     "Unai Simón": 0,
     "Hugo Rincón": 0,
@@ -15,10 +15,10 @@
     "Nico Williams": 0,
     "Álvaro Valles": 0,
     "Aitor Ruibal": 4,
-    "Héctor Bellerín": 0,
+    "Héctor Bellerín": 1,
     "Marc Bartra": 0,
     "Natan": 0,
-    "Junior Firpo": 0,
+    "Junior Firpo": 1,
     "Nelson Deossa": 5,
     "Isco": 0,
     "Marc Roca": 1,
@@ -655,6 +655,20 @@
       },
       {
         "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "hector bellerin": [
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "junior firpo": [
+      {
+        "concepto": "Despejes",
         "puntos": "1",
         "dazn": false
       }
