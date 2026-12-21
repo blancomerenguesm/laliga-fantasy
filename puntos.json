@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 23:04:27",
+  "actualizado_en": "21/12 23:05:06",
   "jugadores": {
     "Unai Simón": 2,
     "Hugo Rincón": 0,
@@ -22,9 +22,9 @@
     "Aitor Ruibal": 2,
     "Héctor Bellerín": 0,
     "Marc Bartra": 0,
-    "Natan": -1,
+    "Natan": -2,
     "Junior Firpo": -1,
-    "Nelson Deossa": 5,
+    "Nelson Deossa": 4,
     "Isco": -1,
     "Marc Roca": 0,
     "Abde Ezzalzouli": -2,
@@ -920,6 +920,11 @@
         "concepto": "Goles en contra",
         "puntos": "-2",
         "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "junior firpo": [
@@ -952,6 +957,11 @@
       },
       {
         "concepto": "Goles en contra",
+        "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
         "puntos": "-1",
         "dazn": false
       },
