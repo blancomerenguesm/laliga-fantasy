@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 23:01:28",
+  "actualizado_en": "21/12 23:04:27",
   "jugadores": {
     "Unai Simón": 2,
     "Hugo Rincón": 0,
@@ -9,7 +9,7 @@
     "Yuri Berchiche": 0,
     "Ruiz de Galarreta": 0,
     "Robert Navarro": 7,
-    "Sancet": 4,
+    "Sancet": 5,
     "Gerenabarrena": 0,
     "Williams": -2,
     "Nico Williams": 6,
@@ -754,6 +754,11 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Despejes",
+        "puntos": "1",
         "dazn": false
       },
       {
