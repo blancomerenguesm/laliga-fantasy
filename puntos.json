@@ -1,8 +1,8 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 21:46:53",
+  "actualizado_en": "21/12 21:48:43",
   "jugadores": {
-    "Unai Simón": 0,
+    "Unai Simón": 1,
     "Hugo Rincón": 0,
     "Daniel Vivian": 1,
     "Laporte": 0,
@@ -11,11 +11,11 @@
     "Robert Navarro": 0,
     "Sancet": 0,
     "Gerenabarrena": 0,
-    "Williams": 1,
+    "Williams": 0,
     "Nico Williams": -1,
     "Peio Canales": 0,
-    "Álvaro Valles": 1,
-    "Aitor Ruibal": 4,
+    "Álvaro Valles": 3,
+    "Aitor Ruibal": 5,
     "Héctor Bellerín": 1,
     "Marc Bartra": 0,
     "Natan": 1,
@@ -642,6 +642,13 @@
     "Espanyol": 5
   },
   "desgloses": {
+    "unai simon": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "daniel vivian": [
       {
         "concepto": "Balones recuperados",
@@ -661,6 +668,11 @@
         "concepto": "Asistencias sin gol",
         "puntos": "1",
         "dazn": false
+      },
+      {
+        "concepto": "Tarjetas amarillas",
+        "puntos": "-1",
+        "dazn": false
       }
     ],
     "nico williams": [
@@ -672,7 +684,17 @@
     ],
     "alvaro valles": [
       {
+        "concepto": "Paradas",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
         "concepto": "Despejes",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
         "puntos": "1",
         "dazn": false
       }
@@ -686,6 +708,11 @@
       {
         "concepto": "Asistencias sin gol",
         "puntos": "2",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       },
       {
