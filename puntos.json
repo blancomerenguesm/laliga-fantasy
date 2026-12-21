@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 22:24:51",
+  "actualizado_en": "21/12 22:26:43",
   "jugadores": {
     "Unai Simón": 1,
     "Hugo Rincón": 0,
@@ -8,8 +8,8 @@
     "Laporte": -1,
     "Yuri Berchiche": -1,
     "Ruiz de Galarreta": 0,
-    "Robert Navarro": 6,
-    "Sancet": 3,
+    "Robert Navarro": 7,
+    "Sancet": 4,
     "Gerenabarrena": 0,
     "Williams": -2,
     "Nico Williams": 0,
@@ -27,6 +27,8 @@
     "Marc Roca": 2,
     "Abde Ezzalzouli": 0,
     "Cucho Hernández": -1,
+    "Álvaro Fidalgo": 0,
+    "José Morante": 0,
     "Radu": 4,
     "Javi Rueda": 4,
     "Starfelt": 2,
@@ -338,6 +340,8 @@
     "Marc Roca": "Betis",
     "Abde Ezzalzouli": "Betis",
     "Cucho Hernández": "Betis",
+    "Álvaro Fidalgo": "Betis",
+    "José Morante": "Betis",
     "Radu": "Celta",
     "Javi Rueda": "Celta",
     "Starfelt": "Celta",
@@ -692,7 +696,7 @@
       },
       {
         "concepto": "Regates",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
@@ -709,7 +713,7 @@
       },
       {
         "concepto": "Asistencias sin gol",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
