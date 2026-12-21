@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 22:38:48",
+  "actualizado_en": "21/12 22:41:01",
   "jugadores": {
     "Unai Simón": 1,
     "Hugo Rincón": 0,
@@ -13,7 +13,7 @@
     "Gerenabarrena": 0,
     "Williams": -2,
     "Nico Williams": 5,
-    "Peio Canales": 0,
+    "Peio Canales": 1,
     "Beñat Prados": 0,
     "Jesús Areso": 0,
     "Álvaro Valles": 1,
@@ -22,7 +22,7 @@
     "Marc Bartra": 1,
     "Natan": -1,
     "Junior Firpo": -2,
-    "Nelson Deossa": 4,
+    "Nelson Deossa": 5,
     "Isco": -1,
     "Marc Roca": 1,
     "Abde Ezzalzouli": -2,
@@ -765,6 +765,13 @@
         "dazn": false
       }
     ],
+    "peio canales": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "alvaro valles": [
       {
         "concepto": "Paradas",
@@ -881,6 +888,11 @@
       {
         "concepto": "Goles en contra",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
