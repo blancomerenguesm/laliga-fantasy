@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 22:34:43",
+  "actualizado_en": "21/12 22:37:03",
   "jugadores": {
     "Unai Simón": 1,
     "Hugo Rincón": 0,
@@ -19,7 +19,7 @@
     "Álvaro Valles": 1,
     "Aitor Ruibal": 3,
     "Héctor Bellerín": 0,
-    "Marc Bartra": 0,
+    "Marc Bartra": 1,
     "Natan": -1,
     "Junior Firpo": -2,
     "Nelson Deossa": 4,
@@ -29,6 +29,8 @@
     "Cucho Hernández": -2,
     "Álvaro Fidalgo": 0,
     "José Morante": 0,
+    "Rodrigo Riquelme": 0,
+    "Parrott": 0,
     "Radu": 4,
     "Javi Rueda": 4,
     "Starfelt": 2,
@@ -342,6 +344,8 @@
     "Cucho Hernández": "Betis",
     "Álvaro Fidalgo": "Betis",
     "José Morante": "Betis",
+    "Rodrigo Riquelme": "Betis",
+    "Parrott": "Betis",
     "Radu": "Celta",
     "Javi Rueda": "Celta",
     "Starfelt": "Celta",
@@ -825,7 +829,7 @@
     "marc bartra": [
       {
         "concepto": "Despejes",
-        "puntos": "1",
+        "puntos": "2",
         "dazn": false
       },
       {
