@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 21:22:44",
+  "actualizado_en": "21/12 21:24:40",
   "jugadores": {
     "Unai Simón": 0,
     "Hugo Rincón": 0,
@@ -21,7 +21,7 @@
     "Junior Firpo": 0,
     "Nelson Deossa": 5,
     "Isco": 0,
-    "Marc Roca": 0,
+    "Marc Roca": 1,
     "Abde Ezzalzouli": 0,
     "Cucho Hernández": 0,
     "Radu": 4,
@@ -663,6 +663,13 @@
       {
         "concepto": "Goles",
         "puntos": "5",
+        "dazn": false
+      }
+    ],
+    "marc roca": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
