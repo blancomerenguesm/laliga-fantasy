@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 22:23:11",
+  "actualizado_en": "21/12 22:24:51",
   "jugadores": {
     "Unai Simón": 1,
     "Hugo Rincón": 0,
@@ -18,7 +18,7 @@
     "Jesús Areso": 0,
     "Álvaro Valles": 3,
     "Aitor Ruibal": 5,
-    "Héctor Bellerín": 1,
+    "Héctor Bellerín": 0,
     "Marc Bartra": 2,
     "Natan": 1,
     "Junior Firpo": 0,
@@ -785,6 +785,11 @@
       {
         "concepto": "Despejes",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
