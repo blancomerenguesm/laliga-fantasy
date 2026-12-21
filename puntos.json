@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 22:45:09",
+  "actualizado_en": "21/12 22:46:39",
   "jugadores": {
     "Unai Simón": 1,
     "Hugo Rincón": 0,
@@ -14,14 +14,16 @@
     "Williams": -2,
     "Nico Williams": 5,
     "Peio Canales": 1,
-    "Beñat Prados": 0,
+    "Beñat Prados": 1,
     "Jesús Areso": 0,
+    "Mikel Jauregizar": 0,
+    "Rego": 0,
     "Álvaro Valles": 1,
     "Aitor Ruibal": 3,
     "Héctor Bellerín": 0,
     "Marc Bartra": 1,
     "Natan": -1,
-    "Junior Firpo": -2,
+    "Junior Firpo": -1,
     "Nelson Deossa": 5,
     "Isco": -1,
     "Marc Roca": 1,
@@ -31,6 +33,7 @@
     "José Morante": 0,
     "Rodrigo Riquelme": 0,
     "Parrott": 0,
+    "Fran García": 0,
     "Radu": 4,
     "Javi Rueda": 4,
     "Starfelt": 2,
@@ -331,6 +334,8 @@
     "Peio Canales": "Athletic",
     "Beñat Prados": "Athletic",
     "Jesús Areso": "Athletic",
+    "Mikel Jauregizar": "Athletic",
+    "Rego": "Athletic",
     "Álvaro Valles": "Betis",
     "Aitor Ruibal": "Betis",
     "Héctor Bellerín": "Betis",
@@ -346,6 +351,7 @@
     "José Morante": "Betis",
     "Rodrigo Riquelme": "Betis",
     "Parrott": "Betis",
+    "Fran García": "Betis",
     "Radu": "Celta",
     "Javi Rueda": "Celta",
     "Starfelt": "Celta",
@@ -772,6 +778,13 @@
         "dazn": false
       }
     ],
+    "benat prados": [
+      {
+        "concepto": "Regates",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "alvaro valles": [
       {
         "concepto": "Paradas",
@@ -876,6 +889,11 @@
       {
         "concepto": "Tarjetas amarillas",
         "puntos": "-1",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
         "dazn": false
       }
     ],
