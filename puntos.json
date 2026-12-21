@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 22:59:10",
+  "actualizado_en": "21/12 23:01:28",
   "jugadores": {
     "Unai Simón": 2,
     "Hugo Rincón": 0,
@@ -21,7 +21,7 @@
     "Álvaro Valles": 1,
     "Aitor Ruibal": 2,
     "Héctor Bellerín": 0,
-    "Marc Bartra": 1,
+    "Marc Bartra": 0,
     "Natan": -1,
     "Junior Firpo": -1,
     "Nelson Deossa": 5,
@@ -897,6 +897,11 @@
       {
         "concepto": "Balones recuperados",
         "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
