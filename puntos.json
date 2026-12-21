@@ -1,10 +1,10 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 21:34:39",
+  "actualizado_en": "21/12 21:36:42",
   "jugadores": {
     "Unai Simón": 0,
     "Hugo Rincón": 0,
-    "Daniel Vivian": 0,
+    "Daniel Vivian": 1,
     "Laporte": 0,
     "Yuri Berchiche": 0,
     "Ruiz de Galarreta": 0,
@@ -12,7 +12,7 @@
     "Sancet": 0,
     "Gerenabarrena": 0,
     "Williams": 1,
-    "Nico Williams": 0,
+    "Nico Williams": -1,
     "Peio Canales": 0,
     "Álvaro Valles": 0,
     "Aitor Ruibal": 4,
@@ -642,10 +642,24 @@
     "Espanyol": 5
   },
   "desgloses": {
+    "daniel vivian": [
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
     "williams": [
       {
         "concepto": "Asistencias sin gol",
         "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "nico williams": [
+      {
+        "concepto": "Posesiones perdidas",
+        "puntos": "-1",
         "dazn": false
       }
     ],
