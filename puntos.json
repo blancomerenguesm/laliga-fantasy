@@ -1,6 +1,6 @@
 {
   "jornada": "17",
-  "actualizado_en": "21/12 21:12:38",
+  "actualizado_en": "21/12 21:14:40",
   "jugadores": {
     "Unai Simón": 0,
     "Hugo Rincón": 0,
@@ -14,12 +14,12 @@
     "Williams": 0,
     "Nico Williams": 0,
     "Álvaro Valles": 0,
-    "Aitor Ruibal": 0,
+    "Aitor Ruibal": 4,
     "Héctor Bellerín": 0,
     "Marc Bartra": 0,
     "Natan": 0,
     "Junior Firpo": 0,
-    "Nelson Deossa": 0,
+    "Nelson Deossa": 5,
     "Isco": 0,
     "Marc Roca": 0,
     "Abde Ezzalzouli": 0,
@@ -640,6 +640,25 @@
     "Espanyol": 5
   },
   "desgloses": {
+    "aitor ruibal": [
+      {
+        "concepto": "Asistencias de gol",
+        "puntos": "3",
+        "dazn": false
+      },
+      {
+        "concepto": "Asistencias sin gol",
+        "puntos": "1",
+        "dazn": false
+      }
+    ],
+    "nelson deossa": [
+      {
+        "concepto": "Goles",
+        "puntos": "5",
+        "dazn": false
+      }
+    ],
     "radu": [
       {
         "concepto": "Minutos Jugados",
