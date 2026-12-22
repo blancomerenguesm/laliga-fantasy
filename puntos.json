@@ -1,9 +1,50 @@
 {
   "jornada": "18",
-  "actualizado_en": "22/12 08:56:36",
+  "actualizado_en": "22/12 08:58:30",
   "jugadores": {},
   "jugadores_equipos": {},
   "entrenadores": {},
   "desgloses": {},
-  "partidos": []
+  "partidos": [
+    {
+      "local": "Celta",
+      "visitante": "Deportivo"
+    },
+    {
+      "local": "Espanyol",
+      "visitante": "Barcelona"
+    },
+    {
+      "local": "Levante",
+      "visitante": "Valencia"
+    },
+    {
+      "local": "Málaga",
+      "visitante": "Elche"
+    },
+    {
+      "local": "Rayo",
+      "visitante": "Atleti"
+    },
+    {
+      "local": "Betis",
+      "visitante": "Alavés"
+    },
+    {
+      "local": "Real Madrid",
+      "visitante": "Getafe"
+    },
+    {
+      "local": "Racing",
+      "visitante": "Athletic"
+    },
+    {
+      "local": "Real Sociedad",
+      "visitante": "Osasuna"
+    },
+    {
+      "local": "Villarreal",
+      "visitante": "Sevilla"
+    }
+  ]
 }
