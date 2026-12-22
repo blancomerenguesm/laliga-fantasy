@@ -44,18 +44,18 @@
   "datos": [
     {
       "manager": "Marcos",
-      "total": 37,
+      "total": 0,
       "players": [
         {
           "n": "Joan García",
           "t": "Barcelona",
-          "p": 9,
+          "p": "",
           "c": false
         },
         {
           "n": "Valentini",
           "t": "Alavés",
-          "p": 0,
+          "p": "",
           "c": false
         },
         {
@@ -67,7 +67,7 @@
         {
           "n": "Santiago Mouriño",
           "t": "Villarreal",
-          "p": 7,
+          "p": "",
           "c": false
         },
         {
@@ -79,25 +79,25 @@
         {
           "n": "Germán Valera",
           "t": "Elche",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
           "n": "Javier Guerra",
           "t": "Valencia",
-          "p": 3,
+          "p": "",
           "c": false
         },
         {
           "n": "Antonio Blanco",
           "t": "Alavés",
-          "p": 8,
+          "p": "",
           "c": false
         },
         {
           "n": "Iván Romero",
           "t": "Levante",
-          "p": 3,
+          "p": "",
           "c": false
         },
         {
@@ -116,74 +116,74 @@
       "coach": {
         "n": "Sarabia",
         "t": "Espanyol",
-        "p": 5
+        "p": ""
       },
-      "historicPoints": 1138,
+      "historicPoints": 1211,
       "debt": 8.5,
       "isRetired": false
     },
     {
       "manager": "Álex",
-      "total": 38,
+      "total": 0,
       "players": [
         {
           "n": "Radu",
           "t": "Celta",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
           "n": "Boyomo",
           "t": "Osasuna",
-          "p": -3,
+          "p": "",
           "c": false
         },
         {
           "n": "Jonny",
           "t": "Alavés",
-          "p": 7,
+          "p": "",
           "c": false
         },
         {
           "n": "Grimaldo",
           "t": "Atleti",
-          "p": 7,
+          "p": "",
           "c": true
         },
         {
           "n": "Copete",
           "t": "Valencia",
-          "p": 0,
+          "p": "",
           "c": false
         },
         {
           "n": "David Larrubia",
           "t": "Málaga",
-          "p": 3,
+          "p": "",
           "c": false
         },
         {
           "n": "Canales",
           "t": "Racing",
-          "p": 0,
+          "p": "",
           "c": false
         },
         {
           "n": "Denis Suárez",
           "t": "Alavés",
-          "p": 6,
+          "p": "",
           "c": false
         },
         {
           "n": "Francho Serrano",
           "t": "Getafe",
-          "p": 1,
+          "p": "",
           "c": false
         },
         {
           "n": "Umar Sadiq",
           "t": "Valencia",
-          "p": 1,
+          "p": "",
           "c": false
         },
         {
@@ -196,160 +196,160 @@
       "coach": {
         "n": "Beñat",
         "t": "Rayo",
-        "p": 5
+        "p": ""
       },
-      "historicPoints": 1069,
-      "debt": 10.666666666666668,
+      "historicPoints": 1107,
+      "debt": 13.666666666666668,
       "isRetired": false
     },
     {
       "manager": "Roy",
-      "total": 129,
+      "total": 0,
       "players": [
         {
           "n": "Oblak",
           "t": "Atleti",
-          "p": 11,
+          "p": "",
           "c": false
         },
         {
           "n": "Víctor Chust",
           "t": "Elche",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
           "n": "Alex Freeman",
           "t": "Villarreal",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
           "n": "Andrés García",
           "t": "Getafe",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
           "n": "Arnau Martínez",
           "t": "Valencia",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
           "n": "Fofana",
           "t": "Sevilla",
-          "p": 11,
+          "p": "",
           "c": false
         },
         {
           "n": "Javier Hernández",
           "t": "Espanyol",
-          "p": 8,
+          "p": "",
           "c": false
         },
         {
           "n": "Ángel Pérez",
           "t": "Alavés",
-          "p": 12,
+          "p": "",
           "c": false
         },
         {
           "n": "Raphinha",
           "t": "Barcelona",
-          "p": 21,
+          "p": "",
           "c": true
         },
         {
           "n": "Vargas",
           "t": "Sevilla",
-          "p": 11,
+          "p": "",
           "c": false
         },
         {
           "n": "Mikautadze",
           "t": "Villarreal",
-          "p": 15,
+          "p": "",
           "c": false
         }
       ],
       "coach": {
         "n": "Luis García",
         "t": "Sevilla",
-        "p": 5
+        "p": ""
       },
-      "historicPoints": 1144,
+      "historicPoints": 1276,
       "debt": 5,
       "isRetired": false
     },
     {
       "manager": "Humanes",
-      "total": 26,
+      "total": 0,
       "players": [
         {
           "n": "Ryan",
           "t": "Levante",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
           "n": "Gayà",
           "t": "Valencia",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
           "n": "Adrià Pedrosa",
           "t": "Rayo",
-          "p": 9,
+          "p": "",
           "c": false
         },
         {
           "n": "Pedro Felipe",
           "t": "Racing",
-          "p": -3,
+          "p": "",
           "c": false
         },
         {
           "n": "Nahuel Tenaglia",
           "t": "Alavés",
-          "p": 6,
+          "p": "",
           "c": false
         },
         {
-          "n": "Aitor Paredes",
-          "t": "Athletic",
+          "n": "Quagliata",
+          "t": "Deportivo",
           "p": "",
           "c": false
         },
         {
           "n": "Olasagasti",
           "t": "Levante",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
           "n": "Johnny Cardoso",
           "t": "Atleti",
-          "p": 5,
+          "p": "",
           "c": false
         },
         {
           "n": "Luis Rioja",
           "t": "Valencia",
-          "p": 0,
+          "p": "",
           "c": true
         },
         {
           "n": "Lucas Cepeda",
           "t": "Elche",
-          "p": 0,
+          "p": "",
           "c": false
         },
         {
           "n": "Chupe",
           "t": "Málaga",
-          "p": 1,
+          "p": "",
           "c": false
         }
       ],
@@ -358,60 +358,60 @@
         "t": "Athletic",
         "p": ""
       },
-      "historicPoints": 1000,
-      "debt": 14.5,
+      "historicPoints": 1039,
+      "debt": 16.5,
       "isRetired": false
     },
     {
       "manager": "Farma",
-      "total": 66,
+      "total": 0,
       "players": [
         {
           "n": "Emil Audero",
           "t": "Rayo",
-          "p": 3,
+          "p": "",
           "c": false
         },
         {
           "n": "Gudelj ",
           "t": "Getafe",
-          "p": 5,
+          "p": "",
           "c": false
         },
         {
           "n": "Sadick",
           "t": "Rayo",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
           "n": "Hartman",
           "t": "Espanyol",
-          "p": 10,
+          "p": "",
           "c": false
         },
         {
           "n": "Kike Salas",
           "t": "Sevilla",
-          "p": 8,
+          "p": "",
           "c": false
         },
         {
           "n": "Alejandro Santiago",
           "t": "Espanyol",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
           "n": "Dani Olmo",
           "t": "Barcelona",
-          "p": 7,
+          "p": "",
           "c": false
         },
         {
           "n": "Ibañez",
           "t": "Alavés",
-          "p": 6,
+          "p": "",
           "c": false
         },
         {
@@ -423,13 +423,13 @@
         {
           "n": "Jorge de Frutos",
           "t": "Rayo",
-          "p": 10,
+          "p": "",
           "c": false
         },
         {
           "n": "Toni Martínez",
           "t": "Alavés",
-          "p": 11,
+          "p": "",
           "c": false
         }
       ],
@@ -438,42 +438,42 @@
         "t": "Real Madrid",
         "p": ""
       },
-      "historicPoints": 1063,
+      "historicPoints": 1174,
       "debt": 10.166666666666666,
       "isRetired": false
     },
     {
       "manager": "Javi",
-      "total": 42,
+      "total": 0,
       "players": [
         {
           "n": "Sergio Herrera",
           "t": "Osasuna",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
           "n": "César Tárrega",
           "t": "Valencia",
-          "p": 0,
+          "p": "",
           "c": false
         },
         {
           "n": "Boselli",
           "t": "Getafe",
-          "p": 5,
+          "p": "",
           "c": false
         },
         {
           "n": "Logan Costa",
           "t": "Villarreal",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
           "n": "Pablo Martínez",
           "t": "Málaga",
-          "p": 6,
+          "p": "",
           "c": false
         },
         {
@@ -491,75 +491,75 @@
         {
           "n": "André Almeida",
           "t": "Racing",
-          "p": 1,
+          "p": "",
           "c": false
         },
         {
           "n": "Danjuma",
           "t": "Valencia",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
           "n": "Roberto Fernández",
           "t": "Espanyol",
-          "p": 11,
+          "p": "",
           "c": false
         },
         {
           "n": "Adeyemi",
           "t": "Barcelona",
-          "p": 4,
+          "p": "",
           "c": false
         }
       ],
       "coach": {
         "n": "Sánchez Flores",
         "t": "Alavés",
-        "p": 5
+        "p": ""
       },
-      "historicPoints": 1004,
+      "historicPoints": 1081,
       "debt": 7.666666666666667,
       "isRetired": false
     },
     {
       "manager": "Puebla",
-      "total": 49,
+      "total": 0,
       "players": [
         {
           "n": "Fortuño",
           "t": "Espanyol",
-          "p": 13,
+          "p": "",
           "c": false
         },
         {
           "n": "Diego Rico",
           "t": "Osasuna",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
           "n": "Nacho Pérez",
           "t": "Levante",
-          "p": -1,
+          "p": "",
           "c": false
         },
         {
           "n": "Roy Revivo",
           "t": "Elche",
-          "p": -2,
+          "p": "",
           "c": false
         },
         {
           "n": "Carlos Romero",
           "t": "Villarreal",
-          "p": 9,
+          "p": "",
           "c": false
         },
         {
           "n": "Thiago Fernández",
           "t": "Levante",
-          "p": 1,
+          "p": "",
           "c": false
         },
         {
@@ -571,93 +571,93 @@
         {
           "n": "Pape Gueye",
           "t": "Villarreal",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
           "n": "Gordon",
           "t": "Barcelona",
-          "p": 6,
+          "p": "",
           "c": true
         },
         {
           "n": "Félix Correia",
           "t": "Sevilla",
-          "p": 6,
+          "p": "",
           "c": false
         },
         {
           "n": "Íñigo Vicente",
           "t": "Racing",
-          "p": 0,
+          "p": "",
           "c": false
         }
       ],
       "coach": {
         "n": "Flick",
         "t": "Barcelona",
-        "p": 5
+        "p": ""
       },
-      "historicPoints": 966,
+      "historicPoints": 1020,
       "debt": 17,
       "isRetired": false
     },
     {
       "manager": "Poty",
-      "total": 49,
+      "total": 0,
       "players": [
         {
           "n": "Agirrezabala",
           "t": "Racing",
-          "p": 3,
+          "p": "",
           "c": false
         },
         {
           "n": "Adrián de la Fuente",
           "t": "Levante",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
           "n": "Ratiu",
           "t": "Rayo",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
           "n": "Gerard Martín",
           "t": "Barcelona",
-          "p": -1,
+          "p": "",
           "c": false
         },
         {
           "n": "Juan Iglesias",
           "t": "Sevilla",
-          "p": 9,
+          "p": "",
           "c": false
         },
         {
           "n": "Pathé Ciss",
           "t": "Rayo",
-          "p": 5,
+          "p": "",
           "c": false
         },
         {
           "n": "Mario Martín",
           "t": "Getafe",
-          "p": 4,
+          "p": "",
           "c": false
         },
         {
           "n": "Aimar Oroz",
           "t": "Osasuna",
-          "p": 7,
+          "p": "",
           "c": false
         },
         {
           "n": "Agoumé",
           "t": "Sevilla",
-          "p": 5,
+          "p": "",
           "c": false
         },
         {
@@ -669,22 +669,22 @@
         {
           "n": "Sergio Camello",
           "t": "Rayo",
-          "p": 6,
+          "p": "",
           "c": false
         }
       ],
       "coach": {
         "n": "Simeone",
         "t": "Atleti",
-        "p": 5
+        "p": ""
       },
-      "historicPoints": 1055,
+      "historicPoints": 1127,
       "debt": 10.5,
       "isRetired": false
     },
     {
       "manager": "Alberto",
-      "total": 33,
+      "total": 0,
       "players": [
         {
           "n": "Leo Román",
@@ -695,19 +695,19 @@
         {
           "n": "Cubarsí",
           "t": "Barcelona",
-          "p": 9,
+          "p": "",
           "c": false
         },
         {
           "n": "Renato Veiga",
           "t": "Villarreal",
-          "p": 0,
+          "p": "",
           "c": false
         },
         {
           "n": "Gabriel Suazo",
           "t": "Sevilla",
-          "p": 9,
+          "p": "",
           "c": false
         },
         {
@@ -719,7 +719,7 @@
         {
           "n": "Edu Expósito",
           "t": "Espanyol",
-          "p": 10,
+          "p": "",
           "c": false
         },
         {
@@ -731,35 +731,35 @@
         {
           "n": "Jon Moncayola",
           "t": "Osasuna",
-          "p": -1,
+          "p": "",
           "c": false
         },
         {
           "n": "Ilaix Moriba",
           "t": "Celta",
-          "p": 2,
+          "p": "",
           "c": false
         },
         {
           "n": "Tete Morente",
           "t": "Elche",
-          "p": 1,
+          "p": "",
           "c": true
         },
         {
           "n": "Oskarsson",
           "t": "Real Sociedad",
-          "p": 2,
+          "p": "",
           "c": false
         }
       ],
       "coach": {
         "n": "Matarazzo",
         "t": "Real Sociedad",
-        "p": 0
+        "p": ""
       },
-      "historicPoints": 878,
-      "debt": 25,
+      "historicPoints": 918,
+      "debt": 27,
       "isRetired": false
     },
     {
