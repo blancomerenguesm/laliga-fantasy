@@ -1,15 +1,15 @@
 {
   "jornada": "17",
-  "actualizado_en": "22/12 08:12:56",
+  "actualizado_en": "22/12 08:14:37",
   "jugadores": {
     "Unai Simón": 8,
     "Hugo Rincón": 2,
     "Daniel Vivian": 5,
     "Laporte": 5,
     "Yuri Berchiche": 4,
-    "Ruiz de Galarreta": 2,
     "Robert Navarro": 12,
     "Sancet": 11,
+    "Ruiz de Galarreta": 2,
     "Gerenabarrena": 3,
     "Williams": -1,
     "Nico Williams": 12,
@@ -193,8 +193,8 @@
     "Musuayi": 0,
     "Sergio Herrera": 4,
     "Rosier": 5,
-    "Boyomo": -3,
     "Catena": 3,
+    "Boyomo": -3,
     "Diego Rico": 2,
     "Moi Gómez": 1,
     "Rubén García": 5,
@@ -325,9 +325,9 @@
     "Daniel Vivian": "Athletic",
     "Laporte": "Athletic",
     "Yuri Berchiche": "Athletic",
-    "Ruiz de Galarreta": "Athletic",
     "Robert Navarro": "Athletic",
     "Sancet": "Athletic",
+    "Ruiz de Galarreta": "Athletic",
     "Gerenabarrena": "Athletic",
     "Williams": "Athletic",
     "Nico Williams": "Athletic",
@@ -511,8 +511,8 @@
     "Musuayi": "Levante",
     "Sergio Herrera": "Osasuna",
     "Rosier": "Osasuna",
-    "Boyomo": "Osasuna",
     "Catena": "Osasuna",
+    "Boyomo": "Osasuna",
     "Diego Rico": "Osasuna",
     "Moi Gómez": "Osasuna",
     "Rubén García": "Osasuna",
@@ -775,18 +775,6 @@
         "dazn": true
       }
     ],
-    "ruiz de galarreta": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Puntos DAZN",
-        "puntos": "1",
-        "dazn": true
-      }
-    ],
     "robert navarro": [
       {
         "concepto": "Minutos Jugados",
@@ -848,6 +836,18 @@
       {
         "concepto": "Puntos DAZN",
         "puntos": "4",
+        "dazn": true
+      }
+    ],
+    "ruiz de galarreta": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Puntos DAZN",
+        "puntos": "1",
         "dazn": true
       }
     ],
@@ -4734,28 +4734,6 @@
         "dazn": true
       }
     ],
-    "boyomo": [
-      {
-        "concepto": "Minutos Jugados",
-        "puntos": "1",
-        "dazn": false
-      },
-      {
-        "concepto": "Goles en contra",
-        "puntos": "-2",
-        "dazn": false
-      },
-      {
-        "concepto": "Tarjetas rojas",
-        "puntos": "-3",
-        "dazn": false
-      },
-      {
-        "concepto": "Balones recuperados",
-        "puntos": "1",
-        "dazn": false
-      }
-    ],
     "catena": [
       {
         "concepto": "Minutos Jugados",
@@ -4781,6 +4759,28 @@
         "concepto": "Puntos DAZN",
         "puntos": "1",
         "dazn": true
+      }
+    ],
+    "boyomo": [
+      {
+        "concepto": "Minutos Jugados",
+        "puntos": "1",
+        "dazn": false
+      },
+      {
+        "concepto": "Goles en contra",
+        "puntos": "-2",
+        "dazn": false
+      },
+      {
+        "concepto": "Tarjetas rojas",
+        "puntos": "-3",
+        "dazn": false
+      },
+      {
+        "concepto": "Balones recuperados",
+        "puntos": "1",
+        "dazn": false
       }
     ],
     "diego rico": [
