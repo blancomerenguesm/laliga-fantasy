@@ -1,44 +1,44 @@
 {
   "partidos": [
     {
-      "local": "Athletic",
-      "visitante": "Betis"
-    },
-    {
       "local": "Celta",
-      "visitante": "Atleti"
+      "visitante": "Deportivo"
     },
     {
-      "local": "Alavés",
+      "local": "Espanyol",
+      "visitante": "Barcelona"
+    },
+    {
+      "local": "Levante",
+      "visitante": "Valencia"
+    },
+    {
+      "local": "Málaga",
       "visitante": "Elche"
     },
     {
-      "local": "Deportivo",
-      "visitante": "Real Madrid"
-    },
-    {
-      "local": "Barcelona",
-      "visitante": "Real Sociedad"
-    },
-    {
-      "local": "Getafe",
-      "visitante": "Levante"
-    },
-    {
-      "local": "Osasuna",
-      "visitante": "Villarreal"
-    },
-    {
       "local": "Rayo",
-      "visitante": "Málaga"
+      "visitante": "Atleti"
     },
     {
-      "local": "Sevilla",
-      "visitante": "Racing"
+      "local": "Betis",
+      "visitante": "Alavés"
     },
     {
-      "local": "Valencia",
-      "visitante": "Espanyol"
+      "local": "Real Madrid",
+      "visitante": "Getafe"
+    },
+    {
+      "local": "Racing",
+      "visitante": "Athletic"
+    },
+    {
+      "local": "Real Sociedad",
+      "visitante": "Osasuna"
+    },
+    {
+      "local": "Villarreal",
+      "visitante": "Sevilla"
     }
   ],
   "datos": [
